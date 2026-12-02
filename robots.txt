@@ -3,5 +3,9 @@ Allow: /
 Disallow: /feed.xml
 Disallow: /ru/feed.xml
 Disallow: /el/feed.xml
+Disallow: /embed/
+Disallow: /ru/embed/
+Disallow: /el/embed/
+Disallow: /*?
 
 Sitemap: https://mycytax.com/sitemap.xml
