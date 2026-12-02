@@ -58,7 +58,10 @@ class LinksPageTests(unittest.TestCase):
             header = build.header(lang, lambda l: "/")
             self.assertNotIn("/links/", header)
         xml = build.sitemap()
-        self.assertEqual(xml.count("https://mycytax.com/links/"), 1)
+        self.assertEqual(xml.count("<loc>https://mycytax.com/links/</loc>"), 1)
+        self.assertIn('hreflang="ru"', xml)
+        self.assertIn('hreflang="el"', xml)
+        self.assertIn('hreflang="en"', xml)
         self.assertIn("https://mycytax.com/ru/links/", xml)
         self.assertIn("https://mycytax.com/el/links/", xml)
 

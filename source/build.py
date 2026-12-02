@@ -9,6 +9,7 @@ The path inside BASE becomes the link prefix. No trailing slash.
 import datetime, html, io, json, os, re, shutil, struct, subprocess, urllib.request
 import xml.etree.ElementTree as ET
 from urllib.parse import urlparse
+import seo_blocks
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, ".."))
@@ -38,6 +39,7 @@ TG_RU = "https://t.me/mycytax"
 TG_EN = "https://t.me/mycytaxen"
 IG = "https://www.instagram.com/mycytax/"
 LANGS = ["en", "ru", "el"]
+OG_LOCALE = {"en": "en_GB", "ru": "ru_RU", "el": "el_GR"}
 # Empty strings stay empty. The meta tag and the gtag snippet are omitted until a real value is set.
 # indexnow_key is the public IndexNow key: the build writes /<key>.txt containing the key.
 def _load_site_config():
@@ -644,8 +646,9 @@ def affiliate_offer(key, label, note="", data=None):
         return ""
     note = _clean(note)
     note_html = f"<p>{inline(note)}</p>" if note else ""
+    slot = "<!-- TREZOR_AFFILIATE_SLOT -->" if key == "trezor" else ""
     return (
-        f'<aside class="aff-offer">{note_html}'
+        f'{slot}<aside class="aff-offer">{note_html}'
         f'<a class="aff-btn" data-affiliate="{e(key)}" href="{e(url)}" '
         f'rel="{AFF_REL}" target="_blank">{e(label)}</a></aside>\n'
     )
@@ -684,6 +687,7 @@ def trezor_box(lang):
     title, note, button = text
     u = UI[lang]
     return (
+        f'<!-- TREZOR_AFFILIATE_SLOT -->'
         f'<aside class="aff-offer">'
         f"<h2>{e(title)}</h2><p>{e(note)}</p>"
         f'<a class="aff-btn" data-affiliate="trezor" href="{e(url)}" '
@@ -917,6 +921,13 @@ table.compare{width:100%;border-collapse:collapse;font-size:15px}
 table.compare th,table.compare td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line);white-space:normal}
 table.compare th{font-weight:700}
 .banner{background:#fff6ea;border:1px solid #ecd7bc;border-radius:12px;padding:12px 14px;color:#5a3b22;font-size:14.5px;margin:12px 0 18px}
+.answer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--pine2);border-radius:12px;padding:12px 14px;margin:0 0 16px;max-width:72ch}
+.answer h2{font-family:Georgia,Palatino,serif;font-size:18px;line-height:1.3;margin:0 0 6px}
+.answer p{margin:0}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 12px}
+.crumbs a+a::before,.crumbs a+span::before{content:" / ";color:var(--muted)}
+.related{margin:22px 0;max-width:72ch}
+.related h2{font-family:Georgia,Palatino,serif;font-size:22px;margin:0 0 8px}
 .src{background:var(--card);border-left:4px solid var(--pine2);padding:12px 14px;margin:22px 0;border-radius:0 12px 12px 0}
 .src h2{margin:0 0 6px;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
 .src ul{margin:0;padding-left:18px}
@@ -1159,7 +1170,12 @@ def head(lang, title, desc, path, alt_path, jsonld=None, extra="", robots="index
         f'<meta property="og:title" content="{e(title)}">'
         f'<meta property="og:description" content="{e(desc)}">'
         f'<meta property="og:url" content="{absu(path)}">'
-        f'<meta property="og:type" content="website">'
+        f'<meta property="og:locale" content="{OG_LOCALE[lang]}">'
+        + "".join(
+            f'<meta property="og:locale:alternate" content="{OG_LOCALE[l]}">'
+            for l in LANGS if l != lang
+        )
+        + f'<meta property="og:type" content="website">'
         f'<meta property="og:image" content="{e(image)}">'
         f'<meta property="og:image:width" content="{image_w}">'
         f'<meta property="og:image:height" content="{image_h}">'
@@ -2168,7 +2184,7 @@ def embed_box(lang, slug):
         f'data-href="{e(absu(full))}" data-title="{e(title)}" data-anchor="{e(copy["anchor"])}">'
         f'<h2>{e(copy["box_h"])}</h2><p>{e(copy["box_p"])}</p>'
         f'<div class="embed-sizes" role="group" aria-label="{e(copy["sizes"])}">{"".join(buttons)}</div>'
-        f'<textarea readonly rows="4" spellcheck="false" data-embed-code>{e(embed_snippet(lang, slug, width, height))}</textarea>'
+        f'<textarea readonly rows="4" spellcheck="false" aria-label="{e(EMBED[lang]["copy"])}" data-embed-code>{e(embed_snippet(lang, slug, width, height))}</textarea>'
         f'<button type="button" class="go embed-copy" data-embed-copy data-label="{e(copy["copy"])}" '
         f'data-done="{e(copy["copied"])}">{e(copy["copy"])}</button></section>'
     )
@@ -2290,6 +2306,74 @@ def embed_headers():
                 lines.append("")
     return "\n".join(lines)
 
+def crumb_nav(lang, path, title):
+    """Visible trail that matches the BreadcrumbList on the same page."""
+    items = breadcrumbs(lang, path, title)["itemListElement"]
+    parts = []
+    last = len(items) - 1
+    for index, item in enumerate(items):
+        name = item.get("name") or ""
+        if index == last:
+            parts.append(f'<span aria-current="page">{e(name)}</span>')
+        else:
+            parts.append(f'<a href="{e(item.get("item") or "")}">{e(name)}</a>')
+    return f'<nav class="crumbs" aria-label="Breadcrumb">{"".join(parts)}</nav>'
+
+def _link_list(lang, pairs):
+    return "".join(
+        f'<li><a href="{href(loc(lang, path))}">{e(label)}</a></li>'
+        for label, path in pairs
+        if label and path
+    )
+
+def related_calculations(lang, slug):
+    """Links from a calculator to the next calculation and the guide that owns the rule."""
+    spec = seo_blocks.CALC_RELATED.get(slug) or {}
+    h = seo_blocks.HEADINGS[lang]
+    calcs = []
+    for other in spec.get("calcs") or []:
+        if other in CALCS and other != slug:
+            calcs.append((CALCS[other][lang][0], f"/calculators/{other}/"))
+    guides = []
+    for guide in spec.get("guides") or []:
+        if guide in GUIDES:
+            guides.append((load_md(lang, guide)[0]["title"], f"/guides/{guide}/"))
+    blocks = ""
+    if calcs:
+        blocks += f'<h2>{e(h["related_c"])}</h2><ul>{_link_list(lang, calcs)}</ul>'
+    if guides:
+        blocks += f'<h2>{e(h["related_g"])}</h2><ul>{_link_list(lang, guides)}</ul>'
+    if not blocks:
+        return ""
+    return f'<section class="related">{blocks}</section>'
+
+def related_from_guide(lang, slug):
+    """Guides point at the calculator that owns the how-to, not at a second article."""
+    slugs = seo_blocks.GUIDE_RELATED.get(slug) or []
+    pairs = [(CALCS[other][lang][0], f"/calculators/{other}/") for other in slugs if other in CALCS]
+    if not pairs:
+        return ""
+    h = seo_blocks.HEADINGS[lang]["related_c"]
+    return f'<section class="related"><h2>{e(h)}</h2><ul>{_link_list(lang, pairs)}</ul></section>'
+
+def calc_intent(lang, slug):
+    """Direct answer, steps, worked example and limits. Empty if a calculator has no block."""
+    block = (seo_blocks.CALC_BLOCKS.get(slug) or {}).get(lang)
+    if not block:
+        return "", "", None
+    h = seo_blocks.HEADINGS[lang]
+    steps = "".join(f"<li>{e(step)}</li>" for step in block["steps"])
+    limits = "".join(f"<li>{e(item)}</li>" for item in block["limits"])
+    html_block = (
+        f'<aside class="answer"><h2>{e(h["answer"])}</h2><p>{e(block["answer"])}</p></aside>'
+    )
+    after = (
+        f'<section class="body"><h2>{e(h["steps"])}</h2><ol>{steps}</ol>'
+        f'<h2>{e(h["example"])}</h2><p>{e(block["example"])}</p>'
+        f'<h2>{e(h["limits"])}</h2><ul>{limits}</ul></section>'
+    )
+    return html_block, after, block
+
 def calc_page(lang, slug):
     u = UI[lang]
     t, d = CALCS[slug][lang]
@@ -2350,22 +2434,32 @@ def calc_page(lang, slug):
     }
     note = notes[slug][lang]
     offer = calc_offer(lang, slug)
-    ld = [{"@context":"https://schema.org","@type":"WebApplication","name":t,"applicationCategory":"FinanceApplication","operatingSystem":"Web","url":absu(path),
-           "description":d,"inLanguage":lang,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":org()},
+    answer_html, after_html, block = calc_intent(lang, slug)
+    faqs = block["faq"] if block else [(t, d)]
+    page_title = block["title"] if block else t
+    ld = [{"@context":"https://schema.org","@type":["WebApplication","SoftwareApplication"],"name":t,
+           "applicationCategory":"FinanceApplication","operatingSystem":"Web","url":absu(path),
+           "description":d,"inLanguage":lang,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
+           "isAccessibleForFree":True,"publisher":org()},
           {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-              {"@type":"Question","name":t,"acceptedAnswer":{"@type":"Answer","text":d}}]}]
-    body = f'''<main id="main" class="wrap page"><p class="meta"><a href="{href(loc(lang, "/calculators/"))}">{e(u["calcs"])}</a></p>
-<h1>{e(t)}</h1><p class="lede">{e(d)}</p><p class="banner">{e(DISCLAIMER[lang])}</p>{ad("calc-top")}
+              {"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q, a in faqs]}]
+    faq_html = f'<section class="faq"><h2>{e(seo_blocks.HEADINGS[lang]["questions"])}</h2>' + "".join(
+        f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in faqs) + "</section>"
+    body = f'''<main id="main" class="wrap page">{crumb_nav(lang, path, page_title)}
+<h1>{e(t)}</h1><p class="lede">{e(d)}</p>{answer_html}<p class="banner">{e(DISCLAIMER[lang])}</p>{ad("calc-top")}
 <div id="calc" data-consult="{contact_href(lang,"buy")}" data-calc="{e(CALC_IDS[slug])}"></div>
+{after_html}
 {embed_box(lang, slug)}
 {embed_script()}
 {offer}
 {lead_card(lang)}
 {consult_card(lang, {"capital-gains":"Capital gains tax","rental-yield":"Rental income tax"}.get(slug, ""))}
-<div class="body"><h2>{e(u["sources"])}</h2><p>{note}</p>{compare_country_links(lang) if slug == "compare-countries" else ""}</div>{ad("calc-bottom")}
+<div class="body"><h2>{e(u["sources"])}</h2><p>{note}</p>{compare_country_links(lang) if slug == "compare-countries" else ""}</div>
+{related_calculations(lang, slug)}
+{faq_html}{ad("calc-bottom")}
 {partners_block(lang, "calculators", slug)}{telegram_card(lang)}</main>
 <script src="{href("/assets/calc.js")}" defer></script>'''
-    return page_shell(lang, f"{t} | {SITE}", d, path, alt, body, ld)
+    return page_shell(lang, f"{page_title} | {SITE}", d, path, alt, body, ld)
 
 # Google Discover wants a lead image at least 1200px wide. 16:9 is the preferred frame.
 DISCOVER_MIN_W = 1200
@@ -2546,7 +2640,7 @@ def guide_lead_figure(lang, slug, lead):
         return guide_figure(lang, slug)
     card = (
         f'<figure class="guide-fig"><img src="{href(lead["path"])}" alt="{e(lead["alt"])}" '
-        f'width="{lead["width"]}" height="{lead["height"]}"></figure>'
+        f'width="{lead["width"]}" height="{lead["height"]}" fetchpriority="high"></figure>'
     )
     extra = guide_figure(lang, slug)
     return card + extra
@@ -2566,7 +2660,7 @@ def guide_figure(lang, slug):
     wh = ""
     if img.get("width") and img.get("height"):
         wh = f' width="{int(img["width"])}" height="{int(img["height"])}"'
-    return (f'<figure class="guide-fig"><img src="{href("/assets/guides/" + src)}" alt="{e(alt)}"{wh}>'
+    return (f'<figure class="guide-fig"><img src="{href("/assets/guides/" + src)}" alt="{e(alt)}"{wh} loading="lazy">'
             f"<figcaption>{cap}</figcaption></figure>")
 
 def guide_page(lang, slug, words_out):
@@ -2614,13 +2708,18 @@ def guide_page(lang, slug, words_out):
     disclosure = "" if wallet else (
         affiliate_disclosure(lang) if ('data-affiliate="' in body_html or 'data-amazon-search="' in body_html) else ""
     )
-    body = f'''<main id="main" class="wrap page"><p class="meta">{crumb}</p>
-<article><h1>{e(meta["title"])}</h1><p class="lede">{e(meta["description"])}</p>
+    quick = (
+        f'<aside class="answer"><h2>{e(seo_blocks.HEADINGS[lang]["answer"])}</h2>'
+        f'<p>{e(meta["description"])}</p></aside>'
+    )
+    body = f'''<main id="main" class="wrap page">{crumb_nav(lang, path, meta["title"])}<p class="meta">{crumb}</p>
+<article><h1>{e(meta["title"])}</h1>{quick}<p class="lede">{e(meta["description"])}</p>
 {figure}
 <p class="banner">{e(DISCLAIMER[lang])}</p>{ad("guide-top")}
 <div class="body">{body_html}</div>
 {wallet}
 {disclosure}
+{related_from_guide(lang, slug)}
 {faq_html}
 <section class="src"><h2>{e(u["sources"])}</h2><ul>{src}</ul></section>
 {lead_card(lang)}
@@ -3273,12 +3372,22 @@ def sitemap():
         for item in published_listings():
             urls.append(loc(lang, f"/real-estate/{item['id']}/"))
         urls.append(loc(lang, "/links/"))
-    lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+    ]
     for u in urls:
         # Atom and any other XML feed stay on the site, but they are not pages.
         if u.endswith(".xml"):
             continue
-        lines.append(f"<url><loc>{e(absu(u))}</loc><lastmod>{page_lastmod(u)}</lastmod></url>")
+        bare = bare_path(u)
+        alternates = "".join(
+            f'<xhtml:link rel="alternate" hreflang="{lang}" href="{e(absu(loc(lang, bare)))}"/>'
+            for lang in LANGS
+        )
+        alternates += f'<xhtml:link rel="alternate" hreflang="x-default" href="{e(absu(loc("en", bare)))}"/>'
+        # loc and lastmod stay adjacent: the SEO test matches that string.
+        lines.append(f"<url><loc>{e(absu(u))}</loc><lastmod>{page_lastmod(u)}</lastmod>{alternates}</url>")
     lines.append("</urlset>")
     return "\n".join(lines) + "\n"
 
@@ -3395,6 +3504,10 @@ def main():
         "Disallow: /feed.xml\n"
         "Disallow: /ru/feed.xml\n"
         "Disallow: /el/feed.xml\n"
+        "Disallow: /embed/\n"
+        "Disallow: /ru/embed/\n"
+        "Disallow: /el/embed/\n"
+        "Disallow: /*?\n"
         "\n"
         f"Sitemap: {BASE}/sitemap.xml\n"
     ))
