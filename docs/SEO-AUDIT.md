@@ -39,6 +39,7 @@ This file is the plan. The generator in `source/build.py` and `source/seo_blocks
 | Borrowing | mortgage payment | `/calculators/mortgage/` | A published market rate (the page refuses one) |
 | Residence and non-dom | what non-dom changes, dividends, interest | `/calculators/non-dom/` plus guides `/guides/non-dom/` and `/guides/tax-residency/` | A claim that non-dom removes income tax |
 | Business | company at 15% versus personal bands | `/calculators/company-or-self-employed/` and `/guides/for-foreigners/companies/` | Social insurance (named as excluded) |
+| Proof of residence | “Cyprus tax residency certificate”, “how to apply”, form T.F. 126 | `/guides/for-foreigners/tax-residency-certificate/` | The 60-day / 183-day test itself (that stays on `/guides/tax-residency/`) |
 | Cross-border | Cyprus versus another country, treaties, moving | `/guides/for-foreigners/` and `/guides/for-foreigners/cyprus-vs-…/` | The comparison calculator repeating the treaty text |
 | One-number comparison | the same income through two scales | `/calculators/compare-countries/` | A full country guide |
 | How-to / deadlines | TIN, return, GESY, first 90 days | resident handbook and relocation guides | Calculator maths |
@@ -58,6 +59,16 @@ This file is the plan. The generator in `source/build.py` and `source/seo_blocks
 - Under a guide that has a calculator: “Related calculations” with the anchor equal to the calculator’s H1.
 - Country pages stay children of `/guides/for-foreigners/`. The comparison calculator links the Portugal and UAE guides instead of copying them.
 - Commercial paths (`/services/`, `/property-consultation/`, `/real-estate/`) already sit in the header, the consultation card and the property pages. They were not given new doorway URLs.
+
+### Tax residency certificate guide (3 December 2026)
+
+- Query gap: autocomplete offers “cyprus tax residency certificate”, “… for individuals”, “… form”, “application for …” and, in Russian, “сертификат налогового резидента кипр”; Greek offers “πιστοποιητικό φορολογικής κατοικίας κύπρος”. The site had no page on it.
+- The guide has a keyword-first title (under 60 characters with the brand), a 155-character description, a longer “In 30 seconds” answer (the optional `answer` field in the guide JSON), FAQ, HowTo and Breadcrumb JSON-LD, and no Sources block (the page shows no outbound citations).
+- Inbound links: tax residency, relocating, treaties, foreigners hub, tax-code handbook, cost and tax, digital nomad.
+
+### Trezor central value
+
+`window.TREZOR_AFFILIATE_URL` in `source/static/affiliates.js` is the only place for the Trezor partner link. Every slot (`<!-- TREZOR_AFFILIATE_SLOT -->`: crypto guide box, storage guide button, certificate guide button) reads it, carries `rel="sponsored nofollow noopener"` and the affiliate disclosure. If the value is `#TREZOR_AFFILIATE_URL` the slots are rendered with `hidden` and the page script keeps them hidden.
 
 ## 3. Search Console checklist after launch
 

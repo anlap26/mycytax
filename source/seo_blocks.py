@@ -67,6 +67,7 @@ GUIDE_RELATED = {
     "for-foreigners/compare": ["compare-countries", "non-dom"],
     "for-foreigners/digital-nomad": ["non-dom", "company-or-self-employed"],
     "for-foreigners/tax-treaties": ["non-dom", "compare-countries"],
+    "for-foreigners/tax-residency-certificate": ["non-dom", "compare-countries"],
     "store-savings-and-crypto": ["non-dom", "capital-gains"],
 }
 
