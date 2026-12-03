@@ -261,6 +261,16 @@
         "status": "seeded"
       }
     },
+    "for-foreigners/tax-residency-certificate": {
+      "en": {
+        "at": "2026-12-03T00:00:00Z",
+        "status": "seeded"
+      },
+      "ru": {
+        "at": "2026-12-03T00:00:00Z",
+        "status": "seeded"
+      }
+    },
     "for-foreigners/tax-treaties": {
       "en": {
         "at": "2026-11-26T00:00:00Z",

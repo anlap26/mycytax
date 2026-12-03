@@ -440,6 +440,7 @@ def load_guides():
             g["text"][lang] = {
                 "title": _clean(src.get("title")),
                 "description": _clean(src.get("description")),
+                "answer": _clean(src.get("answer")),
                 "md": guide_markdown(src),
                 "howto": steps,
             }
@@ -565,7 +566,11 @@ AFFILIATE_KEYS = (
     "nordvpn", "surfshark", "proton", "ledger", "trezor", "binance", "bybit",
     "interactivebrokers", "genki", "semrush", "amazon",
 )
-_AFFILIATE_PLACEHOLDER = re.compile(r"^#AFFILIATE_[A-Z0-9]+$")
+_AFFILIATE_PLACEHOLDER = re.compile(r"^#(?:AFFILIATE_[A-Z0-9]+|TREZOR_AFFILIATE_URL)$")
+# The one central Trezor value. Placeholder until the partner URL is pasted into
+# window.TREZOR_AFFILIATE_URL in source/static/affiliates.js. Every Trezor
+# slot stays hidden while the value is the placeholder.
+TREZOR_PLACEHOLDER = "#TREZOR_AFFILIATE_URL"
 AFF_REL = "nofollow sponsored noopener"
 
 def _affiliate_url_ok(url):
@@ -590,6 +595,12 @@ def load_affiliates(path=None):
         raise SystemExit(f"{path}: {exc}")
     if not isinstance(data, dict):
         raise SystemExit(f"{path}: expected an object of partner links")
+    tz = re.search(r'window\.TREZOR_AFFILIATE_URL\s*=\s*"([^"]*)"\s*;', text)
+    if not tz:
+        raise SystemExit(f'{path}: expected window.TREZOR_AFFILIATE_URL = "...";')
+    if "trezor" in data:
+        raise SystemExit(f"{path}: set the Trezor link only in window.TREZOR_AFFILIATE_URL")
+    data["trezor"] = tz.group(1)
     missing = [key for key in AFFILIATE_KEYS if key not in data]
     if missing:
         raise SystemExit(f"{path}: missing keys: {', '.join(missing)}")
@@ -638,6 +649,12 @@ def amazon_links(items):
         return ""
     return '<aside class="aff-offer aff-amazon">' + "".join(buttons) + "</aside>\n"
 
+def trezor_slot_attrs(url):
+    """Marks a Trezor block so the page script can show it once the URL is real.
+    It is hidden while the central value is still the placeholder."""
+    hidden = "" if isinstance(url, str) and url.startswith("https://") else " hidden"
+    return f' data-affiliate-slot="trezor"{hidden}'
+
 def affiliate_offer(key, label, note="", data=None):
     """Highlighted partner button. Empty when the key has no safe URL."""
     url = affiliate_href(key, data)
@@ -647,8 +664,9 @@ def affiliate_offer(key, label, note="", data=None):
     note = _clean(note)
     note_html = f"<p>{inline(note)}</p>" if note else ""
     slot = "<!-- TREZOR_AFFILIATE_SLOT -->" if key == "trezor" else ""
+    attrs = trezor_slot_attrs(url) if key == "trezor" else ""
     return (
-        f'{slot}<aside class="aff-offer">{note_html}'
+        f'{slot}<aside class="aff-offer"{attrs}>{note_html}'
         f'<a class="aff-btn" data-affiliate="{e(key)}" href="{e(url)}" '
         f'rel="{AFF_REL}" target="_blank">{e(label)}</a></aside>\n'
     )
@@ -682,13 +700,13 @@ def trezor_box(lang):
     """Recommendation on the crypto-tax pages. The URL stays in affiliates.js."""
     url = affiliate_href("trezor")
     text = TREZOR_BOX.get(lang) or TREZOR_BOX["en"]
-    if not url or not url.startswith("https://"):
+    if not url:
         return ""
     title, note, button = text
     u = UI[lang]
     return (
         f'<!-- TREZOR_AFFILIATE_SLOT -->'
-        f'<aside class="aff-offer">'
+        f'<aside class="aff-offer"{trezor_slot_attrs(url)}>'
         f"<h2>{e(title)}</h2><p>{e(note)}</p>"
         f'<a class="aff-btn" data-affiliate="trezor" href="{e(url)}" '
         f'rel="sponsored nofollow noopener" target="_blank">{e(button)}</a>'
@@ -706,7 +724,9 @@ def affiliate_runtime():
         'document.querySelectorAll("[data-affiliate]").forEach(function(a){'
         'var url=map[a.getAttribute("data-affiliate")];'
         'if(typeof url!=="string")return;'
-        'if(url.indexOf("https://")===0||url.indexOf("#AFFILIATE_")===0){a.href=url;}'
+        'if(url.indexOf("https://")===0||url.indexOf("#AFFILIATE_")===0||url==="#TREZOR_AFFILIATE_URL"){a.href=url;}'
+        'var slot=a.closest("[data-affiliate-slot]");'
+        'if(slot){slot.hidden=url.indexOf("https://")!==0;}'
         "});"
         'if(typeof window.MYCYTAX_AMAZON_SEARCH==="function"){'
         'document.querySelectorAll("[data-amazon-search]").forEach(function(a){'
@@ -1046,6 +1066,7 @@ footer p.projects{margin:14px 0 0}
 .partners p{margin:2px 0 0;color:#314038;font-size:15.5px}
 .partners .partner-note{margin:12px 0 0;color:var(--muted);font-size:13px;line-height:1.45}
 .aff-offer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--copper);border-radius:12px;padding:12px 14px;margin:14px 0;max-width:720px}
+.aff-offer[hidden]{display:none}
 .aff-offer h2{font-family:Georgia,Palatino,serif;font-size:20px;line-height:1.25;margin:0 0 6px}
 .aff-offer p{margin:0 0 10px;font-size:15.5px;max-width:68ch}
 .aff-btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;background:var(--pine);color:#fff;text-decoration:none;border-radius:999px;padding:10px 16px;font-weight:700;line-height:1.3}
@@ -2708,9 +2729,14 @@ def guide_page(lang, slug, words_out):
     disclosure = "" if wallet else (
         affiliate_disclosure(lang) if ('data-affiliate="' in body_html or 'data-amazon-search="' in body_html) else ""
     )
+    # An optional longer "answer" field feeds the 30-second box; the meta description stays short.
+    answer_text = GUIDES[slug]["text"][lang].get("answer") or meta["description"]
     quick = (
         f'<aside class="answer"><h2>{e(seo_blocks.HEADINGS[lang]["answer"])}</h2>'
-        f'<p>{e(meta["description"])}</p></aside>'
+        f'<p>{e(answer_text)}</p></aside>'
+    )
+    sources_html = (
+        f'<section class="src"><h2>{e(u["sources"])}</h2><ul>{src}</ul></section>' if src else ""
     )
     body = f'''<main id="main" class="wrap page">{crumb_nav(lang, path, meta["title"])}<p class="meta">{crumb}</p>
 <article><h1>{e(meta["title"])}</h1>{quick}<p class="lede">{e(meta["description"])}</p>
@@ -2721,7 +2747,7 @@ def guide_page(lang, slug, words_out):
 {disclosure}
 {related_from_guide(lang, slug)}
 {faq_html}
-<section class="src"><h2>{e(u["sources"])}</h2><ul>{src}</ul></section>
+{sources_html}
 {lead_card(lang)}
 {consult_card(lang)}
 {ad("guide-bottom")}

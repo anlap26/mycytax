@@ -10,12 +10,20 @@
 
    genki and semrush are reserved. No page shows them until a
    guide or calculator names that key. */
+
+/* TREZOR_AFFILIATE_URL is the one central value for every Trezor box, button
+   and slot on the site (marked <!-- TREZOR_AFFILIATE_SLOT --> in the HTML).
+   Paste the https:// partner link here and nowhere else.
+   While the value is "#TREZOR_AFFILIATE_URL" every Trezor slot stays hidden.
+   Links are written with rel="sponsored nofollow noopener" and sit beside the
+   affiliate disclosure. */
+window.TREZOR_AFFILIATE_URL = "https://affil.trezor.io/aff_c?offer_id=352&aff_id=847056";
+
 window.MYCYTAX_AFFILIATES = {
   "nordvpn": "#AFFILIATE_NORDVPN",
   "surfshark": "#AFFILIATE_SURFSHARK",
   "proton": "#AFFILIATE_PROTON",
   "ledger": "#AFFILIATE_LEDGER",
-  "trezor": "https://affil.trezor.io/aff_c?offer_id=352&aff_id=847056",
   "binance": "#AFFILIATE_BINANCE",
   "bybit": "#AFFILIATE_BYBIT",
   "interactivebrokers": "#AFFILIATE_INTERACTIVEBROKERS",
@@ -23,6 +31,8 @@ window.MYCYTAX_AFFILIATES = {
   "semrush": "#AFFILIATE_SEMRUSH",
   "amazon": "https://www.amazon.de/?tag=cynews24-21"
 };
+/* The Trezor slots read the central value above. */
+window.MYCYTAX_AFFILIATES.trezor = window.TREZOR_AFFILIATE_URL;
 
 /* Search link for a type of product. No ASINs. The tag comes from the amazon entry. */
 window.MYCYTAX_AMAZON_SEARCH = function (query) {
