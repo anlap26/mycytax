@@ -60,6 +60,12 @@ This file is the plan. The generator in `source/build.py` and `source/seo_blocks
 - Country pages stay children of `/guides/for-foreigners/`. The comparison calculator links the Portugal and UAE guides instead of copying them.
 - Commercial paths (`/services/`, `/property-consultation/`, `/real-estate/`) already sit in the header, the consultation card and the property pages. They were not given new doorway URLs.
 
+### Inheritance tax guide (4 December 2026)
+
+- Query gap: autocomplete and related searches centre on “does Cyprus have inheritance tax”, “is there inheritance tax in Cyprus”, “Cyprus inheritance tax rate”, and the Russian and Greek equivalents («налог на наследство на Кипре», «φόρος κληρονομιάς κύπρος»). The site had no page on it.
+- The guide has a keyword-first title (under 60 characters with the brand), a 149–151 character description, a 30-second answer, FAQ, HowTo and Breadcrumb JSON-LD, and no Sources block.
+- Inbound links: selling and taxes, taxes overview, title deeds, buying as a foreigner, and the foreigners hub. The capital-gains calculator also points here.
+
 ### Tax residency certificate guide (3 December 2026)
 
 - Query gap: autocomplete offers “cyprus tax residency certificate”, “… for individuals”, “… form”, “application for …” and, in Russian, “сертификат налогового резидента кипр”; Greek offers “πιστοποιητικό φορολογικής κατοικίας κύπρος”. The site had no page on it.

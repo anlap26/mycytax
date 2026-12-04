@@ -20,7 +20,7 @@ CALC_RELATED = {
     },
     "capital-gains": {
         "calcs": ["transfer-fees", "rental-yield", "purchase-costs"],
-        "guides": ["selling-and-taxes", "taxes-overview", "title-deeds"],
+        "guides": ["selling-and-taxes", "taxes-overview", "inheritance-tax"],
     },
     "rental-yield": {
         "calcs": ["non-dom", "mortgage", "capital-gains"],
@@ -69,6 +69,7 @@ GUIDE_RELATED = {
     "for-foreigners/tax-treaties": ["non-dom", "compare-countries"],
     "for-foreigners/tax-residency-certificate": ["non-dom", "compare-countries"],
     "store-savings-and-crypto": ["non-dom", "capital-gains"],
+    "inheritance-tax": ["capital-gains", "transfer-fees"],
 }
 
 HEADINGS = {
