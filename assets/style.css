@@ -35,6 +35,10 @@ article .body p{margin:0 0 14px;max-width:72ch}
 article .body ul,article .body ol{margin:0 0 14px;padding-left:1.2em;max-width:72ch}
 article .body li{margin:4px 0}
 .table-wrap{overflow-x:auto;max-width:72ch;margin:0 0 16px}
+
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.compare caption{caption-side:bottom;text-align:left;color:var(--muted);font-size:14px;padding-top:6px}
+table.compare td{font-variant-numeric:tabular-nums}
 table.compare{width:100%;border-collapse:collapse;font-size:15px}
 table.compare th,table.compare td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line);white-space:normal}
 table.compare th{font-weight:700}
