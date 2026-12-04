@@ -281,6 +281,16 @@
         "status": "seeded"
       }
     },
+    "inheritance-tax": {
+      "en": {
+        "at": "2026-12-04T00:00:00Z",
+        "status": "seeded"
+      },
+      "ru": {
+        "at": "2026-12-04T00:00:00Z",
+        "status": "seeded"
+      }
+    },
     "international-brokers": {
       "en": {
         "at": "2026-11-19T06:30:28Z",
