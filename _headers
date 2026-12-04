@@ -6,6 +6,21 @@
   X-Frame-Options: SAMEORIGIN
   Content-Security-Policy: frame-ancestors 'self'
 
+/embed/net-salary
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/embed/net-salary/
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/embed/net-salary/index.html
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
 /embed/transfer-fees
   X-Frame-Options: ALLOWALL
   Content-Security-Policy: frame-ancestors *
@@ -111,6 +126,21 @@
   Content-Security-Policy: frame-ancestors *
   X-Robots-Tag: noindex, follow
 
+/embed/tax-residency
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/embed/tax-residency/
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/embed/tax-residency/index.html
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
 /embed/company-or-self-employed
   X-Frame-Options: ALLOWALL
   Content-Security-Policy: frame-ancestors *
@@ -152,6 +182,21 @@
   X-Robots-Tag: noindex, follow
 
 /embed/compare-countries/index.html
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/ru/embed/net-salary
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/ru/embed/net-salary/
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/ru/embed/net-salary/index.html
   X-Frame-Options: ALLOWALL
   Content-Security-Policy: frame-ancestors *
   X-Robots-Tag: noindex, follow
@@ -261,6 +306,21 @@
   Content-Security-Policy: frame-ancestors *
   X-Robots-Tag: noindex, follow
 
+/ru/embed/tax-residency
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/ru/embed/tax-residency/
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/ru/embed/tax-residency/index.html
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
 /ru/embed/company-or-self-employed
   X-Frame-Options: ALLOWALL
   Content-Security-Policy: frame-ancestors *
@@ -302,6 +362,21 @@
   X-Robots-Tag: noindex, follow
 
 /ru/embed/compare-countries/index.html
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/el/embed/net-salary
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/el/embed/net-salary/
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/el/embed/net-salary/index.html
   X-Frame-Options: ALLOWALL
   Content-Security-Policy: frame-ancestors *
   X-Robots-Tag: noindex, follow
@@ -407,6 +482,21 @@
   X-Robots-Tag: noindex, follow
 
 /el/embed/non-dom/index.html
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/el/embed/tax-residency
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/el/embed/tax-residency/
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/el/embed/tax-residency/index.html
   X-Frame-Options: ALLOWALL
   Content-Security-Policy: frame-ancestors *
   X-Robots-Tag: noindex, follow
