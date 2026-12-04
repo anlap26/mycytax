@@ -219,7 +219,7 @@ CALCS = {
  "mortgage": {
     "en": ("Mortgage payment", "Monthly payment on a euro loan at a fixed rate. The rate is the one your bank offers. This page does not publish a market rate."),
     "ru": ("Платёж по ипотеке", "Ежемесячный платёж по кредиту в евро при фиксированной ставке. Ставку даёт банк. Рыночную ставку эта страница не публикует."),
-    "el": ("Δόση στεγαστικού", "Μηνιαία δόση δανείου σε ευρώ με σταθερό επιτόκιο. Το επιτόκιο είναι αυτό που δίνει η τράπεζά σας. Η σελίδα δεν δημοσιεύει επιτόκιο αγοράς."),
+    "el": ("Υπολογισμός δόσης στεγαστικού δανείου", "Δωρεάν υπολογιστής δόσης στεγαστικού δανείου: μηνιαία δόση, σύνολο και τόκοι με το επιτόκιο της τράπεζάς σας. Πίνακας δόσεων 2026."),
  },
  "non-dom": {
     "en": ("Non-dom and ordinary tax", "The 2026 income-tax bands are the same either way. The difference is Special Defence Contribution on dividends and interest."),
@@ -941,6 +941,10 @@ article .body p{margin:0 0 14px;max-width:72ch}
 article .body ul,article .body ol{margin:0 0 14px;padding-left:1.2em;max-width:72ch}
 article .body li{margin:4px 0}
 .table-wrap{overflow-x:auto;max-width:72ch;margin:0 0 16px}
+
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.compare caption{caption-side:bottom;text-align:left;color:var(--muted);font-size:14px;padding-top:6px}
+table.compare td{font-variant-numeric:tabular-nums}
 table.compare{width:100%;border-collapse:collapse;font-size:15px}
 table.compare th,table.compare td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line);white-space:normal}
 table.compare th{font-weight:700}
@@ -2397,6 +2401,15 @@ def calc_intent(lang, slug):
         f'<h2>{e(h["example"])}</h2><p>{e(block["example"])}</p>'
         f'<h2>{e(h["limits"])}</h2><ul>{limits}</ul></section>'
     )
+    table = block.get("table")
+    if table:
+        head_cells = "".join(f"<th scope=\"col\">{e(c)}</th>" for c in table["header"])
+        body_rows = "".join(
+            "<tr>" + "".join((f"<th scope=\"row\">{e(c)}</th>" if i == 0 else f"<td>{e(c)}</td>") for i, c in enumerate(row)) + "</tr>"
+            for row in table["rows"])
+        after += (f'<section class="body"><h2>{e(table["heading"])}</h2>'
+                  f'<div class="tablewrap"><table class="compare"><caption>{e(table["caption"])}</caption>'
+                  f'<thead><tr>{head_cells}</tr></thead><tbody>{body_rows}</tbody></table></div></section>')
     return html_block, after, block
 
 def calc_page(lang, slug):
@@ -2466,7 +2479,8 @@ def calc_page(lang, slug):
     ld = [{"@context":"https://schema.org","@type":["WebApplication","SoftwareApplication"],"name":t,
            "applicationCategory":"FinanceApplication","operatingSystem":"Web","url":absu(path),
            "description":d,"inLanguage":lang,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
-           "isAccessibleForFree":True,"publisher":org()},
+           "isAccessibleForFree":True,"publisher":org(),
+           **({"keywords": block["keywords"]} if block and block.get("keywords") else {})},
           {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
               {"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q, a in faqs]}]
     faq_html = f'<section class="faq"><h2>{e(seo_blocks.HEADINGS[lang]["questions"])}</h2>' + "".join(
@@ -2873,7 +2887,9 @@ def links_page(lang="en"):
     anchors = []
     for index, (label, dest) in enumerate(items):
         kind = ' class="bio-contact"' if index == len(items) - 1 else ""
-        anchors.append(f'<a{kind} href="{e(links_url(dest))}">{e(label)}</a>')
+        # The UTM tags are for Instagram attribution only. nofollow keeps crawlers off the
+        # tagged copies; every target also carries a canonical without the query.
+        anchors.append(f'<a{kind} href="{e(links_url(dest))}" rel="nofollow">{e(label)}</a>')
     ld = {
         "@context": "https://schema.org", "@type": "WebPage",
         "name": title, "description": desc, "url": absu(path), "inLanguage": lang,

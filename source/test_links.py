@@ -21,7 +21,7 @@ class LinksPageTests(unittest.TestCase):
             self.assertIn("utm_medium=social", url)
             self.assertIn("utm_content=links", url)
             self.assertIn(url.count("?"), (1,))
-            needle = f'href="{build.e(url)}">{build.e(label)}</a>'
+            needle = f'href="{build.e(url)}" rel="nofollow">{build.e(label)}</a>'
             self.assertIn(needle, html)
             positions.append(html.index(needle))
             target = path.split("?", 1)[0]
