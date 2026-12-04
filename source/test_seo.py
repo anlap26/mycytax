@@ -16,7 +16,12 @@ class SeoTests(unittest.TestCase):
             self.assertLess(consent, ads)
             for signal in ("ad_storage", "analytics_storage", "ad_user_data", "ad_personalization"):
                 self.assertIn(f"{signal}:'denied'", html[consent:ads])
-            self.assertNotIn("googletagmanager.com/gtag/js", html)
+            if build.GA4_ID:
+                ga = html.index("googletagmanager.com/gtag/js?id=" + build.GA4_ID)
+                self.assertLess(consent, ga)
+                self.assertLess(ga, ads)
+            else:
+                self.assertNotIn("googletagmanager.com/gtag/js", html)
             self.assertNotIn("msvalidate.01", html)
             self.assertIn(
                 '<meta name="impact-site-verification" value="04c75eec-b177-4aab-a06b-a7dc4db45d6b">',
@@ -138,7 +143,7 @@ class SeoTests(unittest.TestCase):
     def test_indexnow_key_is_configured_and_trackers_are_empty(self):
         self.assertRegex(build.INDEXNOW_KEY, r"^[0-9a-f]{32}$")
         self.assertEqual(build.BING_MSVALIDATE, "")
-        self.assertEqual(build.GA4_ID, "")
+        self.assertEqual(build.GA4_ID, "G-91BLW7KLVL")
 
 
 if __name__ == "__main__":

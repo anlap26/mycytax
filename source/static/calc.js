@@ -779,6 +779,9 @@
   document.getElementById("calcform").addEventListener("submit", function (e) {
     e.preventDefault();
     run();
+    if (typeof gtag === "function") {
+      gtag("event", "calculator_use", { calculator_name: kind || "unknown" });
+    }
   });
   setupTrips();
   run();
