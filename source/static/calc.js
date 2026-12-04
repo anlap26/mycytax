@@ -313,6 +313,63 @@
       consult: "Нужен точный расчёт по вашему объекту? Получите бесплатную консультацию"
     }
   }[lang];
+  var TX = {
+    en: {
+      gross: "Gross monthly salary (EUR)", pays: "Salaries per year", pay12: "12 salaries", pay13: "13 salaries (13th salary)",
+      ex50: "50% exemption, Article 8(23A): employment income above €55,000 and first employment in Cyprus after being non-resident",
+      grossYear: "Gross pay a year", siEe: "Social Insurance 8.8% (cap €68,904)", gesyEe: "GeSY 2.65%", deduct: "Contributions deducted (max 1/5)",
+      exempt50: "50% exemption", taxable: "Taxable income", itaxY: "Income tax a year", netY: "Net pay a year", netM: "Net pay a month (÷ 12)",
+      netPer: "Net pay per salary", effRate: "Total deductions, share of gross", employer: "Employer's cost a year (SI 8.8%, GeSY 2.9%, cohesion 2%, redundancy 1.2%, HRDA 0.5%)",
+      salaryNote: "2026 bands from Law 244(I)/2025; the same bands apply to 2027 unless amended. Family deductions of 2026 and the holiday fund are not included.",
+      year: "Tax year", trips: "Trips abroad (left Cyprus → came back)", left: "Left Cyprus", back: "Came back",
+      addTrip: "Add a trip", remove: "Remove", emptyHint: "Leave “Left Cyprus” empty if you were abroad on 1 January, and “Came back” empty if you are still abroad on 31 December.",
+      c60a: "(a) I did not stay in any other single country for more than 183 days in total this year",
+      c60b: "(b) I am not tax resident in any other country this year",
+      c60d: "(d) I work, run a business, or am a director of a Cyprus tax resident company, and this did not end before 31 December",
+      c60e: "(e) I keep a permanent home in Cyprus (owned or rented)",
+      daysIn: "Days in Cyprus", daysOut: "Days outside Cyprus", daysYear: "Days in the year",
+      r183: "183-day rule (more than 183 days)", r60: "60-day rule (at least 60 days + conditions)", met: "Met", notMet: "Not met",
+      verdictYes183: "Likely Cyprus tax resident under the 183-day rule.", verdictYes60: "Likely Cyprus tax resident under the 60-day rule.",
+      verdictNo: "Neither rule is met on these dates and answers.", need: "Days still needed for 184", saved: "Your trips are saved in this browser only."
+    },
+    ru: {
+      gross: "Зарплата брутто в месяц (EUR)", pays: "Зарплат в году", pay12: "12 зарплат", pay13: "13 зарплат (13-я зарплата)",
+      ex50: "Освобождение 50%, статья 8(23A): доход от работы свыше €55 000 и первая работа на Кипре после периода нерезидентства",
+      grossYear: "Брутто за год", siEe: "Соцстрахование 8,8% (потолок €68 904)", gesyEe: "ГЕСИ 2,65%", deduct: "Вычет взносов (не больше 1/5)",
+      exempt50: "Освобождение 50%", taxable: "Налогооблагаемый доход", itaxY: "Подоходный налог за год", netY: "На руки за год", netM: "На руки в месяц (÷ 12)",
+      netPer: "На руки с одной зарплаты", effRate: "Все удержания, доля от брутто", employer: "Расходы работодателя за год (соцстрах 8,8%, ГЕСИ 2,9%, фонд сплочённости 2%, фонд сокращений 1,2%, HRDA 0,5%)",
+      salaryNote: "Шкала 2026 года по закону 244(I)/2025; в 2027 году та же, если закон не изменят. Семейные вычеты 2026 года и фонд отпусков не учтены.",
+      year: "Налоговый год", trips: "Поездки за границу (выезд с Кипра → возвращение)", left: "Выезд с Кипра", back: "Возвращение",
+      addTrip: "Добавить поездку", remove: "Удалить", emptyHint: "Оставьте «Выезд» пустым, если 1 января вы были за границей, и «Возвращение» пустым, если 31 декабря вы ещё за границей.",
+      c60a: "(a) Я не находился(ась) ни в одной другой стране больше 183 дней в сумме за этот год",
+      c60b: "(b) Я не налоговый резидент другой страны в этом году",
+      c60d: "(d) Я работаю, веду бизнес или директор кипрской компании-резидента, и это не прекратилось до 31 декабря",
+      c60e: "(e) У меня есть постоянное жильё на Кипре (своё или арендованное)",
+      daysIn: "Дней на Кипре", daysOut: "Дней вне Кипра", daysYear: "Дней в году",
+      r183: "Правило 183 дней (больше 183 дней)", r60: "Правило 60 дней (не меньше 60 дней + условия)", met: "Выполнено", notMet: "Не выполнено",
+      verdictYes183: "Скорее всего, вы налоговый резидент Кипра по правилу 183 дней.", verdictYes60: "Скорее всего, вы налоговый резидент Кипра по правилу 60 дней.",
+      verdictNo: "По этим датам и ответам ни одно правило не выполнено.", need: "Сколько дней не хватает до 184", saved: "Поездки сохраняются только в этом браузере."
+    },
+    el: {
+      gross: "Μικτός μηνιαίος μισθός (EUR)", pays: "Μισθοί τον χρόνο", pay12: "12 μισθοί", pay13: "13 μισθοί (13ος μισθός)",
+      ex50: "Απαλλαγή 50%, άρθρο 8(23A): εισόδημα από εργασία πάνω από €55.000 και πρώτη εργασία στην Κύπρο μετά από περίοδο μη κατοικίας",
+      grossYear: "Μικτά τον χρόνο", siEe: "Κοινωνικές Ασφαλίσεις 8,8% (όριο €68.904)", gesyEe: "ΓεΣΥ 2,65%", deduct: "Έκπτωση εισφορών (έως 1/5)",
+      exempt50: "Απαλλαγή 50%", taxable: "Φορολογητέο εισόδημα", itaxY: "Φόρος εισοδήματος τον χρόνο", netY: "Καθαρά τον χρόνο", netM: "Καθαρά τον μήνα (÷ 12)",
+      netPer: "Καθαρά ανά μισθό", effRate: "Συνολικές κρατήσεις, ποσοστό του μικτού", employer: "Κόστος εργοδότη τον χρόνο (ΚΑ 8,8%, ΓεΣΥ 2,9%, Συνοχή 2%, Πλεονάζον 1,2%, ΑνΑΔ 0,5%)",
+      salaryNote: "Κλίμακα 2026 από τον Νόμο 244(I)/2025· ίδια και το 2027 αν δεν τροποποιηθεί. Οι οικογενειακές εκπτώσεις του 2026 και το Ταμείο Αδειών δεν περιλαμβάνονται.",
+      year: "Φορολογικό έτος", trips: "Ταξίδια στο εξωτερικό (αναχώρηση → επιστροφή)", left: "Αναχώρηση από Κύπρο", back: "Επιστροφή",
+      addTrip: "Προσθήκη ταξιδιού", remove: "Αφαίρεση", emptyHint: "Αφήστε κενή την «Αναχώρηση» αν την 1η Ιανουαρίου ήσασταν στο εξωτερικό, και την «Επιστροφή» αν στις 31 Δεκεμβρίου είστε ακόμη έξω.",
+      c60a: "(α) Δεν έμεινα σε κανένα άλλο κράτος πάνω από 183 ημέρες συνολικά φέτος",
+      c60b: "(β) Δεν είμαι φορολογικός κάτοικος άλλου κράτους φέτος",
+      c60d: "(δ) Εργάζομαι, ασκώ επιχείρηση ή είμαι διευθυντής εταιρείας κατοίκου Κύπρου, και αυτό δεν τερματίστηκε πριν τις 31 Δεκεμβρίου",
+      c60e: "(ε) Διατηρώ μόνιμη κατοικία στην Κύπρο (ιδιόκτητη ή ενοικιαζόμενη)",
+      daysIn: "Ημέρες στην Κύπρο", daysOut: "Ημέρες εκτός Κύπρου", daysYear: "Ημέρες του έτους",
+      r183: "Κανόνας 183 ημερών (πάνω από 183)", r60: "Κανόνας 60 ημερών (τουλάχιστον 60 + όροι)", met: "Πληρείται", notMet: "Δεν πληρείται",
+      verdictYes183: "Πιθανότατα φορολογικός κάτοικος Κύπρου με τον κανόνα των 183 ημερών.", verdictYes60: "Πιθανότατα φορολογικός κάτοικος Κύπρου με τον κανόνα των 60 ημερών.",
+      verdictNo: "Με αυτές τις ημερομηνίες και απαντήσεις δεν πληρείται κανένας κανόνας.", need: "Ημέρες που λείπουν για τις 184", saved: "Τα ταξίδια αποθηκεύονται μόνο σε αυτόν τον browser."
+    }
+  }[lang];
+  for (var tk in TX) { if (Object.prototype.hasOwnProperty.call(TX, tk)) T[tk] = TX[tk]; }
 
   function money(n) {
     if (!isFinite(n)) return "—";
@@ -406,7 +463,48 @@
     return portion * 0.05 + Math.max(0, price - portion) * 0.19;
   }
 
+
+  var TRIP_KEY = "mycytax-residency-trips";
+  function tripRow(a, b) {
+    return '<div class="trip" style="display:flex;gap:8px;flex-wrap:wrap;align-items:end;margin:6px 0">' +
+      '<label class="fld"><span>' + T.left + '</span><input type="date" class="tl" value="' + (a || "") + '"></label>' +
+      '<label class="fld"><span>' + T.back + '</span><input type="date" class="tb" value="' + (b || "") + '"></label>' +
+      '<button type="button" class="rm">' + T.remove + "</button></div>";
+  }
+  function readTrips() {
+    var rowsEl = document.querySelectorAll("#trips .trip"), res = [];
+    for (var i = 0; i < rowsEl.length; i++) {
+      var a = rowsEl[i].querySelector(".tl").value, b = rowsEl[i].querySelector(".tb").value;
+      if (a || b) res.push([a, b]);
+    }
+    return res;
+  }
+  function saveTrips(list) { try { localStorage.setItem(TRIP_KEY, JSON.stringify(list)); } catch (err) {} }
+  function loadTrips() { try { return JSON.parse(localStorage.getItem(TRIP_KEY) || "[]"); } catch (err) { return []; } }
+  function setupTrips() {
+    var box = document.getElementById("trips");
+    if (!box) return;
+    var saved = loadTrips();
+    if (!saved.length) saved = [["", ""]];
+    box.innerHTML = saved.map(function (t) { return tripRow(t[0], t[1]); }).join("");
+    document.getElementById("addtrip").addEventListener("click", function () { box.insertAdjacentHTML("beforeend", tripRow("", "")); });
+    box.addEventListener("click", function (ev) { if (ev.target.className === "rm") { ev.target.parentNode.parentNode.removeChild(ev.target.parentNode); run(); } });
+    box.addEventListener("change", function () { run(); });
+  }
   var forms = {
+    salary: function () {
+      return field("gross", T.gross, qnum(["gross", "salary"]) || "3000") +
+        '<label class="fld" for="pays"><span>' + T.pays + '</span><select id="pays"><option value="12">' + T.pay12 + '</option><option value="13">' + T.pay13 + "</option></select></label>" +
+        check("ex50", T.ex50, false);
+    },
+    residency: function () {
+      var y = new Date().getFullYear();
+      var opts = "";
+      for (var yy = y + 1; yy >= y - 3; yy--) opts += '<option value="' + yy + '"' + (yy === y ? " selected" : "") + ">" + yy + "</option>";
+      return '<label class="fld" for="ryear"><span>' + T.year + '</span><select id="ryear">' + opts + "</select></label>" +
+        '<fieldset class="choices"><legend>' + T.trips + '</legend><div id="trips"></div><button type="button" class="go" id="addtrip">' + T.addTrip + '</button><p class="fine">' + T.emptyHint + "</p></fieldset>" +
+        check("c60a", T.c60a, false) + check("c60b", T.c60b, false) + check("c60d", T.c60d, false) + check("c60e", T.c60e, false);
+    },
     transfer: function () {
       return field("value", T.value, qnum(["value", "price"]) || "200000") +
         radio("vat", "vatNo", T.vatNo, true) + radio("vat", "vatYes", T.vatYes, false) +
@@ -611,6 +709,65 @@
       list.push([T.grCo, money(prof * 0.22)]);
       list.push([T.uaeCo, money(uaeCorp)]);
       list.push(["", T.compareNote]);
+    } else if (kind === "salary") {
+      var paysN = parseInt(document.getElementById("pays").value, 10) || 12;
+      var grossY = Math.max(0, num("gross")) * paysN;
+      var siY = Math.min(grossY, 68904) * 0.088;
+      var gesyY = Math.min(grossY, 180000) * 0.0265;
+      var base = grossY;
+      var ex = 0;
+      if (document.getElementById("ex50").checked && grossY > 55000) { ex = grossY * 0.5; base = grossY - ex; }
+      var ded = Math.min(siY + gesyY, base / 5);
+      var taxableS = Math.max(0, base - ded);
+      var itY = incomeTax(taxableS);
+      var netYv = grossY - siY - gesyY - itY;
+      var emp = Math.min(grossY, 68904) * (0.088 + 0.012 + 0.005) + Math.min(grossY, 180000) * 0.029 + grossY * 0.02;
+      list.push([T.grossYear, money(grossY)]);
+      list.push([T.siEe, money(siY)]);
+      list.push([T.gesyEe, money(gesyY)]);
+      if (ex > 0) list.push([T.exempt50, money(ex)]);
+      list.push([T.deduct, money(ded)]);
+      list.push([T.taxable, money(taxableS)]);
+      list.push([T.itaxY, money(itY)]);
+      list.push([T.netY, "<strong>" + money(netYv) + "</strong>"]);
+      list.push([T.netM, "<strong>" + money(netYv / 12) + "</strong>"]);
+      if (paysN !== 12) list.push([T.netPer, money(netYv / paysN)]);
+      list.push([T.effRate, grossY > 0 ? ((grossY - netYv) / grossY * 100).toFixed(1).replace(".", lang === "en" ? "." : ",") + "%" : "—"]);
+      list.push([T.employer, money(grossY + emp)]);
+      list.push(["", T.salaryNote]);
+    } else if (kind === "residency") {
+      var yr = parseInt(document.getElementById("ryear").value, 10);
+      var start = Date.UTC(yr, 0, 1), DAY = 86400000;
+      var nDays = Math.round((Date.UTC(yr + 1, 0, 1) - start) / DAY);
+      var out = new Array(nDays), arrival = new Array(nDays), sameOut = new Array(nDays);
+      var tr = readTrips();
+      saveTrips(tr);
+      tr.forEach(function (t) {
+        var d = t[0] ? Math.round((Date.parse(t[0]) - start) / DAY) : -1;
+        var r = t[1] ? Math.round((Date.parse(t[1]) - start) / DAY) : nDays;
+        if (isNaN(d) || isNaN(r) || r < d) return;
+        if (d === r) { if (d >= 0 && d < nDays) sameOut[d] = true; return; }
+        for (var k = Math.max(d, 0); k < Math.min(r, nDays); k++) out[k] = true;
+        if (r >= 0 && r < nDays) arrival[r] = true;
+      });
+      var outside = 0;
+      for (var k2 = 0; k2 < nDays; k2++) {
+        var o = out[k2] && !arrival[k2];
+        if (sameOut[k2]) o = true;
+        if (o) outside++;
+      }
+      var inside = nDays - outside;
+      var ok183 = inside > 183;
+      var conds = ["c60a", "c60b", "c60d", "c60e"].every(function (id) { return document.getElementById(id).checked; });
+      var ok60 = inside >= 60 && conds && !ok183;
+      list.push([T.daysYear, String(nDays)]);
+      list.push([T.daysOut, String(outside)]);
+      list.push([T.daysIn, "<strong>" + inside + "</strong>"]);
+      list.push([T.r183, ok183 ? T.met : T.notMet]);
+      if (!ok183) list.push([T.need, String(184 - inside)]);
+      list.push([T.r60, (inside >= 60 && conds) ? T.met : T.notMet]);
+      list.push(["", "<strong>" + (ok183 ? T.verdictYes183 : (ok60 ? T.verdictYes60 : T.verdictNo)) + "</strong>"]);
+      list.push(["", T.saved]);
     }
     var consult = root.getAttribute("data-consult");
     var line = consult ? '<p class="consult"><a href="' + consult + '">' + T.consult + "</a></p>" : "";
@@ -623,5 +780,6 @@
     e.preventDefault();
     run();
   });
+  setupTrips();
   run();
 })();

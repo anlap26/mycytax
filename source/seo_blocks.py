@@ -731,3 +731,13 @@ CALC_BLOCKS = {
   },
  },
 }
+
+# Net salary and tax residency calculators (added December 2026).
+import calc_extra as _extra
+CALC_BLOCKS.update(_extra.BLOCKS_NEW)
+CALC_RELATED.update(_extra.RELATED_NEW)
+GUIDE_RELATED["tax-residency"] = ["tax-residency", "non-dom", "compare-countries"]
+GUIDE_RELATED["taxes-overview"] = ["net-salary", "transfer-fees", "vat", "rental-yield", "capital-gains"]
+GUIDE_RELATED["for-foreigners/relocating"] = ["net-salary", "tax-residency", "non-dom", "compare-countries"]
+GUIDE_RELATED["for-foreigners/tax-residency-certificate"] = ["tax-residency", "non-dom", "compare-countries"]
+GUIDE_RELATED["resident-handbook/income-tax-return"] = ["net-salary", "tax-residency"]

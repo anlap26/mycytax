@@ -169,7 +169,7 @@ class EmbedTests(unittest.TestCase):
         self.assertNotIn("/embed/index.html", allowed)
         # The noindex header is on the frames, not on the whole site.
         self.assertIn("X-Robots-Tag: noindex, follow", text)
-        head, _rest = text.split("/embed/transfer-fees", 1)
+        head, _rest = text.split("/embed/" + build.CALC_ORDER[0], 1)
         self.assertNotIn("noindex", head)
 
 

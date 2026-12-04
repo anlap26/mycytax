@@ -189,7 +189,7 @@ DISCLAIMER = {
  "el": "Τα ποσά σε αυτόν τον ιστότοπο προέρχονται από τις επίσημες και πρωτογενείς πηγές που συνδέονται σε κάθε σελίδα και περιγράφουν όσα έχουν δημοσιευτεί για το 2026. Είναι γενική πληροφόρηση, όχι νομική, φορολογική ή επενδυτική συμβουλή, ούτε βεβαίωση του Κτηματολογίου ή του Τμήματος Φορολογίας. Οι κανόνες, οι απαλλαγές και τα τοπικά τέλη αλλάζουν, και μια συναλλαγή μπορεί να ξεφεύγει από τη συνηθισμένη περίπτωση. Ελέγξτε τη συνδεδεμένη πηγή και ζητήστε συμβουλή για τα δικά σας γεγονότα πριν βασιστείτε σε αποτέλεσμα.",
 }
 
-CALC_ORDER = ["transfer-fees", "stamp-duty", "vat", "capital-gains", "rental-yield", "mortgage", "non-dom", "company-or-self-employed", "purchase-costs", "compare-countries"]
+CALC_ORDER = ["net-salary", "transfer-fees", "stamp-duty", "vat", "capital-gains", "rental-yield", "mortgage", "non-dom", "tax-residency", "company-or-self-employed", "purchase-costs", "compare-countries"]
 CALCS = {
  "transfer-fees": {
     "en": ("Property transfer fees", "Land Registry transfer fees on a Cyprus purchase, including the 50% reduction when VAT is not charged and the exemption when it is."),
@@ -256,6 +256,10 @@ CALC_IDS = {
  "purchase-costs": "purchase",
  "compare-countries": "compare",
 }
+
+import calc_extra
+CALCS.update(calc_extra.CALCS_NEW)
+CALC_IDS.update(calc_extra.CALC_IDS_NEW)
 
 # Copy for /embed/ and the box under each calculator. The English powered-by
 # line and the English snippet anchor are the backlink text publishers paste.
@@ -2453,6 +2457,7 @@ def calc_page(lang, slug):
         "el": "Ο φόρος φυσικού προσώπου στην Κύπρο χρησιμοποιεί τις κλίμακες 2026 του Business in Cyprus. Η Πορτογαλία χρησιμοποιεί τους οριακούς συντελεστές 2026 του Decreto-Lei n.º 212/2026, επί rendimento coletável, χωρίς εκπτώσεις. Η γραμμή ΗΑΕ για φυσικό πρόσωπο είναι μηδέν: η επίσημη κυβερνητική πύλη γράφει ότι τα ΗΑΕ δεν επιβάλλουν φόρο εισοδήματος σε φυσικά πρόσωπα (σελίδα με ημερομηνία 28 Οκτωβρίου 2026). Συντελεστής που πληκτρολογείτε είναι δικός σας αριθμός, όχι συντελεστής που έλεγξε αυτός ο ιστότοπος. Οι εταιρικοί συντελεστές είναι μόνο οι γενικοί: Κύπρος 15% από τον πίνακα του Τμήματος Φορολογίας για το 2026· Μάλτα 35% στη σελίδα της Malta Tax and Customs Administration, τελευταία ενημέρωση 8 Οκτωβρίου 2025, χωρίς επιστροφή στον μέτοχο· Πορτογαλία 19% για το 2026 στην ηπειρωτική χώρα κατά τον Lei n.º 64/2025 και τον πίνακα του Portal das Finanças για το 2026· Ελλάδα 22% για νομικά πρόσωπα από το φορολογικό έτος 2021, στον οδηγό του Υπουργείου Εθνικής Οικονομίας και Οικονομικών· ΗΑΕ 9%, και η μηδενική ζώνη έως 375.000 ντιρχάμ εφαρμόζεται μόνο στο ποσό σε ευρώ που πληκτρολογείτε, γιατί αυτή η σελίδα δεν δημοσιεύει ισοτιμία. Οι προσωπικές κλίμακες της Μάλτας για το 2026 και τα μεσαία κλιμάκια της ελληνικής κλίμακας 2026 που εξαρτώνται από τέκνα δεν υπολογίζονται. Οι κοινωνικές ασφαλίσεις δεν περιλαμβάνονται.",
      },
     }
+    notes.update(calc_extra.NOTES_NEW)
     note = notes[slug][lang]
     offer = calc_offer(lang, slug)
     answer_html, after_html, block = calc_intent(lang, slug)
@@ -2952,7 +2957,7 @@ def sources_for(path):
     if parts[0] == "real-estate":
         return ["source/build.py", "data/properties.json"]
     if parts[0] == "calculators" and len(parts) == 2:
-        return ["source/build.py", "source/static/calc.js"]
+        return ["source/build.py", "source/static/calc.js", "source/calc_extra.py"]
     return ["source/build.py"]
 
 def page_lastmod(path):
