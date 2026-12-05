@@ -2258,10 +2258,25 @@ def embed_page(lang, slug):
         raise SystemExit(f"no calculator id for embed: {slug}")
     title, _desc = CALCS[slug][lang]
     embed, full = embed_paths(lang, slug)
+    block = (seo_blocks.CALC_BLOCKS.get(slug) or {}).get(lang)
+    kw = (block or {}).get("keywords") or title
+    app_ld = {"@context": "https://schema.org", "@type": ["WebApplication", "SoftwareApplication"],
+              "name": title, "applicationCategory": "FinanceApplication", "operatingSystem": "Web",
+              "url": absu(full), "description": _desc, "inLanguage": lang, "keywords": kw,
+              "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+              "isAccessibleForFree": True, "publisher": org()}
+    # GA4 loads with consent denied by default (cookieless pings); the embed flag separates
+    # use inside other sites' iframes from use on mycytax.com in reports.
+    ga = ga4_snippet()
+    if ga:
+        ga = ga.replace(f'gtag("config","{e(GA4_ID)}");', f'gtag("config","{e(GA4_ID)}",{{embedded:"yes"}});')
     return (
         f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8">'
         f'<meta name="viewport" content="width=device-width,initial-scale=1">'
         f'<meta name="robots" content="noindex,follow">'
+        f'<meta name="keywords" content="{e(kw)}">'
+        f'{consent_bootstrap()}{ga}'
+        f'<script type="application/ld+json">{json.dumps(app_ld, ensure_ascii=False)}</script>'
         f'<meta http-equiv="Content-Security-Policy" content="frame-ancestors *;">'
         f"<title>{e(title)}</title>"
         f'<link rel="canonical" href="{absu(embed)}">'
@@ -2502,7 +2517,8 @@ def calc_page(lang, slug):
 {faq_html}{ad("calc-bottom")}
 {partners_block(lang, "calculators", slug)}{telegram_card(lang)}</main>
 <script src="{href("/assets/calc.js")}" defer></script>'''
-    return page_shell(lang, f"{page_title} | {SITE}", d, path, alt, body, ld)
+    return page_shell(lang, f"{page_title} | {SITE}", d, path, alt, body, ld,
+                      keywords=(block or {}).get("keywords") or f"{t}, {SITE}")
 
 # Google Discover wants a lead image at least 1200px wide. 16:9 is the preferred frame.
 DISCOVER_MIN_W = 1200
