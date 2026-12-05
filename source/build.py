@@ -956,6 +956,14 @@ table.compare th{font-weight:700}
 .crumbs a+a::before,.crumbs a+span::before{content:" / ";color:var(--muted)}
 .related{margin:22px 0;max-width:72ch}
 .related h2{font-family:Georgia,Palatino,serif;font-size:22px;margin:0 0 8px}
+.related-pages{margin:28px 0;max-width:72ch}
+.related-pages h2{font-family:Georgia,Palatino,serif;font-size:22px;margin:0 0 12px}
+.related-pages ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media(min-width:640px){.related-pages ul{grid-template-columns:1fr 1fr}}
+.related-pages li a{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit;background:var(--card)}
+.related-pages li a:hover{border-color:var(--pine2)}
+.related-pages .rel-title{font-weight:700;color:var(--pine)}
+.related-pages .rel-desc{display:block;margin-top:4px;color:var(--muted);font-size:14.5px;line-height:1.4}
 .src{background:var(--card);border-left:4px solid var(--pine2);padding:12px 14px;margin:22px 0;border-radius:0 12px 12px 0}
 .src h2{margin:0 0 6px;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
 .src ul{margin:0;padding-left:18px}
@@ -2370,6 +2378,125 @@ def _link_list(lang, pairs):
         if label and path
     )
 
+
+RELATED_H = {"en": "Related guides", "ru": "Читайте также", "el": "Διαβάστε επίσης"}
+_REL_STOP = {
+    "the","a","an","and","or","of","to","in","on","for","with","from","by","at","is","are",
+    "was","were","be","this","that","it","as","its","your","you","our","new","how","what",
+    "why","when","where","who","can","will","may","not","into","over","after","before",
+    "about","than","then","also","more","most","some","any","all","out","up","if","but",
+    "cyprus","кипр","кипра","кипре","кипру","κύπρος","κύπρο","tax","taxes","calculator",
+    "guide","guides","налог","налоги","калькулятор","гайд","φόρος","φόροι","οδηγός",
+    "и","в","на","по","с","для","или","как","что","это","от","из","за","к","о","об",
+    "και","το","η","ο","να","σε","με","από","για","τα","τις","τον","την","του","της",
+}
+_REL_CATALOG = None
+
+def _rel_tokens(*parts):
+    text = " ".join(str(x) for x in parts if x)
+    text = re.sub(r"[-_/]+", " ", text.lower())
+    words = re.findall(r"[a-zа-яёά-ω]{3,}", text, re.I)
+    return {w.casefold() for w in words if w.casefold() not in _REL_STOP}
+
+def related_catalog():
+    """Guides and calculators in all languages. Rebuilt each process; safe to call often."""
+    global _REL_CATALOG
+    if _REL_CATALOG is not None:
+        return _REL_CATALOG
+    items = []
+    for slug, g in GUIDES.items():
+        titles, descs, missing = {}, {}, set(g.get("missing") or ())
+        for lang in ("en", "ru", "el"):
+            if lang in missing:
+                continue
+            meta, _ = load_md(lang, slug)
+            titles[lang] = meta["title"]
+            descs[lang] = meta.get("description") or ""
+        items.append({"kind": "guide", "slug": slug, "section": slug.split("/")[0],
+                      "titles": titles, "descs": descs, "missing": missing,
+                      "path": f"/guides/{slug}/"})
+    for slug, c in CALCS.items():
+        items.append({"kind": "calc", "slug": slug, "section": "calculators",
+                      "titles": {lang: c[lang][0] for lang in ("en", "ru", "el")},
+                      "descs": {lang: c[lang][1] for lang in ("en", "ru", "el")},
+                      "missing": set(), "path": f"/calculators/{slug}/"})
+    _REL_CATALOG = items
+    return items
+
+def _rel_score(cur, other, lang):
+    score = 0
+    if cur and other["section"] == cur["section"]:
+        score += 80
+    if cur and other["kind"] == cur["kind"] == "guide":
+        score += 60
+    if cur and other["kind"] == cur["kind"] == "calc":
+        score += 50
+    if cur:
+        score += 8 * len(_rel_tokens(cur["slug"], cur["titles"].get(lang, ""), cur["descs"].get(lang, ""))
+                         & _rel_tokens(other["slug"], other["titles"].get(lang, ""), other["descs"].get(lang, "")))
+    return score
+
+def pick_related_pages(lang, kind, slug, exclude_paths=None, n=6):
+    cur_path = loc(lang, f"/guides/{slug}/" if kind == "guide" else f"/calculators/{slug}/")
+    exclude = set(exclude_paths or [])
+    exclude.add(cur_path)
+    items = [x for x in related_catalog() if lang not in x["missing"] and loc(lang, x["path"]) not in exclude]
+    cur = next((x for x in related_catalog() if x["kind"] == kind and x["slug"] == slug), None)
+    scored = sorted(items, key=lambda x: _rel_score(cur, x, lang), reverse=True)
+    picked = []
+    if kind == "guide":
+        for x in scored:
+            if x["kind"] == "guide":
+                picked.append(x)
+            if len(picked) >= n:
+                break
+        for x in scored:
+            if len(picked) >= n:
+                break
+            if x not in picked:
+                picked.append(x)
+    else:
+        calcs, guides = [], []
+        for x in scored:
+            if x["kind"] == "guide":
+                if len(guides) < 2:
+                    guides.append(x)
+            elif len(calcs) < 4:
+                calcs.append(x)
+            if len(calcs) >= 4 and len(guides) >= 2:
+                break
+        picked = calcs + guides
+        for x in scored:
+            if len(picked) >= 4:
+                break
+            if x not in picked:
+                picked.append(x)
+    return picked[:n]
+
+def related_pages_ld(lang, items):
+    if not items:
+        return None
+    return {"@context": "https://schema.org", "@type": "ItemList", "name": RELATED_H[lang],
+            "itemListElement": [
+                {"@type": "ListItem", "position": i, "name": x["titles"][lang],
+                 "url": absu(loc(lang, x["path"]))}
+                for i, x in enumerate(items, 1)]}
+
+def related_pages_html(lang, kind, slug, exclude_paths=None):
+    items = pick_related_pages(lang, kind, slug, exclude_paths=exclude_paths)
+    if not items:
+        return ""
+    lis = []
+    for x in items:
+        path = href(loc(lang, x["path"]))
+        title = e(x["titles"][lang])
+        desc = e(x["descs"][lang][:160]) if x["descs"].get(lang) else ""
+        desc_html = f'<span class="rel-desc">{desc}</span>' if desc else ""
+        lis.append(f'<li><a href="{path}"><span class="rel-title">{title}</span>{desc_html}</a></li>')
+    return (f'<!-- related:start --><section class="related related-pages" aria-labelledby="related-h">'
+            f'<h2 id="related-h">{e(RELATED_H[lang])}</h2><ul>{"".join(lis)}</ul>'
+            f'</section><!-- related:end -->')
+
 def related_calculations(lang, slug):
     """Links from a calculator to the next calculation and the guide that owns the rule."""
     spec = seo_blocks.CALC_RELATED.get(slug) or {}
@@ -2501,6 +2628,10 @@ def calc_page(lang, slug):
            **({"keywords": block["keywords"]} if block and block.get("keywords") else {})},
           {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
               {"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q, a in faqs]}]
+    rel_items = pick_related_pages(lang, "calc", slug)
+    rel_list = related_pages_ld(lang, rel_items)
+    if rel_list:
+        ld.append(rel_list)
     faq_html = f'<section class="faq"><h2>{e(seo_blocks.HEADINGS[lang]["questions"])}</h2>' + "".join(
         f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in faqs) + "</section>"
     body = f'''<main id="main" class="wrap page">{crumb_nav(lang, path, page_title)}
@@ -2514,6 +2645,7 @@ def calc_page(lang, slug):
 {consult_card(lang, {"capital-gains":"Capital gains tax","rental-yield":"Rental income tax"}.get(slug, ""))}
 <div class="body"><h2>{e(u["sources"])}</h2><p>{note}</p>{compare_country_links(lang) if slug == "compare-countries" else ""}</div>
 {related_calculations(lang, slug)}
+{related_pages_html(lang, "calc", slug)}
 {faq_html}{ad("calc-bottom")}
 {partners_block(lang, "calculators", slug)}{telegram_card(lang)}</main>
 <script src="{href("/assets/calc.js")}" defer></script>'''
@@ -2743,6 +2875,10 @@ def guide_page(lang, slug, words_out):
     if faqs:
         ld.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
             {"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q, a in faqs]})
+    rel_items = pick_related_pages(lang, "guide", slug)
+    rel_list = related_pages_ld(lang, rel_items)
+    if rel_list:
+        ld.append(rel_list)
     steps = GUIDES[slug]["text"][lang].get("howto") or []
     if steps:
         ld.append({"@context":"https://schema.org","@type":"HowTo","name":meta["title"],
@@ -2786,6 +2922,7 @@ def guide_page(lang, slug, words_out):
 {related_from_guide(lang, slug)}
 {faq_html}
 {sources_html}
+{related_pages_html(lang, "guide", slug)}
 {lead_card(lang)}
 {consult_card(lang)}
 {ad("guide-bottom")}
@@ -3666,6 +3803,7 @@ def salary_amount_page(lang, g):
 <h2>{e(T["calc_h"])}</h2><p><a href="{href(calc_path)}?gross={g}">{e(T["calc_a"].format(**ctx))}</a></p></section>
 {lead_card(lang)}
 <section class="related"><h2>{e(T["by_amount"])}</h2><ul>{others}</ul><h2>{e(seo_blocks.HEADINGS[lang]["related_g"])}</h2><ul>{glinks}</ul></section>
+{related_pages_html(lang, "calc", "net-salary")}
 {faq_html}{ad("calc-bottom")}{telegram_card(lang)}</main>'''
     return page_shell(lang, f"{title} | {SITE}", desc, path, alt, body, ld, keywords=T["kw"].format(**ctx))
 

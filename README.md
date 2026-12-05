@@ -123,3 +123,8 @@ The bot token is the repository secret `TELEGRAM_BOT_TOKEN`. If that secret is m
 ## Form
 
 The contact form posts to FormSubmit at info@mycytax.com. The first submission sends a confirmation email to that address. Messages are not delivered until that link is opened.
+
+
+## Related pages
+
+Every guide and calculator ends with a same-language «Читайте также» / Related guides / Διαβάστε επίσης block (4–6 links). It is built automatically by `source/build.py` (`related_pages_html`). After a daily batch, the **Build site** workflow refreshes the blocks. Locally: `python3 source/build.py`.
