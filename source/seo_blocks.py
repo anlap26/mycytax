@@ -829,3 +829,6 @@ CALC_BLOCKS["mortgage"]["ru"]["table"] = mortgage_table("ru")
 for _k in ("purchase-costs", "transfer-fees"):
     if "mortgage" not in CALC_RELATED[_k]["calcs"]:
         CALC_RELATED[_k]["calcs"].append("mortgage")
+
+GUIDE_RELATED["for-foreigners/cyprus-citizenship-naturalisation"] = ["citizenship-eligibility", "tax-residency", "non-dom", "compare-countries"]
+GUIDE_RELATED["for-foreigners/relocating"] = ["net-salary", "tax-residency", "citizenship-eligibility", "non-dom"]

@@ -141,6 +141,21 @@
   Content-Security-Policy: frame-ancestors *
   X-Robots-Tag: noindex, follow
 
+/embed/citizenship-eligibility
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/embed/citizenship-eligibility/
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/embed/citizenship-eligibility/index.html
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
 /embed/company-or-self-employed
   X-Frame-Options: ALLOWALL
   Content-Security-Policy: frame-ancestors *
@@ -321,6 +336,21 @@
   Content-Security-Policy: frame-ancestors *
   X-Robots-Tag: noindex, follow
 
+/ru/embed/citizenship-eligibility
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/ru/embed/citizenship-eligibility/
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/ru/embed/citizenship-eligibility/index.html
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
 /ru/embed/company-or-self-employed
   X-Frame-Options: ALLOWALL
   Content-Security-Policy: frame-ancestors *
@@ -497,6 +527,21 @@
   X-Robots-Tag: noindex, follow
 
 /el/embed/tax-residency/index.html
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/el/embed/citizenship-eligibility
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/el/embed/citizenship-eligibility/
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/el/embed/citizenship-eligibility/index.html
   X-Frame-Options: ALLOWALL
   Content-Security-Policy: frame-ancestors *
   X-Robots-Tag: noindex, follow

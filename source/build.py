@@ -189,7 +189,7 @@ DISCLAIMER = {
  "el": "Τα ποσά σε αυτόν τον ιστότοπο προέρχονται από τις επίσημες και πρωτογενείς πηγές που συνδέονται σε κάθε σελίδα και περιγράφουν όσα έχουν δημοσιευτεί για το 2026. Είναι γενική πληροφόρηση, όχι νομική, φορολογική ή επενδυτική συμβουλή, ούτε βεβαίωση του Κτηματολογίου ή του Τμήματος Φορολογίας. Οι κανόνες, οι απαλλαγές και τα τοπικά τέλη αλλάζουν, και μια συναλλαγή μπορεί να ξεφεύγει από τη συνηθισμένη περίπτωση. Ελέγξτε τη συνδεδεμένη πηγή και ζητήστε συμβουλή για τα δικά σας γεγονότα πριν βασιστείτε σε αποτέλεσμα.",
 }
 
-CALC_ORDER = ["net-salary", "transfer-fees", "stamp-duty", "vat", "capital-gains", "rental-yield", "mortgage", "non-dom", "tax-residency", "company-or-self-employed", "purchase-costs", "compare-countries"]
+CALC_ORDER = ["net-salary", "transfer-fees", "stamp-duty", "vat", "capital-gains", "rental-yield", "mortgage", "non-dom", "tax-residency", "citizenship-eligibility", "company-or-self-employed", "purchase-costs", "compare-countries"]
 CALCS = {
  "transfer-fees": {
     "en": ("Property transfer fees", "Land Registry transfer fees on a Cyprus purchase, including the 50% reduction when VAT is not charged and the exemption when it is."),
@@ -2854,6 +2854,15 @@ def guide_figure(lang, slug):
     return (f'<figure class="guide-fig"><img src="{href("/assets/guides/" + src)}" alt="{e(alt)}"{wh} loading="lazy">'
             f"<figcaption>{cap}</figcaption></figure>")
 
+# Search keywords for guides that carry a keywords meta tag and Article keywords.
+GUIDE_KEYWORDS = {
+    "for-foreigners/cyprus-citizenship-naturalisation": {
+        "en": "Cyprus citizenship by naturalisation, Cyprus citizenship requirements, form M127, Cyprus citizenship exam, Greek B1 Cyprus, 7 years residence Cyprus citizenship, 90 days absence Cyprus citizenship, Cyprus citizenship fees",
+        "ru": "гражданство Кипра по натурализации, требования гражданства Кипра, форма M127, экзамен на гражданство Кипра, греческий B1 Кипр, 7 лет проживания гражданство Кипра, 90 дней отсутствия, сборы за гражданство Кипра",
+        "el": "πολιτογράφηση Κύπρος, προϋποθέσεις κυπριακής υπηκοότητας, έντυπο M127, εξέταση πολιτογράφησης Κύπρος, ελληνικά B1, 7 έτη διαμονής, 90 ημέρες απουσίας, τέλη πολιτογράφησης",
+    },
+}
+
 def guide_page(lang, slug, words_out):
     u = UI[lang]
     meta, md = load_md(lang, slug)
@@ -2929,7 +2938,10 @@ def guide_page(lang, slug, words_out):
 {partners_block(lang, "guides", slug)}{telegram_card(lang)}
 {news_block(lang)}</article></main>'''
     robots = "noindex,follow" if lang in GUIDES[slug]["missing"] else "index,follow,max-image-preview:large"
-    return page_shell(lang, f'{meta["title"]} | {SITE}', meta["description"], path, alt, body, ld, robots=robots, share=lead)
+    kw = GUIDE_KEYWORDS.get(slug, {}).get(lang)
+    if kw:
+        ld[0]["keywords"] = kw
+    return page_shell(lang, f'{meta["title"]} | {SITE}', meta["description"], path, alt, body, ld, robots=robots, share=lead, keywords=kw)
 
 def static_page(lang, slug):
     title, desc, paras = PAGES[slug]["text"][lang]

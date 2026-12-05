@@ -371,6 +371,43 @@
   }[lang];
   for (var tk in TX) { if (Object.prototype.hasOwnProperty.call(TX, tk)) T[tk] = TX[tk]; }
 
+  var NT = {
+    en: {
+      natNote: "A planning estimate from the Ministry of the Interior rules, not a decision on your application.", natRoute: "Route", natStd: "Standard: 7 years of legal residence", natHs3: "Highly qualified employee with Greek B1: 3 years", natHs4: "Highly qualified employee with Greek A2: 4 years",
+      natStart: "Legal residence in Cyprus started on", natGap: "Months without legal residence since then", natApp: "Planned application date", natAbs: "Days outside Cyprus in the 12 months before the application",
+      natLang: "Greek certificate", natB1: "B1, or a Greek-taught diploma (exempt)", natA2: "A2", natNoLang: "Not yet",
+      natExam: "I hold the Cyprus political and social reality exam certificate with at least 60%", natHome: "I can show suitable accommodation and stable, regular income",
+      natEarliest: "Earliest application date on residence alone", natEarly: "Legal residence before the 12-month window", natNeed: "Required", natAbsLine: "Days outside Cyprus in the 12 months (limit 90)",
+      natLangLine: "Greek language", natExamLine: "Exam certificate (60%)", natHomeLine: "Accommodation and income", natMet: "Met", natNotMet: "Not met",
+      natYears: "y", natMonths: "m", natMissing: "Enter the date your legal residence started.",
+      natYes: "On these answers the residence, absence, language, exam and means conditions are met for the planned date. Good character, intention to reside and the documents are decided by the authority.",
+      natNo: "On these answers at least one condition is not met for the planned date. The earliest date on residence alone is shown above."
+    },
+    ru: {
+      natNote: "Ориентировочный расчёт по правилам Министерства внутренних дел, а не решение по вашему заявлению.", natRoute: "Путь", natStd: "Обычный: 7 лет законного проживания", natHs3: "Высококвалифицированный сотрудник с греческим B1: 3 года", natHs4: "Высококвалифицированный сотрудник с греческим A2: 4 года",
+      natStart: "Законное проживание на Кипре началось", natGap: "Месяцев без законного проживания с тех пор", natApp: "Планируемая дата подачи", natAbs: "Дней вне Кипра за 12 месяцев до подачи",
+      natLang: "Сертификат по греческому", natB1: "B1 или диплом с обучением на греческом (освобождение)", natA2: "A2", natNoLang: "Пока нет",
+      natExam: "У меня есть сертификат экзамена по реалиям Кипра не ниже 60%", natHome: "Могу подтвердить подходящее жильё и стабильный регулярный доход",
+      natEarliest: "Самая ранняя дата подачи только по сроку проживания", natEarly: "Законное проживание до 12-месячного окна", natNeed: "Требуется", natAbsLine: "Дней вне Кипра за 12 месяцев (лимит 90)",
+      natLangLine: "Греческий язык", natExamLine: "Сертификат экзамена (60%)", natHomeLine: "Жильё и доход", natMet: "Выполнено", natNotMet: "Не выполнено",
+      natYears: "г.", natMonths: "мес.", natMissing: "Введите дату начала законного проживания.",
+      natYes: "По этим ответам условия по проживанию, отсутствиям, языку, экзамену и средствам выполнены на планируемую дату. Репутацию, намерение проживать и документы оценивает ведомство.",
+      natNo: "По этим ответам хотя бы одно условие не выполнено на планируемую дату. Самая ранняя дата только по сроку проживания показана выше."
+    },
+    el: {
+      natNote: "Ενδεικτικός υπολογισμός με βάση τους κανόνες του Υπουργείου Εσωτερικών, όχι απόφαση για την αίτησή σας.", natRoute: "Διαδρομή", natStd: "Κανονική: 7 έτη νόμιμης διαμονής", natHs3: "Υψηλά ειδικευμένος εργαζόμενος με ελληνικά B1: 3 έτη", natHs4: "Υψηλά ειδικευμένος εργαζόμενος με ελληνικά A2: 4 έτη",
+      natStart: "Η νόμιμη διαμονή στην Κύπρο ξεκίνησε στις", natGap: "Μήνες χωρίς νόμιμη διαμονή από τότε", natApp: "Προγραμματισμένη ημερομηνία αίτησης", natAbs: "Ημέρες εκτός Κύπρου στους 12 μήνες πριν την αίτηση",
+      natLang: "Πιστοποιητικό ελληνικών", natB1: "B1 ή τίτλος με ελληνική γλώσσα διδασκαλίας (εξαίρεση)", natA2: "A2", natNoLang: "Όχι ακόμη",
+      natExam: "Έχω πιστοποιητικό εξέτασης κυπριακής πραγματικότητας με τουλάχιστον 60%", natHome: "Μπορώ να αποδείξω κατάλληλη στέγαση και σταθερό, τακτικό εισόδημα",
+      natEarliest: "Πρώτη ημερομηνία αίτησης με βάση μόνο τη διαμονή", natEarly: "Νόμιμη διαμονή πριν από το παράθυρο των 12 μηνών", natNeed: "Απαιτείται", natAbsLine: "Ημέρες εκτός Κύπρου στους 12 μήνες (όριο 90)",
+      natLangLine: "Ελληνική γλώσσα", natExamLine: "Πιστοποιητικό εξέτασης (60%)", natHomeLine: "Στέγαση και εισόδημα", natMet: "Πληρείται", natNotMet: "Δεν πληρείται",
+      natYears: "έτ.", natMonths: "μήν.", natMissing: "Συμπληρώστε την ημερομηνία έναρξης της νόμιμης διαμονής.",
+      natYes: "Με αυτές τις απαντήσεις πληρούνται οι προϋποθέσεις διαμονής, απουσιών, γλώσσας, εξέτασης και πόρων για την προγραμματισμένη ημερομηνία. Τον χαρακτήρα, την πρόθεση διαμονής και τα έγγραφα κρίνει η αρχή.",
+      natNo: "Με αυτές τις απαντήσεις δεν πληρούται τουλάχιστον μία προϋπόθεση για την προγραμματισμένη ημερομηνία. Η πρώτη ημερομηνία με βάση μόνο τη διαμονή φαίνεται παραπάνω."
+    }
+  }[lang];
+  for (var nk in NT) { if (Object.prototype.hasOwnProperty.call(NT, nk)) T[nk] = NT[nk]; }
+
   function money(n) {
     if (!isFinite(n)) return "—";
     var neg = n < 0;
@@ -491,7 +528,32 @@
     box.addEventListener("click", function (ev) { if (ev.target.className === "rm") { ev.target.parentNode.parentNode.removeChild(ev.target.parentNode); run(); } });
     box.addEventListener("change", function () { run(); });
   }
+  function isoDate(d) { return d.getUTCFullYear() + "-" + ("0" + (d.getUTCMonth() + 1)).slice(-2) + "-" + ("0" + d.getUTCDate()).slice(-2); }
+  function dateField(id, label, value) {
+    return '<label class="fld" for="' + id + '"><span>' + label + '</span><input type="date" id="' + id + '" value="' + value + '"></label>';
+  }
+  function addMonths(d, n) {
+    var y = d.getUTCFullYear(), m = d.getUTCMonth() + n, day = d.getUTCDate();
+    var last = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+    return new Date(Date.UTC(y, m, Math.min(day, last)));
+  }
+  function monthsBetween(a, b) {
+    var n = (b.getUTCFullYear() - a.getUTCFullYear()) * 12 + (b.getUTCMonth() - a.getUTCMonth());
+    if (b.getUTCDate() < a.getUTCDate()) n--;
+    return n;
+  }
+  function ym(n) { n = Math.max(0, n); return Math.floor(n / 12) + " " + T.natYears + " " + (n % 12) + " " + T.natMonths; }
   var forms = {
+    nat: function () {
+      var now = new Date(), today = new Date(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()));
+      return '<label class="fld" for="route"><span>' + T.natRoute + '</span><select id="route"><option value="84">' + T.natStd + '</option><option value="36">' + T.natHs3 + '</option><option value="48">' + T.natHs4 + "</option></select></label>" +
+        dateField("rstart", T.natStart, isoDate(addMonths(today, -96))) +
+        field("rgap", T.natGap, "0", "1") +
+        dateField("rapp", T.natApp, isoDate(today)) +
+        field("rabs", T.natAbs, "30", "1") +
+        '<label class="fld" for="rlang"><span>' + T.natLang + '</span><select id="rlang"><option value="b1">' + T.natB1 + '</option><option value="a2">' + T.natA2 + '</option><option value="no">' + T.natNoLang + "</option></select></label>" +
+        check("rexam", T.natExam, false) + check("rhome", T.natHome, true);
+    },
     salary: function () {
       return field("gross", T.gross, qnum(["gross", "salary"]) || "3000") +
         '<label class="fld" for="pays"><span>' + T.pays + '</span><select id="pays"><option value="12">' + T.pay12 + '</option><option value="13">' + T.pay13 + "</option></select></label>" +
@@ -768,6 +830,37 @@
       list.push([T.r60, (inside >= 60 && conds) ? T.met : T.notMet]);
       list.push(["", "<strong>" + (ok183 ? T.verdictYes183 : (ok60 ? T.verdictYes60 : T.verdictNo)) + "</strong>"]);
       list.push(["", T.saved]);
+    } else if (kind === "nat") {
+      T.note = T.natNote;
+      var sv = document.getElementById("rstart").value, av = document.getElementById("rapp").value;
+      if (!sv || !av) {
+        list.push(["", T.natMissing]);
+      } else {
+        var sd = new Date(sv + "T00:00:00Z"), ad = new Date(av + "T00:00:00Z");
+        var needM = parseInt(document.getElementById("route").value, 10);
+        var gapM = Math.max(0, Math.round(num("rgap")));
+        var absD = Math.max(0, Math.round(num("rabs")));
+        var langV = document.getElementById("rlang").value;
+        var earliest = addMonths(sd, needM + gapM + 12);
+        var ws = addMonths(ad, -12);
+        var wFrom = addMonths(ws, -120);
+        if (wFrom < sd) wFrom = sd;
+        var legalM = Math.max(0, monthsBetween(wFrom, ws) - gapM);
+        var okRes = legalM >= needM;
+        var okAbs = absD <= 90;
+        var needLang = needM === 36 ? "b1" : (needM === 48 ? "a2" : "b1");
+        var okLang = langV === "b1" || (needLang === "a2" && langV === "a2");
+        var okExam = document.getElementById("rexam").checked;
+        var okHome = document.getElementById("rhome").checked;
+        var lbl = function (ok) { return ok ? T.natMet : T.natNotMet; };
+        list.push([T.natEarliest, "<strong>" + isoDate(earliest) + "</strong>"]);
+        list.push([T.natEarly, ym(legalM) + " (" + T.natNeed + ": " + ym(needM) + ") — " + lbl(okRes)]);
+        list.push([T.natAbsLine, absD + " — " + lbl(okAbs)]);
+        list.push([T.natLangLine, lbl(okLang)]);
+        list.push([T.natExamLine, lbl(okExam)]);
+        list.push([T.natHomeLine, lbl(okHome)]);
+        list.push(["", "<strong>" + ((okRes && okAbs && okLang && okExam && okHome) ? T.natYes : T.natNo) + "</strong>"]);
+      }
     }
     var consult = root.getAttribute("data-consult");
     var line = consult ? '<p class="consult"><a href="' + consult + '">' + T.consult + "</a></p>" : "";
