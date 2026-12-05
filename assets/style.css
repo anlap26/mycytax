@@ -50,6 +50,14 @@ table.compare th{font-weight:700}
 .crumbs a+a::before,.crumbs a+span::before{content:" / ";color:var(--muted)}
 .related{margin:22px 0;max-width:72ch}
 .related h2{font-family:Georgia,Palatino,serif;font-size:22px;margin:0 0 8px}
+.related-pages{margin:28px 0;max-width:72ch}
+.related-pages h2{font-family:Georgia,Palatino,serif;font-size:22px;margin:0 0 12px}
+.related-pages ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media(min-width:640px){.related-pages ul{grid-template-columns:1fr 1fr}}
+.related-pages li a{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit;background:var(--card)}
+.related-pages li a:hover{border-color:var(--pine2)}
+.related-pages .rel-title{font-weight:700;color:var(--pine)}
+.related-pages .rel-desc{display:block;margin-top:4px;color:var(--muted);font-size:14.5px;line-height:1.4}
 .src{background:var(--card);border-left:4px solid var(--pine2);padding:12px 14px;margin:22px 0;border-radius:0 12px 12px 0}
 .src h2{margin:0 0 6px;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
 .src ul{margin:0;padding-left:18px}
