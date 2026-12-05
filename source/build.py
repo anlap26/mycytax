@@ -1174,7 +1174,7 @@ def robots_content(value):
         parts.append("max-image-preview:large")
     return ",".join(parts)
 
-def head(lang, title, desc, path, alt_path, jsonld=None, extra="", robots="index,follow,max-image-preview:large", share=None):
+def head(lang, title, desc, path, alt_path, jsonld=None, extra="", robots="index,follow,max-image-preview:large", share=None, keywords=None):
     u = UI[lang]
     alts = []
     for l in LANGS:
@@ -1224,7 +1224,7 @@ def head(lang, title, desc, path, alt_path, jsonld=None, extra="", robots="index
 <meta name="yandex-verification" content="8dc437c1055c8e9b" />
 <meta name="impact-site-verification" value="04c75eec-b177-4aab-a06b-a7dc4db45d6b">
 <meta name="impact-site-verification" value="91556748-8f38-47b9-874f-f6a1bf0cbe4e">{verify_line}
-<title>{e(title)}</title><meta name="description" content="{e(desc)}">
+<title>{e(title)}</title><meta name="description" content="{e(desc)}">{f'<meta name="keywords" content="{e(keywords)}">' if keywords else ""}
 <link rel="canonical" href="{absu(path)}">
 {chr(10).join(alts)}
 <meta name="robots" content="{e(robots_content(robots))}">
@@ -1584,11 +1584,11 @@ def with_breadcrumbs(lang, path, title, jsonld):
     blocks.append(breadcrumbs(lang, path, title))
     return blocks
 
-def page_shell(lang, title, desc, path, alt, body, jsonld=None, active_path=None, robots="index,follow,max-image-preview:large", share=None):
+def page_shell(lang, title, desc, path, alt, body, jsonld=None, active_path=None, robots="index,follow,max-image-preview:large", share=None, keywords=None):
     def path_for(l, alt=alt):
         return alt(l)
     runtime = affiliate_runtime() if ('data-affiliate="' in (body or "") or 'data-amazon-search="' in (body or "")) else ""
-    return head(lang, title, desc, path, alt, with_breadcrumbs(lang, path, title, jsonld), robots=robots, share=share) + header(lang, path_for) + body + runtime + footer(lang)
+    return head(lang, title, desc, path, alt, with_breadcrumbs(lang, path, title, jsonld), robots=robots, share=share, keywords=keywords) + header(lang, path_for) + body + runtime + footer(lang)
 
 LEAD = {
  "en": dict(h="Local help with your Cyprus property",
@@ -2372,6 +2372,9 @@ def related_calculations(lang, slug):
         blocks += f'<h2>{e(h["related_c"])}</h2><ul>{_link_list(lang, calcs)}</ul>'
     if guides:
         blocks += f'<h2>{e(h["related_g"])}</h2><ul>{_link_list(lang, guides)}</ul>'
+    if slug == "net-salary":
+        h2 = SALARY_T[lang]["by_amount"]
+        blocks += f'<h2>{e(h2)}</h2><ul>{_link_list(lang, [(SALARY_T[lang]["name"].format(g=f"{m:,}".replace(",", " " if lang == "ru" else ("." if lang == "el" else ","))), f"/calculators/net-salary/{m}/") for m in SALARY_AMOUNTS])}</ul>'
     if not blocks:
         return ""
     return f'<section class="related">{blocks}</section>'
@@ -3411,6 +3414,8 @@ def sitemap():
         paths.append(f"/{slug}/")
     for slug in CALC_ORDER:
         paths.append(f"/calculators/{slug}/")
+    for amount in SALARY_AMOUNTS:
+        paths.append(f"/calculators/net-salary/{amount}/")
     for slug in GUIDE_ORDER:
         paths.append(f"/guides/{slug}/")
     urls = [loc(lang, p) for lang in LANGS for p in paths]
@@ -3473,6 +3478,181 @@ def atom_feed(lang):
         "</feed>\n"
     )
 
+# ---- Net pay by gross amount: one page per amount and language (2026 rules, same maths as calc.js) ----
+SALARY_AMOUNTS = (2000, 2500, 3000, 4000)
+SALARY_COMPARE = (1500, 2000, 2500, 3000, 3500, 4000, 5000)
+
+def salary_calc(monthly, pays=12):
+    gross = monthly * pays
+    si = min(gross, 68904) * 0.088
+    gesy = min(gross, 180000) * 0.0265
+    ded = min(si + gesy, gross / 5)
+    taxable = max(0, gross - ded)
+    left, tax = taxable, 0.0
+    for size, rate in ((22000, 0), (10000, 0.20), (10000, 0.25), (30000, 0.30)):
+        take = min(left, size)
+        tax += take * rate
+        left -= take
+    tax += max(left, 0) * 0.35
+    net = gross - si - gesy - tax
+    employer = gross + min(gross, 68904) * (0.088 + 0.012 + 0.005) + min(gross, 180000) * 0.029 + gross * 0.02
+    marginal = 0 if taxable <= 22000 else 20 if taxable <= 32000 else 25 if taxable <= 42000 else 30 if taxable <= 72000 else 35
+    return {"gross": gross, "si": si, "gesy": gesy, "ded": ded, "taxable": taxable, "tax": tax, "net": net,
+            "net_m": net / pays, "net_12": net / 12, "share": (gross - net) / gross * 100, "employer": employer, "marginal": marginal}
+
+def _eur(lang, v, decimals=0):
+    s = f"{v:,.{decimals}f}"
+    if lang == "en":
+        return "€" + s
+    if lang == "ru":
+        return s.replace(",", "\u00a0").replace(".", ",") + "\u00a0€"
+    return "€" + s.replace(",", "X").replace(".", ",").replace("X", ".")
+
+def _pct(lang, v, decimals=1):
+    s = f"{v:.{decimals}f}"
+    return (s if lang == "en" else s.replace(".", ",")) + "%"
+
+SALARY_T = {
+ "en": {
+  "name": "Net pay on €{g} gross a month in Cyprus (2026)",
+  "title": "€{g} gross salary in Cyprus: net pay 2026, 12 or 13 salaries",
+  "desc": "What €{g} gross a month leaves in Cyprus in 2026: Social Insurance, GeSY, income tax, net pay for 12 and 13 salaries and the employer's cost.",
+  "kw": "€{g} gross to net Cyprus, {g} euro salary after tax Cyprus, net salary Cyprus 2026, Cyprus take-home pay {g}, Cyprus income tax 2026, salary calculator Cyprus",
+  "answer_h": "In 30 seconds",
+  "answer": "A gross salary of €{g} a month paid over 12 salaries leaves about {net_m} net a month in Cyprus in 2026 ({net_y} a year). Deductions are Social Insurance {si}, GeSY {gesy} and income tax {tax} a year, together {share} of gross. {taxline}",
+  "tax0": "Income tax is nil because taxable income of {taxable} is below the €22,000 zero band.",
+  "taxN": "The marginal rate on the last euros is {marg}%, because taxable income of {taxable} falls in that band.",
+  "t12": "12 salaries a year", "t13": "13 salaries a year (13th salary)",
+  "rows": ["Gross pay a year", "Social Insurance 8.8%", "GeSY 2.65%", "Contributions deducted from taxable income", "Taxable income", "Income tax", "Net pay a year", "Net pay a month (12 months)", "Net pay per salary", "Deductions as share of gross"],
+  "how_h": "How the figure is built",
+  "how": ["Gross pay a year is €{g} times the number of salaries.", "Social Insurance is 8.8% of pay up to €68,904 a year, and GeSY is 2.65% of pay up to €180,000.", "Both contributions are deducted from taxable income, together up to one fifth of that income.", "Tax is 0% to €22,000, 20% to €32,000, 25% to €42,000, 30% to €72,000 and 35% above (Law 244(I)/2025, from tax year 2026).", "Net pay is gross pay minus Social Insurance, GeSY and income tax."],
+  "emp_h": "What the employer pays on top",
+  "emp": "On €{g} a month the employer's yearly cost is about {employer} for 12 salaries. It adds Social Insurance 8.8%, GeSY 2.9%, the Social Cohesion Fund 2%, the Redundancy Fund 1.2% and the Human Resource Development levy 0.5%. The holiday fund is not included.",
+  "not_h": "What is not included",
+  "not": ["Family deductions introduced in 2026 for children, rent and mortgage interest depend on household income and are not calculated.", "The employer's holiday fund, a provident fund and life insurance premiums are not counted.", "The 50% exemption under Article 8(23A) is not applied. It needs employment income above €55,000.", "Rates are the 2026 figures. The 2027 Social Insurance ceiling had not been announced on 4 December 2026."],
+  "cmp_h": "Net pay on nearby salaries",
+  "cmp_cols": ["Gross a month", "Net a month", "Income tax a year", "Deductions"],
+  "cmp_cap": "Net pay on 12 salaries, 2026 rules, rounded to the euro",
+  "faq_q": ["How much is €{g} gross after tax in Cyprus?", "Is €{g} a month a good salary in Cyprus?", "How much does a 13th salary change the result?", "Does the same calculation apply in 2027?"],
+  "faq_a": ["With 12 salaries the net pay is about {net_m} a month. With 13 salaries it is about {net13_m} per salary and {net13_12} on a 12-month average.", "That depends on rent and family size, which this page does not know. It shows the take-home pay so you can compare it with your own costs. The site's cost-of-living guides cover typical expenses.", "The extra salary is taxed on the same bands, so the tax grows faster than gross. Net pay a year rises from {net_y} to {net13_y}, which is {diff} more.", "The tax bands apply from tax year 2026 onwards unless the law is amended. The Social Insurance ceiling is set each year, so check it in January 2027."],
+  "calc_h": "Try your own figure", "calc_a": "Open the net salary calculator with €{g} filled in",
+  "by_amount": "Net pay by gross amount",
+ },
+ "ru": {
+  "name": "Зарплата €{g} брутто на Кипре: сколько на руки (2026)",
+  "title": "€{g} брутто на Кипре: зарплата на руки в 2026, 12 или 13 окладов",
+  "desc": "Сколько остаётся от €{g} брутто в месяц на Кипре в 2026 году: соцстрахование, ГЕСИ, подоходный налог, чистая зарплата за 12 и 13 окладов и расходы работодателя.",
+  "kw": "€{g} брутто на руки Кипр, зарплата {g} евро на Кипре после налогов, чистая зарплата Кипр 2026, {g} евро на руки Кипр, подоходный налог Кипр 2026, калькулятор зарплаты Кипр",
+  "answer_h": "Коротко",
+  "answer": "При зарплате €{g} брутто в месяц и 12 окладах на руки на Кипре в 2026 году остаётся около {net_m} в месяц ({net_y} в год). Удержания: соцстрахование {si}, ГЕСИ {gesy} и подоходный налог {tax} в год, всего {share} от брутто. {taxline}",
+  "tax0": "Подоходный налог равен нулю: налогооблагаемый доход {taxable} не превышает нулевую ступень €22 000.",
+  "taxN": "Предельная ставка на последние евро — {marg}%, потому что налогооблагаемый доход {taxable} попадает в эту ступень.",
+  "t12": "12 окладов в год", "t13": "13 окладов в год (13-я зарплата)",
+  "rows": ["Брутто в год", "Соцстрахование 8,8%", "ГЕСИ 2,65%", "Взносы, вычитаемые из налогооблагаемой базы", "Налогооблагаемый доход", "Подоходный налог", "На руки в год", "На руки в месяц (12 месяцев)", "На руки за один оклад", "Удержания, доля от брутто"],
+  "how_h": "Как получается сумма",
+  "how": ["Брутто в год — это €{g} умножить на число окладов.", "Соцстрахование — 8,8% с дохода до €68 904 в год, ГЕСИ — 2,65% с дохода до €180 000.", "Оба взноса вычитаются из налогооблагаемой базы, вместе не больше одной пятой этой базы.", "Налог: 0% до €22 000, 20% до €32 000, 25% до €42 000, 30% до €72 000 и 35% сверх (закон 244(I)/2025, с 2026 налогового года).", "На руки — это брутто минус соцстрахование, ГЕСИ и подоходный налог."],
+  "emp_h": "Сколько платит работодатель сверху",
+  "emp": "При €{g} в месяц годовые расходы работодателя — около {employer} за 12 окладов. Сверху идут соцстрахование 8,8%, ГЕСИ 2,9%, Фонд социальной сплочённости 2%, Фонд сокращений 1,2% и сбор на развитие кадров 0,5%. Фонд отпусков не учтён.",
+  "not_h": "Что не учтено",
+  "not": ["Семейные вычеты, введённые в 2026 году на детей, аренду и проценты по ипотеке, зависят от дохода семьи и здесь не считаются.", "Фонд отпусков работодателя, провидент-фонд и страховки жизни не учтены.", "Освобождение 50% по статье 8(23A) не применено. Для него нужен доход от работы свыше €55 000.", "Ставки — данные 2026 года. Потолок соцстрахования на 2027 год на 4 декабря 2026 года ещё не объявлен."],
+  "cmp_h": "Зарплата на руки при близких суммах",
+  "cmp_cols": ["Брутто в месяц", "На руки в месяц", "Подоходный налог в год", "Удержания"],
+  "cmp_cap": "На руки при 12 окладах, правила 2026 года, округлено до евро",
+  "faq_q": ["Сколько будет €{g} брутто после налогов на Кипре?", "Хорошая ли зарплата €{g} в месяц на Кипре?", "Насколько меняет результат 13-я зарплата?", "Действует ли тот же расчёт в 2027 году?"],
+  "faq_a": ["При 12 окладах на руки выходит около {net_m} в месяц. При 13 окладах — около {net13_m} за оклад и {net13_12} в среднем за 12 месяцев.", "Это зависит от аренды и состава семьи, которых эта страница не знает. Здесь показано, сколько приходит на руки, чтобы сравнить с вашими расходами.", "Дополнительный оклад облагается по тем же ступеням, поэтому налог растёт быстрее брутто. Доход на руки за год вырастает с {net_y} до {net13_y}, то есть на {diff}.", "Ступени налога действуют с 2026 налогового года и далее, если закон не изменят. Потолок соцстрахования утверждается каждый год, поэтому проверьте его в январе 2027 года."],
+  "calc_h": "Посчитайте свою сумму", "calc_a": "Открыть калькулятор чистой зарплаты с суммой €{g}",
+  "by_amount": "Зарплата на руки по суммам",
+ },
+ "el": {
+  "name": "Μικτός μισθός €{g} στην Κύπρο: καθαρά (2026)",
+  "title": "Μικτός μισθός €{g} στην Κύπρο: καθαρός μισθός 2026, 12 ή 13 μισθοί",
+  "desc": "Τι μένει από €{g} μικτά τον μήνα στην Κύπρο το 2026: Κοινωνικές Ασφαλίσεις, ΓεΣΥ, φόρος εισοδήματος, καθαρά για 12 και 13 μισθούς και κόστος εργοδότη.",
+  "kw": "€{g} μικτά καθαρά Κύπρος, μισθός {g} ευρώ μετά φόρων Κύπρος, καθαρός μισθός Κύπρος 2026, φόρος εισοδήματος Κύπρος 2026, υπολογισμός καθαρού μισθού Κύπρος",
+  "answer_h": "Σε 30 δευτερόλεπτα",
+  "answer": "Με μικτό μισθό €{g} τον μήνα και 12 μισθούς, τα καθαρά στην Κύπρο το 2026 είναι περίπου {net_m} τον μήνα ({net_y} τον χρόνο). Οι κρατήσεις είναι Κοινωνικές Ασφαλίσεις {si}, ΓεΣΥ {gesy} και φόρος εισοδήματος {tax} τον χρόνο, συνολικά {share} των μικτών. {taxline}",
+  "tax0": "Ο φόρος εισοδήματος είναι μηδέν, γιατί το φορολογητέο εισόδημα {taxable} είναι κάτω από το αφορολόγητο όριο των €22.000.",
+  "taxN": "Ο οριακός συντελεστής στα τελευταία ευρώ είναι {marg}%, γιατί το φορολογητέο εισόδημα {taxable} ανήκει σε αυτή την κλίμακα.",
+  "t12": "12 μισθοί τον χρόνο", "t13": "13 μισθοί τον χρόνο (13ος μισθός)",
+  "rows": ["Μικτά τον χρόνο", "Κοινωνικές Ασφαλίσεις 8,8%", "ΓεΣΥ 2,65%", "Εισφορές που αφαιρούνται από το φορολογητέο", "Φορολογητέο εισόδημα", "Φόρος εισοδήματος", "Καθαρά τον χρόνο", "Καθαρά τον μήνα (12 μήνες)", "Καθαρά ανά μισθό", "Κρατήσεις ως ποσοστό των μικτών"],
+  "how_h": "Πώς προκύπτει το ποσό",
+  "how": ["Τα μικτά τον χρόνο είναι €{g} επί τον αριθμό των μισθών.", "Οι Κοινωνικές Ασφαλίσεις είναι 8,8% έως €68.904 τον χρόνο και το ΓεΣΥ 2,65% έως €180.000.", "Και οι δύο εισφορές αφαιρούνται από το φορολογητέο, μαζί έως το ένα πέμπτο του εισοδήματος.", "Ο φόρος είναι 0% έως €22.000, 20% έως €32.000, 25% έως €42.000, 30% έως €72.000 και 35% πάνω (Νόμος 244(I)/2025, από το φορολογικό έτος 2026).", "Τα καθαρά είναι τα μικτά μείον Κοινωνικές Ασφαλίσεις, ΓεΣΥ και φόρο εισοδήματος."],
+  "emp_h": "Τι πληρώνει επιπλέον ο εργοδότης",
+  "emp": "Με €{g} τον μήνα, το ετήσιο κόστος του εργοδότη είναι περίπου {employer} για 12 μισθούς. Προστίθενται Κοινωνικές Ασφαλίσεις 8,8%, ΓεΣΥ 2,9%, Ταμείο Κοινωνικής Συνοχής 2%, Ταμείο Πλεονάζοντος Προσωπικού 1,2% και εισφορά Ανάπτυξης Ανθρώπινου Δυναμικού 0,5%. Το Ταμείο Αδειών δεν περιλαμβάνεται.",
+  "not_h": "Τι δεν περιλαμβάνεται",
+  "not": ["Οι οικογενειακές εκπτώσεις του 2026 για παιδιά, ενοίκιο και τόκους στεγαστικού εξαρτώνται από το εισόδημα του νοικοκυριού και δεν υπολογίζονται.", "Το Ταμείο Αδειών του εργοδότη, το ταμείο προνοίας και τα ασφάλιστρα ζωής δεν υπολογίζονται.", "Η απαλλαγή 50% του άρθρου 8(23A) δεν εφαρμόζεται. Απαιτεί εισόδημα από εργασία πάνω από €55.000.", "Οι συντελεστές είναι του 2026. Το ανώτατο όριο των Κοινωνικών Ασφαλίσεων για το 2027 δεν είχε ανακοινωθεί στις 4 Δεκεμβρίου 2026."],
+  "cmp_h": "Καθαρά σε κοντινούς μισθούς",
+  "cmp_cols": ["Μικτά τον μήνα", "Καθαρά τον μήνα", "Φόρος εισοδήματος τον χρόνο", "Κρατήσεις"],
+  "cmp_cap": "Καθαρά με 12 μισθούς, κανόνες 2026, στρογγυλοποιημένα στο ευρώ",
+  "faq_q": ["Πόσο είναι τα €{g} μικτά μετά τους φόρους στην Κύπρο;", "Είναι καλός μισθός τα €{g} τον μήνα στην Κύπρο;", "Πόσο αλλάζει το αποτέλεσμα με 13ο μισθό;", "Ισχύει ο ίδιος υπολογισμός και το 2027;"],
+  "faq_a": ["Με 12 μισθούς τα καθαρά είναι περίπου {net_m} τον μήνα. Με 13 μισθούς είναι περίπου {net13_m} ανά μισθό και {net13_12} κατά μέσο όρο σε 12 μήνες.", "Εξαρτάται από το ενοίκιο και το μέγεθος της οικογένειας, που αυτή η σελίδα δεν γνωρίζει. Δείχνει τα καθαρά ώστε να τα συγκρίνετε με τα δικά σας έξοδα.", "Ο επιπλέον μισθός φορολογείται στις ίδιες κλίμακες, άρα ο φόρος αυξάνεται πιο γρήγορα από τα μικτά. Τα καθαρά τον χρόνο ανεβαίνουν από {net_y} σε {net13_y}, δηλαδή κατά {diff}.", "Οι φορολογικές κλίμακες ισχύουν από το φορολογικό έτος 2026 και μετά, εκτός αν αλλάξει ο νόμος. Το ανώτατο όριο των Κοινωνικών Ασφαλίσεων ορίζεται κάθε χρόνο, οπότε ελέγξτε το τον Ιανουάριο του 2027."],
+  "calc_h": "Δοκιμάστε το δικό σας ποσό", "calc_a": "Άνοιγμα του υπολογιστή καθαρού μισθού με €{g}",
+  "by_amount": "Καθαρά ανά μικτό ποσό",
+ },
+}
+
+def salary_amount_page(lang, g):
+    T = SALARY_T[lang]
+    c12, c13 = salary_calc(g, 12), salary_calc(g, 13)
+    f = lambda v: _eur(lang, v)
+    ctx = {"g": f"{g:,}".replace(",", " " if lang == "ru" else ("." if lang == "el" else ",")),
+           "net_m": f(c12["net_12"]), "net_y": f(c12["net"]), "si": f(c12["si"]), "gesy": f(c12["gesy"]), "tax": f(c12["tax"]),
+           "share": _pct(lang, c12["share"]), "taxable": f(c12["taxable"]), "marg": c12["marginal"],
+           "employer": f(c12["employer"]), "net13_m": f(c13["net_m"]), "net13_12": f(c13["net_12"]),
+           "net13_y": f(c13["net"]), "diff": f(c13["net"] - c12["net"])}
+    ctx["taxline"] = T["tax0" if c12["tax"] == 0 else "taxN"].format(**ctx)
+    path = loc(lang, f"/calculators/net-salary/{g}/")
+    def alt(l, g=g):
+        return loc(l, f"/calculators/net-salary/{g}/")
+    title, desc, name = T["title"].format(**ctx), T["desc"].format(**ctx), T["name"].format(**ctx)
+    def col(c):
+        vals = [c["gross"], c["si"], c["gesy"], c["ded"], c["taxable"], c["tax"], c["net"], c["net_12"], c["net_m"]]
+        return [f(v) for v in vals] + [_pct(lang, c["share"])]
+    a, b = col(c12), col(c13)
+    rows = "".join(f'<tr><th scope="row">{e(T["rows"][i])}</th><td>{e(a[i])}</td><td>{e(b[i])}</td></tr>' for i in range(len(a)))
+    table = (f'<div class="tablewrap"><table class="compare"><caption>{e(name)}</caption><thead><tr><th scope="col"></th>'
+             f'<th scope="col">{e(T["t12"])}</th><th scope="col">{e(T["t13"])}</th></tr></thead><tbody>{rows}</tbody></table></div>')
+    cmp_rows = ""
+    for m in SALARY_COMPARE:
+        c = salary_calc(m, 12)
+        label = f(m)
+        if m in SALARY_AMOUNTS and m != g:
+            label = f'<a href="{href(loc(lang, f"/calculators/net-salary/{m}/"))}">{e(label)}</a>'
+        elif m == g:
+            label = f"<strong>{e(label)}</strong>"
+        else:
+            label = e(label)
+        cmp_rows += f'<tr><th scope="row">{label}</th><td>{e(f(c["net_12"]))}</td><td>{e(f(c["tax"]))}</td><td>{e(_pct(lang, c["share"]))}</td></tr>'
+    cmp_head = "".join(f'<th scope="col">{e(x)}</th>' for x in T["cmp_cols"])
+    cmp_table = (f'<div class="tablewrap"><table class="compare"><caption>{e(T["cmp_cap"])}</caption><thead><tr>{cmp_head}</tr></thead>'
+                 f'<tbody>{cmp_rows}</tbody></table></div>')
+    faqs = [(T["faq_q"][i].format(**ctx), T["faq_a"][i].format(**ctx)) for i in range(4)]
+    faq_html = f'<section class="faq"><h2>{e(seo_blocks.HEADINGS[lang]["questions"])}</h2>' + "".join(
+        f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in faqs) + "</section>"
+    calc_path = loc(lang, "/calculators/net-salary/")
+    guides = [("tax-residency", "/guides/tax-residency/"), ("taxes-overview", "/guides/taxes-overview/"), ("non-dom", "/guides/non-dom/")]
+    glinks = _link_list(lang, [(load_md(lang, s)[0]["title"], p) for s, p in guides if s in GUIDES])
+    others = _link_list(lang, [(_eur(lang, m), f"/calculators/net-salary/{m}/") for m in SALARY_AMOUNTS if m != g])
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "inLanguage": lang,
+           "keywords": T["kw"].format(**ctx), "datePublished": "2026-12-05", "dateModified": "2026-12-05",
+           "mainEntityOfPage": absu(path), "author": org(), "publisher": org(),
+           "about": {"@type": "Thing", "name": name}},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+              {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}]
+    body = f'''<main id="main" class="wrap page">{crumb_nav(lang, path, title)}
+<h1>{e(name)}</h1><p class="lede">{e(desc)}</p>
+<aside class="answer"><h2>{e(T["answer_h"])}</h2><p>{e(T["answer"].format(**ctx))}</p></aside>
+<p class="banner">{e(DISCLAIMER[lang])}</p>{ad("calc-top")}
+<section class="body">{table}
+<h2>{e(T["how_h"])}</h2><ol>{"".join(f"<li>{e(x.format(**ctx))}</li>" for x in T["how"])}</ol>
+<h2>{e(T["emp_h"])}</h2><p>{e(T["emp"].format(**ctx))}</p>
+<h2>{e(T["cmp_h"])}</h2>{cmp_table}
+<h2>{e(T["not_h"])}</h2><ul>{"".join(f"<li>{e(x)}</li>" for x in T["not"])}</ul>
+<h2>{e(T["calc_h"])}</h2><p><a href="{href(calc_path)}?gross={g}">{e(T["calc_a"].format(**ctx))}</a></p></section>
+{lead_card(lang)}
+<section class="related"><h2>{e(T["by_amount"])}</h2><ul>{others}</ul><h2>{e(seo_blocks.HEADINGS[lang]["related_g"])}</h2><ul>{glinks}</ul></section>
+{faq_html}{ad("calc-bottom")}{telegram_card(lang)}</main>'''
+    return page_shell(lang, f"{title} | {SITE}", desc, path, alt, body, ld, keywords=T["kw"].format(**ctx))
+
 def main():
     # Headlines are fetched once. A timeout or any other failure leaves the
     # static CyNews24 link in place and does not stop the build.
@@ -3522,6 +3702,8 @@ def main():
         w(loc(lang, "/guides/") + "index.html", listing(lang, "guides"))
         for slug in CALC_ORDER:
             w(loc(lang, f"/calculators/{slug}/") + "index.html", calc_page(lang, slug))
+        for amount in SALARY_AMOUNTS:
+            w(loc(lang, f"/calculators/net-salary/{amount}/") + "index.html", salary_amount_page(lang, amount))
         w(loc(lang, "/embed/") + "index.html", embed_landing(lang))
         for slug in CALC_ORDER:
             w(loc(lang, f"/embed/{slug}/") + "index.html", embed_page(lang, slug))
