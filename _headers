@@ -156,6 +156,21 @@
   Content-Security-Policy: frame-ancestors *
   X-Robots-Tag: noindex, follow
 
+/embed/schengen-90-180
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/embed/schengen-90-180/
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/embed/schengen-90-180/index.html
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
 /embed/company-or-self-employed
   X-Frame-Options: ALLOWALL
   Content-Security-Policy: frame-ancestors *
@@ -351,6 +366,21 @@
   Content-Security-Policy: frame-ancestors *
   X-Robots-Tag: noindex, follow
 
+/ru/embed/schengen-90-180
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/ru/embed/schengen-90-180/
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/ru/embed/schengen-90-180/index.html
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
 /ru/embed/company-or-self-employed
   X-Frame-Options: ALLOWALL
   Content-Security-Policy: frame-ancestors *
@@ -542,6 +572,21 @@
   X-Robots-Tag: noindex, follow
 
 /el/embed/citizenship-eligibility/index.html
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/el/embed/schengen-90-180
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/el/embed/schengen-90-180/
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/el/embed/schengen-90-180/index.html
   X-Frame-Options: ALLOWALL
   Content-Security-Policy: frame-ancestors *
   X-Robots-Tag: noindex, follow

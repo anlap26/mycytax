@@ -1,6 +1,63 @@
+/* Schengen 90/180 core. Days are whole UTC day numbers (Date.UTC / 86400000).
+   A stay is [entryDay, exitDay]; exitDay null means "still inside on the check date".
+   Entry and exit days both count as full days (Schengen Borders Code art. 6(1); Commission short-stay calculator). */
+(function (root) {
+  "use strict";
+  var LIMIT = 90, WINDOW = 180;
+  function build(stays, checkDay) {
+    var set = {};
+    for (var i = 0; i < stays.length; i++) {
+      var a = stays[i][0], b = stays[i][1] === null || stays[i][1] === undefined ? checkDay : stays[i][1];
+      if (a === null || isNaN(a) || isNaN(b) || b < a) continue;
+      for (var d = a; d <= b; d++) set[d] = true;
+    }
+    return set;
+  }
+  function used(set, day) {
+    var n = 0;
+    for (var d = day - WINDOW + 1; d <= day; d++) if (set[d]) n++;
+    return n;
+  }
+  function sortedDays(set) {
+    return Object.keys(set).map(Number).sort(function (x, y) { return x - y; });
+  }
+  // First stretch of days on which the window holds more than 90 days, or null.
+  function overstay(set) {
+    var days = sortedDays(set), first = null, last = null, max = 0;
+    for (var i = 0; i < days.length; i++) {
+      var n = used(set, days[i]);
+      if (n > LIMIT) {
+        if (first === null) first = days[i];
+        last = days[i];
+        if (n > max) max = n;
+      } else if (first !== null) break;
+    }
+    return first === null ? null : { first: first, last: last, max: max };
+  }
+  // Longest continuous stay that starts on `start`, given the days before `start`.
+  function maxStay(set, start) {
+    var k = 0;
+    for (var j = 0; j < LIMIT; j++) {
+      var d = start + j, n = 0;
+      for (var x = d - WINDOW + 1; x < start; x++) if (set[x]) n++;
+      if (n + j + 1 > LIMIT) break;
+      k = j + 1;
+    }
+    return { days: k, last: k ? start + k - 1 : null };
+  }
+  // Earliest day >= from on which a stay of at least `need` days is possible.
+  function nextStart(set, from, need) {
+    for (var e = from; e < from + 400; e++) if (maxStay(set, e).days >= need) return e;
+    return null;
+  }
+  var api = { LIMIT: LIMIT, WINDOW: WINDOW, build: build, used: used, overstay: overstay, maxStay: maxStay, nextStart: nextStart, sortedDays: sortedDays };
+  if (typeof module !== "undefined" && module.exports) module.exports = api;
+  root.MyCyTaxSchengen = api;
+})(typeof window !== "undefined" ? window : this);
+
 (function () {
   "use strict";
-  var root = document.getElementById("calc");
+  var root = typeof document === "undefined" ? null : document.getElementById("calc");
   if (!root) return;
   var kind = root.getAttribute("data-calc");
   var htmlLang = document.documentElement.lang;
@@ -408,6 +465,71 @@
   }[lang];
   for (var nk in NT) { if (Object.prototype.hasOwnProperty.call(NT, nk)) T[nk] = NT[nk]; }
 
+
+  var SG_T = {
+    en: {
+      sgCheck: "Check date (days are counted up to and including this day)",
+      sgPlan: "Planned entry date (optional)",
+      sgStays: "Stays in the Schengen area (entry → exit)",
+      sgIn: "Entry", sgOut: "Exit", sgAdd: "Add a stay", sgRemove: "Remove",
+      sgHint: "Enter every stay in a Schengen country, past or already booked. The entry day and the exit day both count. Leave “Exit” empty if you are still inside on the check date. Do not enter days in Cyprus or Ireland.",
+      sgWindow: "180-day window", sgUsed: "Days used in the window", sgLeft: "Days left", sgFree: "within the limit",
+      sgOver: "Over the limit: more than 90 days in 180 from {a} to {b} (up to {n} days)",
+      sgInside: "You are inside the Schengen area on the check date.",
+      sgLatest: "Latest exit date if you stay on from the check date",
+      sgMustLeave: "You have no days left: leave on the check date at the latest",
+      sgNow: "Entry on the check date", sgPlanned: "Planned entry", sgAllowed: "Days you can stay from that entry", sgLatestPlan: "Latest exit date for that stay",
+      sgNoStay: "No stay is possible on that day", sgEarliest: "Earliest entry date with at least one day left",
+      sgFull: "Next date a full 90-day stay is possible (counting only the stays listed)",
+      sgNoNext: "not within the next 400 days",
+      sgBadRow: "A stay with an exit date before its entry date was skipped.",
+      sgNeedDate: "Enter a valid check date.",
+      sgSaved: "Your stays are saved in this browser only.",
+      sgNote: "A planning aid based on the 90/180-day rule, not an official ruling: border officers decide. Cyprus is in the EU but not yet in Schengen, so days in Cyprus are not counted and do not reset the window. EES has recorded entries and exits electronically since 10 April 2026; ETIAS has not started yet."
+    },
+    ru: {
+      sgCheck: "Дата проверки (дни считаются по этот день включительно)",
+      sgPlan: "Планируемая дата въезда (необязательно)",
+      sgStays: "Пребывания в Шенгене (въезд → выезд)",
+      sgIn: "Въезд", sgOut: "Выезд", sgAdd: "Добавить пребывание", sgRemove: "Удалить",
+      sgHint: "Внесите каждое пребывание в стране Шенгена, прошедшее или уже забронированное. День въезда и день выезда считаются оба. Оставьте «Выезд» пустым, если на дату проверки вы ещё в Шенгене. Дни на Кипре и в Ирландии не вносите.",
+      sgWindow: "Окно 180 дней", sgUsed: "Использовано дней в окне", sgLeft: "Осталось дней", sgFree: "в пределах лимита",
+      sgOver: "Лимит превышен: больше 90 дней из 180 с {a} по {b} (до {n} дней)",
+      sgInside: "На дату проверки вы находитесь в Шенгене.",
+      sgLatest: "Последний день выезда, если остаётесь с даты проверки",
+      sgMustLeave: "Дней не осталось: выехать нужно не позже даты проверки",
+      sgNow: "Въезд в день проверки", sgPlanned: "Планируемый въезд", sgAllowed: "Сколько дней можно пробыть с этого въезда", sgLatestPlan: "Последний день выезда для этой поездки",
+      sgNoStay: "В этот день въехать на срок нельзя", sgEarliest: "Ближайшая дата въезда, когда есть хотя бы один день",
+      sgFull: "Когда снова возможно полное пребывание 90 дней (по внесённым пребываниям)",
+      sgNoNext: "не в ближайшие 400 дней",
+      sgBadRow: "Пребывание, где выезд раньше въезда, пропущено.",
+      sgNeedDate: "Введите корректную дату проверки.",
+      sgSaved: "Пребывания сохраняются только в этом браузере.",
+      sgNote: "Расчёт для планирования по правилу 90/180, а не официальное решение: решают пограничники. Кипр в ЕС, но ещё не в Шенгене, поэтому дни на Кипре не считаются и окно не обнуляют. С 10 апреля 2026 въезды и выезды записывает система EES, ETIAS пока не запущен."
+    },
+    el: {
+      sgCheck: "Ημερομηνία ελέγχου (οι ημέρες μετρούν έως και αυτή την ημέρα)",
+      sgPlan: "Προγραμματισμένη ημερομηνία εισόδου (προαιρετικά)",
+      sgStays: "Διαμονές στον χώρο Σένγκεν (είσοδος → έξοδος)",
+      sgIn: "Είσοδος", sgOut: "Έξοδος", sgAdd: "Προσθήκη διαμονής", sgRemove: "Αφαίρεση",
+      sgHint: "Καταχωρίστε κάθε διαμονή σε χώρα Σένγκεν, παρελθούσα ή ήδη κλεισμένη. Μετρούν και η ημέρα εισόδου και η ημέρα εξόδου. Αφήστε την «Έξοδο» κενή αν είστε ακόμη μέσα την ημερομηνία ελέγχου. Μην καταχωρίζετε ημέρες σε Κύπρο ή Ιρλανδία.",
+      sgWindow: "Παράθυρο 180 ημερών", sgUsed: "Ημέρες που χρησιμοποιήθηκαν", sgLeft: "Ημέρες που απομένουν", sgFree: "εντός ορίου",
+      sgOver: "Υπέρβαση: πάνω από 90 ημέρες στις 180 από {a} έως {b} (έως {n} ημέρες)",
+      sgInside: "Την ημερομηνία ελέγχου βρίσκεστε στον χώρο Σένγκεν.",
+      sgLatest: "Τελευταία ημερομηνία εξόδου αν μείνετε από την ημερομηνία ελέγχου",
+      sgMustLeave: "Δεν απομένουν ημέρες: πρέπει να φύγετε το αργότερο την ημερομηνία ελέγχου",
+      sgNow: "Είσοδος την ημερομηνία ελέγχου", sgPlanned: "Προγραμματισμένη είσοδος", sgAllowed: "Ημέρες παραμονής από αυτή την είσοδο", sgLatestPlan: "Τελευταία ημερομηνία εξόδου για αυτή τη διαμονή",
+      sgNoStay: "Δεν επιτρέπεται διαμονή αυτή την ημέρα", sgEarliest: "Πρώτη ημερομηνία εισόδου με τουλάχιστον μία διαθέσιμη ημέρα",
+      sgFull: "Επόμενη ημερομηνία πλήρους διαμονής 90 ημερών (με βάση μόνο τις διαμονές που καταχωρίσατε)",
+      sgNoNext: "όχι μέσα στις επόμενες 400 ημέρες",
+      sgBadRow: "Παραλείφθηκε διαμονή με έξοδο πριν από την είσοδο.",
+      sgNeedDate: "Εισαγάγετε έγκυρη ημερομηνία ελέγχου.",
+      sgSaved: "Οι διαμονές σας αποθηκεύονται μόνο σε αυτόν τον browser.",
+      sgNote: "Βοήθημα σχεδιασμού με βάση τον κανόνα 90/180, όχι επίσημη απόφαση: αποφασίζουν οι συνοριοφύλακες. Η Κύπρος ανήκει στην ΕΕ αλλά όχι ακόμη στο Σένγκεν, γι' αυτό οι ημέρες στην Κύπρο δεν μετρούν και δεν μηδενίζουν το παράθυρο. Το EES καταγράφει ηλεκτρονικά εισόδους και εξόδους από τις 10 Απριλίου 2026· το ETIAS δεν έχει ξεκινήσει ακόμη."
+    }
+  }[lang];
+  for (var sk in SG_T) { if (Object.prototype.hasOwnProperty.call(SG_T, sk)) T[sk] = SG_T[sk]; }
+
   function money(n) {
     if (!isFinite(n)) return "—";
     var neg = n < 0;
@@ -501,6 +623,48 @@
   }
 
 
+
+  var STAY_KEY = "mycytax-schengen-stays";
+  var DAYMS = 86400000;
+  function dayNum(iso) {
+    if (!iso) return null;
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+    if (!m) return null;
+    return Math.round(Date.UTC(+m[1], +m[2] - 1, +m[3]) / DAYMS);
+  }
+  function dayIso(n) { return isoDate(new Date(n * DAYMS)); }
+  function fmtDay(n) {
+    var loc = lang === "ru" ? "ru-RU" : (lang === "el" ? "el-GR" : "en-GB");
+    try { return new Date(n * DAYMS).toLocaleDateString(loc, { timeZone: "UTC", day: "numeric", month: "long", year: "numeric" }); }
+    catch (err) { return dayIso(n); }
+  }
+  function stayRow(a, b) {
+    return '<div class="trip stay" style="display:flex;gap:8px;flex-wrap:wrap;align-items:end;margin:6px 0">' +
+      '<label class="fld"><span>' + T.sgIn + '</span><input type="date" class="sa" value="' + (a || "") + '"></label>' +
+      '<label class="fld"><span>' + T.sgOut + '</span><input type="date" class="sb" value="' + (b || "") + '"></label>' +
+      '<button type="button" class="rm">' + T.sgRemove + "</button></div>";
+  }
+  function readStays() {
+    var els = document.querySelectorAll("#stays .stay"), res = [];
+    for (var i = 0; i < els.length; i++) {
+      var a = els[i].querySelector(".sa").value, b = els[i].querySelector(".sb").value;
+      if (a || b) res.push([a, b]);
+    }
+    return res;
+  }
+  function saveStays(list) { try { localStorage.setItem(STAY_KEY, JSON.stringify(list)); } catch (err) {} }
+  function loadStays() { try { var v = JSON.parse(localStorage.getItem(STAY_KEY) || "[]"); return Array.isArray(v) ? v : []; } catch (err) { return []; } }
+  function setupStays() {
+    var box = document.getElementById("stays");
+    if (!box) return;
+    var saved = loadStays().filter(function (t) { return t && (t[0] || t[1]); });
+    if (!saved.length) saved = [["", ""]];
+    box.innerHTML = saved.map(function (t) { return stayRow(t[0], t[1]); }).join("");
+    document.getElementById("addstay").addEventListener("click", function () { box.insertAdjacentHTML("beforeend", stayRow("", "")); });
+    box.addEventListener("click", function (ev) { if (ev.target.className === "rm") { ev.target.parentNode.parentNode.removeChild(ev.target.parentNode); run(); } });
+    document.getElementById("calcform").addEventListener("change", function () { run(); });
+  }
+
   var TRIP_KEY = "mycytax-residency-trips";
   function tripRow(a, b) {
     return '<div class="trip" style="display:flex;gap:8px;flex-wrap:wrap;align-items:end;margin:6px 0">' +
@@ -553,6 +717,12 @@
         field("rabs", T.natAbs, "30", "1") +
         '<label class="fld" for="rlang"><span>' + T.natLang + '</span><select id="rlang"><option value="b1">' + T.natB1 + '</option><option value="a2">' + T.natA2 + '</option><option value="no">' + T.natNoLang + "</option></select></label>" +
         check("rexam", T.natExam, false) + check("rhome", T.natHome, true);
+    },
+    schengen: function () {
+      var now = new Date(), today = new Date(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()));
+      return dateField("sdate", T.sgCheck, isoDate(today)) +
+        dateField("splan", T.sgPlan, "") +
+        '<fieldset class="choices"><legend>' + T.sgStays + '</legend><div id="stays"></div><button type="button" class="go" id="addstay">' + T.sgAdd + '</button><p class="fine">' + T.sgHint + "</p></fieldset>";
     },
     salary: function () {
       return field("gross", T.gross, qnum(["gross", "salary"]) || "3000") +
@@ -830,6 +1000,56 @@
       list.push([T.r60, (inside >= 60 && conds) ? T.met : T.notMet]);
       list.push(["", "<strong>" + (ok183 ? T.verdictYes183 : (ok60 ? T.verdictYes60 : T.verdictNo)) + "</strong>"]);
       list.push(["", T.saved]);
+    } else if (kind === "schengen") {
+      T.note = T.sgNote;
+      var SGc = window.MyCyTaxSchengen;
+      var cd = dayNum(document.getElementById("sdate").value);
+      if (cd === null) { box.innerHTML = '<p class="fine">' + T.sgNeedDate + "</p>"; return; }
+      var rowsIn = readStays();
+      saveStays(rowsIn);
+      var stays = [], bad = false;
+      rowsIn.forEach(function (r) {
+        var a = dayNum(r[0]), b = r[1] ? dayNum(r[1]) : null;
+        if (a === null) return;
+        if (r[1] && (b === null || b < a)) { bad = true; return; }
+        stays.push([a, b]);
+      });
+      var sset = SGc.build(stays, cd);
+      var usedN = SGc.used(sset, cd);
+      var leftN = Math.max(0, SGc.LIMIT - usedN);
+      list.push([T.sgWindow, fmtDay(cd - SGc.WINDOW + 1) + " – " + fmtDay(cd)]);
+      list.push([T.sgUsed, String(usedN)]);
+      list.push([T.sgLeft, "<strong>" + leftN + "</strong>"]);
+      var over = SGc.overstay(sset);
+      if (over) list.push(["", "<strong>" + T.sgOver.replace("{a}", fmtDay(over.first)).replace("{b}", fmtDay(over.last)).replace("{n}", String(over.max)) + "</strong>"]);
+      var inside = !!sset[cd];
+      var planDay = dayNum(document.getElementById("splan").value);
+      if (inside) {
+        var cont = SGc.maxStay(sset, cd + 1);
+        list.push(["", T.sgInside]);
+        if (!over || usedN <= SGc.LIMIT) {
+          list.push([T.sgLatest, cont.days ? "<strong>" + fmtDay(cd + cont.days) + "</strong>" : "<strong>" + T.sgMustLeave + "</strong>"]);
+        }
+      }
+      if (planDay !== null || !inside) {
+        var entry = planDay !== null ? planDay : cd;
+        var pr = SGc.maxStay(sset, entry);
+        list.push([planDay !== null ? T.sgPlanned : T.sgNow, fmtDay(entry)]);
+        list.push([T.sgAllowed, String(pr.days)]);
+        if (pr.days) list.push([T.sgLatestPlan, "<strong>" + fmtDay(pr.last) + "</strong>"]);
+        else {
+          list.push([T.sgLatestPlan, T.sgNoStay]);
+          var ne = SGc.nextStart(sset, entry, 1);
+          if (ne !== null) list.push([T.sgEarliest, fmtDay(ne)]);
+        }
+      }
+      var lastListed = SGc.sortedDays(sset).pop();
+      var from = inside ? cd + 1 : cd;
+      if (lastListed !== undefined && lastListed + 1 > from) from = lastListed + 1;
+      var nf = SGc.nextStart(sset, from, SGc.LIMIT);
+      list.push([T.sgFull, nf === null ? T.sgNoNext : "<strong>" + fmtDay(nf) + "</strong>"]);
+      if (bad) list.push(["", T.sgBadRow]);
+      list.push(["", T.sgSaved]);
     } else if (kind === "nat") {
       T.note = T.natNote;
       var sv = document.getElementById("rstart").value, av = document.getElementById("rapp").value;
@@ -863,7 +1083,7 @@
       }
     }
     var consult = root.getAttribute("data-consult");
-    var line = consult ? '<p class="consult"><a href="' + consult + '">' + T.consult + "</a></p>" : "";
+    var line = consult && kind !== "schengen" ? '<p class="consult"><a href="' + consult + '">' + T.consult + "</a></p>" : "";
     box.innerHTML = "<h2>" + T.result + "</h2>" + rows(list) + '<p class="fine">' + T.note + "</p>" + line;
   }
 
@@ -877,5 +1097,6 @@
     }
   });
   setupTrips();
+  setupStays();
   run();
 })();

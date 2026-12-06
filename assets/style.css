@@ -50,6 +50,12 @@ table.compare th{font-weight:700}
 .crumbs a+a::before,.crumbs a+span::before{content:" / ";color:var(--muted)}
 .related{margin:22px 0;max-width:72ch}
 .related h2{font-family:Georgia,Palatino,serif;font-size:22px;margin:0 0 8px}
+.faq-toc ul{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px}
+.faq-item{margin:0 0 22px}
+.faq-item h3{font-size:18px;margin:0 0 6px}
+.faq-item p{margin:0 0 6px}
+.faq-more{font-size:15px;color:var(--muted)}
+.faq-sources li{margin:4px 0}
 .related-pages{margin:28px 0;max-width:72ch}
 .related-pages h2{font-family:Georgia,Palatino,serif;font-size:22px;margin:0 0 12px}
 .related-pages ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
