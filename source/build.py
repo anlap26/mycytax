@@ -1233,6 +1233,7 @@ def head(lang, title, desc, path, alt_path, jsonld=None, extra="", robots="index
     verify_line = f"\n{verify}" if verify else ""
     return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="yandex-verification" content="8dc437c1055c8e9b" />
+<meta name="yandex-verification" content="40f08ac58c1aa98e" />
 <meta name="impact-site-verification" value="04c75eec-b177-4aab-a06b-a7dc4db45d6b">
 <meta name="impact-site-verification" value="91556748-8f38-47b9-874f-f6a1bf0cbe4e">{verify_line}
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">{f'<meta name="keywords" content="{e(keywords)}">' if keywords else ""}
