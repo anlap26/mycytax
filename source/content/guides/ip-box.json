@@ -1,0 +1,88 @@
+{
+  "slug": "ip-box",
+  "seq": 70,
+  "en": {
+    "title": "Cyprus IP box and royalty tax in 2026: 3% effective rate",
+    "description": "How royalties are taxed in Cyprus in 2026: the IP box deducts 80% of qualifying profit, so a 15% company rate becomes 3%; 10% withholding on royalties used in Cyprus.",
+    "answer": "A Cyprus company with qualifying intellectual property can treat 80% of the qualifying profit as a deductible expense. With the corporate tax rate at 15% from 2026, the effective rate on that profit is up to 3% (it was 2.5% at the old 12.5% rate). How much profit qualifies depends on the nexus fraction: the share of research and development the company did itself or bought from unrelated parties. Royalties paid to a non-resident for rights used in Cyprus carry 10% withholding tax; for use outside Cyprus there is none.",
+    "body": "Last checked: 6 December 2026.\n\nRoyalties are one of the reasons software founders, inventors and holding structures look at Cyprus. The headline figure people quote, 2.5%, is out of date. This page explains how the IP box works after the 2026 reform, what qualifies, how the nexus fraction cuts the benefit back, and how royalties are taxed when they cross the border.\n\n## The rule in one line\n\nUnder the Income Tax Law (Law 118(I)/2002), 80% of the qualifying profit that a qualifying intangible asset produces is deemed to be a deductible expense. Only the remaining 20% enters taxable income. The regime in its current form has applied since 1 July 2016 and follows the OECD's modified nexus approach under BEPS Action 5.\n\nThe 2026 reform did not change the 80% deduction. It changed the rate underneath it. Corporate income tax rose from 12.5% to 15% for tax years from 2026, so the effective rate on fully qualifying profit is now 20% × 15% = 3%. Profits of 2025 and earlier years stay at 12.5%, and the box gave 2.5% on them.\n\n## What counts as a qualifying asset\n\nThe regime is aimed at intangibles that come from real research and development:\n\n- patents and similar rights, including utility models and plant variety rights;\n- copyrighted computer software;\n- for smaller businesses, other intangibles that are non-obvious, useful and novel, certified by an appropriate authority.\n\nMarketing intangibles do not qualify. Trademarks, brand names and similar assets are outside the box, and so is goodwill. A business that earns money mainly from a brand will pay the normal 15% on that income.\n\n## What counts as qualifying income\n\nThe income side is broad. It covers royalties and licence fees for the use of the asset, the part of the price of a product or service that is attributable to the embedded IP, compensation for infringement, insurance receipts connected to the asset, and income from disposing of the asset. From that gross figure the direct costs of earning it come off to give the profit.\n\n## The nexus fraction\n\nThe 80% deduction applies to qualifying profit, which is overall profit from the asset multiplied by the nexus fraction:\n\n- the numerator is qualifying expenditure (research the company carries out itself or outsources to unrelated parties) plus an uplift;\n- the denominator is overall expenditure, which adds the cost of buying the IP and any research outsourced to related companies;\n- the uplift is the lower of 30% of qualifying expenditure and the acquisition plus related-party costs.\n\nA company that develops its own software with its own staff can reach a fraction of 100% and the full 3%. A company that bought the IP, or had a related group company do the development, gets a smaller fraction, and the non-qualifying part of the profit is taxed at the full 15%. A company that only holds IP it acquired, with no development of its own, gets little or no benefit. This is the point most marketing pages skip.\n\n## Royalties paid abroad\n\nWhen a Cyprus company pays royalties to a non-resident, the treatment depends on where the right is used:\n\n- rights used outside Cyprus: no Cyprus withholding tax;\n- rights used within Cyprus: 10% withholding tax, or 5% for film and television royalties, unless a double tax treaty or the EU Interest and Royalties Directive reduces it.\n\nA treaty rate has to be claimed with the right paperwork, usually a certificate of tax residence from the recipient's country. The [tax treaties guide](/guides/for-foreigners/tax-treaties/) explains how Cyprus treaties work in practice.\n\n## Individuals who receive royalties\n\nThe IP box is a deduction in computing taxable profit, and the Income Tax Law applies it to persons generally, but in practice it is used by companies. An individual Cyprus tax resident who licenses a work directly is taxed on the royalty under the personal income tax scale. Whether a company or self-employment is better for you is a calculation, not a slogan: try the [company or self-employed calculator](/calculators/company-or-self-employed/) and read [companies in Cyprus for foreigners](/guides/for-foreigners/companies/). Residence comes first, so check [Cyprus tax residency](/guides/tax-residency/) and [non-dom status](/guides/non-dom/) before you build a structure.\n\n## Before you rely on 3%\n\nSubstance matters as much as the formula. The development work, the people and the decisions need to be real and documented, year by year, because the nexus fraction is built from your own expenditure records. Keep the tracking by asset, or by product family where the rules allow, from the first year. An adviser should review the numbers before you file the first return that claims the deduction.",
+    "faq": [
+      {
+        "q": "What is the Cyprus IP box rate in 2026?",
+        "a": "Up to 3% effective on qualifying profit: 80% is deemed an expense and the remaining 20% is taxed at the 15% corporate rate that applies from 2026. The older 2.5% figure was based on the 12.5% rate."
+      },
+      {
+        "q": "Do trademarks qualify for the Cyprus IP box?",
+        "a": "No. Marketing-related intangibles such as trademarks and brand names, and goodwill, are excluded. Patents and copyrighted software are the main qualifying assets."
+      },
+      {
+        "q": "Is there withholding tax on royalties paid from Cyprus?",
+        "a": "Only when the right is used in Cyprus: 10%, or 5% for film and TV royalties, subject to treaty relief. Royalties for rights used outside Cyprus carry no Cyprus withholding tax."
+      },
+      {
+        "q": "Does acquired IP get the full IP box benefit?",
+        "a": "Usually not. Acquisition costs go into the denominator of the nexus fraction, which reduces the qualifying share of the profit. The full 3% needs a fraction of 100%."
+      }
+    ],
+    "sources": [
+      {
+        "name": "The Cyprus IP box after the 2026 reform, Kleanthous & Platis LLC",
+        "url": "https://www.kleanthousplatis.com/cyprus-ip-box"
+      },
+      {
+        "name": "Cyprus IP box effective tax rate 2026: 3%, KTC",
+        "url": "https://www.ktc.com.cy/news/cyprus-ip-box-effective-tax-rate/"
+      },
+      {
+        "name": "Cyprus corporate tax 2026 and royalty withholding, tax.com.cy",
+        "url": "https://tax.com.cy/corporate-tax-cyprus"
+      },
+      {
+        "name": "Tax Facts and Figures 2026, PwC Cyprus",
+        "url": "https://www.pwc.com.cy/en/publications/assets/tff-eng-2026.pdf"
+      }
+    ]
+  },
+  "ru": {
+    "title": "Налог на роялти на Кипре в 2026 году: IP box 3% и удержание 10%",
+    "description": "Как облагаются роялти на Кипре в 2026 году: IP box вычитает 80% квалифицированной прибыли, и ставка 15% превращается в 3%. Удержание 10% с роялти за использование на Кипре.",
+    "answer": "Кипрская компания с квалифицированной интеллектуальной собственностью может считать 80% квалифицированной прибыли вычитаемым расходом. При ставке корпоративного налога 15% с 2026 года эффективная ставка на такую прибыль — до 3% (при старой ставке 12,5% было 2,5%). Какая доля прибыли квалифицируется, решает коэффициент nexus: доля исследований и разработок, которые компания сделала сама или купила у несвязанных лиц. Роялти нерезиденту за права, используемые на Кипре, облагаются удержанием 10%; за использование за пределами Кипра удержания нет.",
+    "body": "Проверено: 6 декабря 2026 года.\n\nНалогообложение роялти — одна из причин, по которой основатели IT-компаний, изобретатели и холдинговые структуры смотрят на Кипр. Цифра, которую обычно называют, 2,5%, устарела. Ниже объясняем, как работает режим IP box после реформы 2026 года, что под него подпадает, как коэффициент nexus урезает льготу и как облагаются роялти, которые платят за границу.\n\n## Правило в одной строке\n\nПо Закону о подоходном налоге (закон 118(I)/2002) 80% квалифицированной прибыли от квалифицированного нематериального актива считаются вычитаемым расходом. В налогооблагаемый доход попадают только оставшиеся 20%. Режим в нынешнем виде действует с 1 июля 2016 года и следует модифицированному подходу nexus ОЭСР (BEPS Action 5).\n\nРеформа 2026 года вычет 80% не тронула. Изменилась ставка под ним. Корпоративный налог вырос с 12,5% до 15% за налоговые годы с 2026-го, поэтому эффективная ставка на полностью квалифицированную прибыль теперь 20% × 15% = 3%. Прибыль 2025 года и более ранних лет облагается по 12,5%, и IP box давал на неё 2,5%.\n\n## Какие активы квалифицируются\n\nРежим рассчитан на нематериальные активы, появившиеся в результате реальных исследований и разработок:\n\n- патенты и аналогичные права, включая полезные модели и права на сорта растений;\n- компьютерные программы, охраняемые авторским правом;\n- для небольших компаний — другие нематериальные активы, которые неочевидны, полезны и новы и подтверждены уполномоченным органом.\n\nМаркетинговые активы не подходят. Товарные знаки, бренды и подобные активы находятся вне режима, как и гудвилл. Компания, которая зарабатывает в основном на бренде, платит с этого дохода обычные 15%.\n\n## Какой доход квалифицируется\n\nСписок доходов широкий: роялти и лицензионные платежи за использование актива, часть цены товара или услуги, приходящаяся на встроенную в них интеллектуальную собственность, компенсации за нарушение прав, страховые выплаты, связанные с активом, и доход от продажи актива. Из этой суммы вычитаются прямые расходы на её получение, и получается прибыль.\n\n## Коэффициент nexus\n\nВычет 80% применяется к квалифицированной прибыли, то есть к общей прибыли от актива, умноженной на коэффициент nexus:\n\n- в числителе — квалифицированные расходы (исследования, которые компания проводит сама или заказывает несвязанным лицам) плюс надбавка;\n- в знаменателе — общие расходы, куда добавляются стоимость покупки ИС и исследования, заказанные связанным компаниям;\n- надбавка — меньшая из двух сумм: 30% квалифицированных расходов или расходы на покупку и связанных подрядчиков.\n\nКомпания, которая разрабатывает программу своими сотрудниками, может выйти на коэффициент 100% и полные 3%. Компания, которая купила ИС или поручила разработку связанной компании группы, получает меньший коэффициент, а неквалифицированная часть прибыли облагается по полной ставке 15%. Компания, которая только владеет купленной ИС и ничего сама не разрабатывает, получает мало или ничего. Именно этот момент чаще всего пропускают рекламные страницы.\n\n## Роялти, которые платят за границу\n\nКогда кипрская компания платит роялти нерезиденту, всё зависит от того, где используется право:\n\n- право используется за пределами Кипра: кипрского налога у источника нет;\n- право используется на Кипре: удержание 10%, а для роялти за фильмы и телевидение 5%, если ставку не снижает соглашение об избежании двойного налогообложения или директива ЕС о процентах и роялти.\n\nСтавку по соглашению нужно подтвердить документами, обычно справкой о налоговом резидентстве получателя в его стране. Как работают соглашения Кипра на практике, объясняет [справочник по налоговым соглашениям](/ru/guides/for-foreigners/tax-treaties/).\n\n## Физические лица, получающие роялти\n\nIP box — это вычет при расчёте налогооблагаемой прибыли, и закон формально применяет его к лицам в целом, но на практике им пользуются компании. Физическое лицо — налоговый резидент Кипра, которое напрямую лицензирует своё произведение, платит налог с роялти по личной шкале подоходного налога. Что выгоднее, компания или самозанятость, нужно считать, а не угадывать: воспользуйтесь [калькулятором «компания или самозанятость»](/ru/calculators/company-or-self-employed/) и прочитайте [справочник о компаниях на Кипре для иностранцев](/ru/guides/for-foreigners/companies/). Сначала разберитесь с резидентством: [налоговое резидентство Кипра](/ru/guides/tax-residency/) и [статус non-dom](/ru/guides/non-dom/).\n\n## Прежде чем рассчитывать на 3%\n\nРеальное присутствие (substance) важно не меньше формулы. Разработка, люди и решения должны быть настоящими и задокументированными год за годом, потому что коэффициент nexus строится из ваших собственных записей о расходах. Ведите учёт по каждому активу или, где правила позволяют, по семейству продуктов с первого года. Перед подачей первой декларации с этим вычетом цифры стоит проверить у консультанта.",
+    "faq": [
+      {
+        "q": "Какая ставка IP box на Кипре в 2026 году?",
+        "a": "До 3% эффективно на квалифицированную прибыль: 80% считается расходом, а оставшиеся 20% облагаются по корпоративной ставке 15%, которая действует с 2026 года. Прежняя цифра 2,5% считалась от ставки 12,5%."
+      },
+      {
+        "q": "Подпадают ли товарные знаки под IP box на Кипре?",
+        "a": "Нет. Маркетинговые активы, такие как товарные знаки и бренды, а также гудвилл исключены. Основные квалифицированные активы — патенты и программы, охраняемые авторским правом."
+      },
+      {
+        "q": "Есть ли налог у источника на роялти, выплачиваемые с Кипра?",
+        "a": "Только если право используется на Кипре: 10%, для фильмов и ТВ 5%, с учётом соглашений. За права, используемые за пределами Кипра, кипрского удержания нет."
+      },
+      {
+        "q": "Получает ли купленная интеллектуальная собственность полную льготу IP box?",
+        "a": "Обычно нет. Расходы на покупку попадают в знаменатель коэффициента nexus и уменьшают квалифицированную долю прибыли. Для полных 3% нужен коэффициент 100%."
+      }
+    ],
+    "sources": [
+      {
+        "name": "The Cyprus IP box after the 2026 reform, Kleanthous & Platis LLC",
+        "url": "https://www.kleanthousplatis.com/cyprus-ip-box"
+      },
+      {
+        "name": "Cyprus IP box effective tax rate 2026: 3%, KTC",
+        "url": "https://www.ktc.com.cy/news/cyprus-ip-box-effective-tax-rate/"
+      },
+      {
+        "name": "Cyprus corporate tax 2026 and royalty withholding, tax.com.cy",
+        "url": "https://tax.com.cy/corporate-tax-cyprus"
+      },
+      {
+        "name": "Tax Facts and Figures 2026, PwC Cyprus",
+        "url": "https://www.pwc.com.cy/en/publications/assets/tff-eng-2026.pdf"
+      }
+    ]
+  }
+}

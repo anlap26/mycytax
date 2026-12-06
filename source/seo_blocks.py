@@ -70,6 +70,9 @@ GUIDE_RELATED = {
     "for-foreigners/tax-residency-certificate": ["non-dom", "compare-countries"],
     "store-savings-and-crypto": ["non-dom", "capital-gains"],
     "inheritance-tax": ["capital-gains", "transfer-fees"],
+    "immovable-property-tax": ["purchase-costs", "rental-yield", "capital-gains"],
+    "stamp-duty": ["stamp-duty", "purchase-costs", "transfer-fees", "vat"],
+    "ip-box": ["company-or-self-employed", "non-dom"],
 }
 
 HEADINGS = {
@@ -171,7 +174,7 @@ CALC_BLOCKS = {
  },
  "stamp-duty": {
   "en": {
-    "title": "Cyprus stamp duty calculator for a purchase contract",
+    "title": "Cyprus stamp duty calculator 2026: €0 now, old rates and €20,000 cap",
     "answer": "Stamp duty is €0 on a contract signed by at least one party on or after 1 January 2026. A contract a party signed by 31 December 2025 still uses the old scale, capped at €20,000.",
     "steps": [
         "Enter the contract sum.",
@@ -190,7 +193,7 @@ CALC_BLOCKS = {
     ],
   },
   "ru": {
-    "title": "Калькулятор гербового сбора с договора покупки на Кипре",
+    "title": "Калькулятор гербового сбора на Кипре 2026: €0, старые ставки и максимум",
     "answer": "Гербовый сбор равен €0, если хотя бы одна сторона подписывает договор 1 января 2026 года или позже. Договор, который сторона подписала не позднее 31 декабря 2025 года, всё ещё идёт по старой шкале, не выше €20 000.",
     "steps": [
         "Введите сумму договора.",
@@ -295,7 +298,7 @@ CALC_BLOCKS = {
  },
  "capital-gains": {
   "en": {
-    "title": "Cyprus capital gains tax calculator",
+    "title": "Cyprus capital gains tax calculator 2026: 20% and lifetime exemptions",
     "answer": "Capital gains tax is 20% of the gain after the official inflation ratio and disposal costs. An individual can use one lifetime exemption: €30,000 generally, €50,000 for a farmer’s agricultural land, or €150,000 for a qualifying main residence. The general exemption and the residence exemption are not added together.",
     "steps": [
         "Enter the sale proceeds and the cost before indexation.",
@@ -316,7 +319,7 @@ CALC_BLOCKS = {
     ],
   },
   "ru": {
-    "title": "Калькулятор налога на прирост капитала на Кипре",
+    "title": "Калькулятор налога на прирост капитала на Кипре 2026: 20% и вычеты",
     "answer": "Налог на прирост капитала — 20% прироста после официального коэффициента инфляции и расходов на продажу. Физическое лицо может взять один пожизненный вычет: €30 000 в общем случае, €50 000 для сельхозземли фермера или €150 000 для подходящего основного жилья. Общий вычет и вычет за жильё не складываются.",
     "steps": [
         "Введите выручку и стоимость до индексации.",

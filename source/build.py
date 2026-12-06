@@ -197,8 +197,8 @@ CALCS = {
     "el": ("Τέλη μεταβίβασης ακινήτου", "Τέλη Κτηματολογίου σε αγορά στην Κύπρο, με μείωση 50% όταν δεν επιβάλλεται ΦΠΑ και απαλλαγή όταν επιβάλλεται."),
  },
  "stamp-duty": {
-    "en": ("Stamp duty on a purchase contract", "Stamp duty is €0 on a contract signed from 1 January 2026. The old scale still applies if a party signed by 31 December 2025."),
-    "ru": ("Гербовый сбор с договора купли", "С договора, подписанного с 1 января 2026 года, гербовый сбор — €0. Старая шкала действует, если сторона подписала до 31 декабря 2025 года."),
+    "en": ("Stamp duty on a purchase contract", "Cyprus stamp duty is €0 on contracts signed from 1 January 2026 (Law 239(I)/2025). Check a 2025 contract on the old scale, capped at €20,000."),
+    "ru": ("Гербовый сбор с договора купли", "Гербовый сбор на Кипре — €0 для договоров с 1 января 2026 года (закон 239(I)/2025). Проверьте договор 2025 года по старой шкале, максимум €20 000."),
     "el": ("Χαρτόσημο συμβολαίου αγοράς", "Το χαρτόσημο είναι €0 σε συμβόλαιο που υπογράφεται από την 1η Ιανουαρίου 2026. Η παλιά κλίμακα ισχύει αν ένα μέρος υπέγραψε έως τις 31 Δεκεμβρίου 2025."),
  },
  "vat": {
@@ -207,8 +207,8 @@ CALCS = {
     "el": ("ΦΠΑ σε νέα κατοικία", "Ο κανονικός ΦΠΑ είναι 19%. Ο συντελεστής 5% καλύπτει μόνο μέρος κύριας κατοικίας που πληροί τα όρια εμβαδού και αξίας."),
  },
  "capital-gains": {
-    "en": ("Capital gains tax", "A 20% tax on the inflation-adjusted gain, with the lifetime exemptions in the Capital Gains Tax Law as amended for 2026."),
-    "ru": ("Налог на прирост капитала", "Налог 20% с прироста после индексации и пожизненные вычеты по закону о налоге на прирост капитала в редакции 2026 года."),
+    "en": ("Capital gains tax", "Free Cyprus capital gains tax calculator: 20% of the indexed gain on a property sale, with the 2026 lifetime exemptions of €30,000, €50,000 or €150,000."),
+    "ru": ("Налог на прирост капитала", "Бесплатный калькулятор налога на прирост капитала на Кипре: 20% с прироста при продаже недвижимости, вычеты 2026 года €30 000, €50 000 или €150 000."),
     "el": ("Φόρος κεφαλαιουχικών κερδών", "Φόρος 20% στο κέρδος μετά την τιμαριθμική αναπροσαρμογή, με τις ισόβιες απαλλαγές του νόμου όπως ισχύουν για το 2026."),
  },
  "rental-yield": {
@@ -2856,6 +2856,18 @@ def guide_figure(lang, slug):
 
 # Search keywords for guides that carry a keywords meta tag and Article keywords.
 GUIDE_KEYWORDS = {
+    "immovable-property-tax": {
+        "en": "immovable property tax Cyprus, Cyprus property tax, property tax Cyprus 2026, Cyprus immovable property tax calculator, annual property tax Cyprus abolished, municipal property fee Cyprus, sewerage charges Cyprus, Law 86(I)/2016",
+        "ru": "налог на недвижимость Кипр, налог на имущество Кипр 2026, immovable property tax Кипр, калькулятор налога на недвижимость Кипр, отмена налога на недвижимость 2017, муниципальный сбор Кипр, канализационный сбор Кипр",
+    },
+    "stamp-duty": {
+        "en": "stamp duty Cyprus, Cyprus stamp duty 2026, maximum stamp duty Cyprus, stamp duty law Cyprus, Law 239(I)/2025, stamp duty abolished Cyprus, stamp duty rates Cyprus, stamp duty property contract Cyprus",
+        "ru": "гербовый сбор Кипр, гербовый сбор Кипр 2026, stamp duty Кипр, отмена гербового сбора, закон 239(I)/2025, максимальный гербовый сбор, гербовый сбор договор купли-продажи Кипр",
+    },
+    "ip-box": {
+        "en": "Cyprus IP box, Cyprus IP box 2026, royalty tax Cyprus, Cyprus royalties withholding tax, IP box 3%, nexus fraction Cyprus, qualifying intangible assets Cyprus, software royalties Cyprus",
+        "ru": "налог на роялти Кипр, кипр налог на роялти, IP box Кипр, IP box 3%, удержание налога с роялти Кипр, интеллектуальная собственность Кипр налог, коэффициент nexus, роялти за программы Кипр",
+    },
     "for-foreigners/cyprus-citizenship-naturalisation": {
         "en": "Cyprus citizenship by naturalisation, Cyprus citizenship requirements, form M127, Cyprus citizenship exam, Greek B1 Cyprus, 7 years residence Cyprus citizenship, 90 days absence Cyprus citizenship, Cyprus citizenship fees",
         "ru": "гражданство Кипра по натурализации, требования гражданства Кипра, форма M127, экзамен на гражданство Кипра, греческий B1 Кипр, 7 лет проживания гражданство Кипра, 90 дней отсутствия, сборы за гражданство Кипра",

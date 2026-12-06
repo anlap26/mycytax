@@ -1,0 +1,88 @@
+{
+  "slug": "immovable-property-tax",
+  "seq": 68,
+  "en": {
+    "title": "Immovable property tax in Cyprus: abolished since 2017",
+    "description": "Cyprus has charged no annual immovable property tax since 1 January 2017. What owners still pay: local fees, sewerage, refuse, and old arrears at a sale.",
+    "answer": "There is no annual immovable property tax in Cyprus for 2017 or any later year. Law 86(I)/2016 ended it from 1 January 2017, and 2016 was the last year assessed. Owners now pay only local charges: a municipal or community property fee, refuse collection and a sewerage charge. Unpaid tax for 2016 and earlier can still be collected and shows up when you ask for clearances before a transfer.",
+    "body": "Last checked: 6 December 2026.\n\nPeople still search for an immovable property tax calculator for Cyprus, and some international guides still print a rate table. The tax behind those tables no longer exists. The Tax Department has not assessed an annual tax on owning property for any year from 2017. This page explains what that tax was, how it ended, the one way it can still reach you, and the charges that owners in Cyprus actually pay in 2026.\n\n## What the tax was\n\nThe Immovable Property Tax Law of 1980 (Law 24/1980) charged a yearly tax on the immovable property a person owned in the Republic on 1 January of each year. The base was not today's price. It was the market value of the property at 1 January 1980, which by the end bore little relation to real values. The owner's whole portfolio was added together, and the rate rose with the total.\n\nFor the tax years 2013 to 2016 the bands, on the 1980 value, were:\n\n- up to €40,000: 0.6%\n- €40,001 to €120,000: 0.8%\n- €120,001 to €170,000: 0.9%\n- €170,001 to €300,000: 1.1%\n- €300,001 to €500,000: 1.3%\n- €500,001 to €800,000: 1.5%\n- €800,001 to €3,000,000: 1.7%\n- above €3,000,000: 1.9%\n\nAn owner whose total property was worth €12,500 or less at 1980 values was exempt. These figures are history. They are printed here only so that you can recognise an out-of-date page when you see one.\n\n## How it ended\n\nIn July 2016 the House of Representatives amended the law. Amending Law 86(I)/2016 added section 27, which removes the duty to impose, collect and pay the tax for 2017 and every later year. For 2016 the same amendment gave a 75% discount to owners who paid by 31 October 2016. The 2016 tax year was the last one assessed.\n\nNothing national replaced it. Cyprus is unusual in the European Union in having no recurring state tax on simply holding property, and that is a real factor when you compare holding costs with council tax or a municipal property tax at home.\n\n## The catch: arrears from 2016 and earlier\n\nSection 27 keeps the old rules alive for tax owed up to and including 2016. Unpaid tax for those years can still be collected, with interest for late payment. In practice it surfaces at a sale. The Land Registry will not complete a transfer while taxes connected with the property are open, so a seller who never settled an old bill meets it when the lawyer asks for clearance. If you are buying a resale property, ask the seller's lawyer for evidence that nothing is outstanding. If you are selling, check early, because sorting an old assessment can take longer than the transfer appointment allows.\n\n## What owners actually pay in 2026\n\nThree kinds of charge remain, all local:\n\n- **A municipal or community property fee.** Your municipality or community board sets its own rate, usually as a small per-thousand figure on the general valuation of the property. It is not the old Tax Department tax.\n- **Refuse collection.** Usually a fixed annual charge per household or premises, set locally.\n- **Sewerage and storm-water charges.** Levied by the local sewerage organisation where the property is connected, partly on valuation and partly on water used.\n\nBecause each authority sets its own figures, there is no honest island-wide average. Ask the municipality or community for the bill on that specific property, and ask the seller for last year's receipts before you buy. Water and electricity are separate utility bills, covered in the [utilities guide](/guides/resident-handbook/utilities/).\n\n## Taxes that apply at other moments\n\nProperty in Cyprus is taxed when something happens to it, not for simply owning it:\n\n- **When you buy:** VAT on a new property, or Land Registry transfer fees on a resale. Use the [transfer fees calculator](/calculators/transfer-fees/) and the [VAT calculator](/calculators/vat/). Stamp duty on contracts was repealed from 2026; see the [stamp duty guide](/guides/stamp-duty/).\n- **When you let:** income tax on rent. See [renting out a Cyprus property](/guides/renting-out/) and the [rental income calculator](/calculators/rental-yield/).\n- **When you sell:** capital gains tax at 20% of the gain, with lifetime exemptions. See [selling property and the taxes](/guides/selling-and-taxes/) and the [capital gains calculator](/calculators/capital-gains/).\n\nThe [overview of Cyprus property taxes](/guides/taxes-overview/) puts all of these on one page.\n\n## Is there an immovable property tax calculator?\n\nNot for a current tax, because there is nothing to calculate. A tool that asks for a 1980 value and returns a yearly bill is calculating a tax that stopped in 2016. If you need a number for a budget, the useful calculations are the purchase costs, the rent tax and the tax on a future sale, all linked above, plus the local fees you obtain from the authority.",
+    "faq": [
+      {
+        "q": "Is there property tax in Cyprus in 2026?",
+        "a": "There is no national annual property tax. It was abolished from 1 January 2017. Owners pay local charges instead: a municipal or community property fee, refuse collection and sewerage charges."
+      },
+      {
+        "q": "When was immovable property tax abolished in Cyprus?",
+        "a": "From 1 January 2017, by amending Law 86(I)/2016. The 2016 tax year was the last one assessed, with a 75% discount for payment by 31 October 2016."
+      },
+      {
+        "q": "Can I still be asked to pay old immovable property tax?",
+        "a": "Yes, for 2016 and earlier years if it was never paid. The old rules still apply to those years, and arrears usually surface when clearances are requested before a transfer."
+      },
+      {
+        "q": "Do non-residents pay an annual property tax in Cyprus?",
+        "a": "No national annual tax, resident or not. A non-resident owner pays the same local fees as anyone else, and capital gains tax if the property is later sold."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Amendments to the Immovable Property Tax Law, Legal 500 (July 2016)",
+        "url": "https://www.legal500.com/intelligence/cyprus/tax/amendments-to-the-immovable-property-tax-law"
+      },
+      {
+        "name": "Immovable property and capital gains tax, Tax Department",
+        "url": "https://www.mof.gov.cy/mof/TAX/taxdep.nsf/0/8e366d12c1912008c225865e003dbe33?ExpandSection=3%2C1&OpenDocument="
+      },
+      {
+        "name": "Property tax in Cyprus: what owners pay each year, RERA journal",
+        "url": "https://rera.cy/real-estate-journal/property-taxes-in-cyprus-2026-what-you-really-pay-as-an-owner"
+      },
+      {
+        "name": "Tax Facts and Figures 2026, PwC Cyprus",
+        "url": "https://www.pwc.com.cy/en/publications/assets/tff-eng-2026.pdf"
+      }
+    ]
+  },
+  "ru": {
+    "title": "Налог на недвижимость на Кипре: отменён с 2017 года",
+    "description": "Ежегодного налога на недвижимость на Кипре нет с 1 января 2017 года. Что владелец платит сейчас: местные сборы, канализация, мусор и старые долги.",
+    "answer": "Годового налога на недвижимость (immovable property tax) на Кипре нет за 2017 год и все последующие годы. Закон 86(I)/2016 отменил его с 1 января 2017 года, последним облагаемым годом стал 2016-й. Сейчас владелец платит только местные сборы: сбор муниципалитета или общины, вывоз мусора и канализацию. Неуплаченный налог за 2016 год и раньше всё ещё могут взыскать, и он всплывает при оформлении справок перед продажей.",
+    "body": "Проверено: 6 декабря 2026 года.\n\nМногие до сих пор ищут калькулятор налога на недвижимость на Кипре, а часть зарубежных сайтов продолжает публиковать таблицу ставок. Налога, о котором говорят эти таблицы, больше нет. Налоговый департамент не начисляет ежегодный налог на владение недвижимостью ни за один год, начиная с 2017-го. Ниже объясняем, каким был этот налог, как его отменили, как он всё ещё может вас коснуться и что владельцы на Кипре реально платят в 2026 году.\n\n## Каким был налог\n\nЗакон о налоге на недвижимое имущество 1980 года (закон 24/1980) облагал ежегодным налогом недвижимость, которой человек владел в Республике на 1 января каждого года. Базой была не сегодняшняя цена, а рыночная стоимость объекта на 1 января 1980 года, которая к концу существования налога почти не имела отношения к реальным ценам. Все объекты владельца складывались, и ставка росла вместе с общей суммой.\n\nЗа 2013–2016 годы шкала по стоимости 1980 года была такой:\n\n- до €40 000: 0,6%\n- от €40 001 до €120 000: 0,8%\n- от €120 001 до €170 000: 0,9%\n- от €170 001 до €300 000: 1,1%\n- от €300 001 до €500 000: 1,3%\n- от €500 001 до €800 000: 1,5%\n- от €800 001 до €3 000 000: 1,7%\n- свыше €3 000 000: 1,9%\n\nВладелец, чья недвижимость в сумме стоила не больше €12 500 по ценам 1980 года, был освобождён. Эти цифры — история. Мы приводим их только для того, чтобы вы узнали устаревшую страницу, если на неё попадёте.\n\n## Как налог отменили\n\nВ июле 2016 года парламент изменил закон. Поправка 86(I)/2016 добавила статью 27: с 2017 года и за все последующие годы налог не начисляется, не взимается и не уплачивается. За 2016 год та же поправка дала скидку 75% тем, кто заплатил до 31 октября 2016 года. 2016-й стал последним облагаемым годом.\n\nНичего общегосударственного взамен не ввели. Для Евросоюза это редкость: на Кипре нет регулярного государственного налога просто за владение недвижимостью. Это стоит учитывать, когда вы сравниваете расходы на содержание жилья с налогом на имущество в своей стране.\n\n## Подвох: долги за 2016 год и раньше\n\nСтатья 27 сохраняет старые правила для налога, начисленного по 2016 год включительно. Неуплаченные суммы за те годы всё ещё можно взыскать, с процентами за просрочку. На практике долг всплывает при продаже. Земельный кадастр не завершит переоформление, пока по объекту есть открытые налоги, и продавец, который когда-то не оплатил счёт, узнаёт о нём, когда юрист запрашивает справки. Покупаете вторичное жильё — попросите юриста продавца подтвердить, что долгов нет. Продаёте — проверьте заранее: разбор старого начисления может занять больше времени, чем осталось до сделки.\n\n## Что владелец реально платит в 2026 году\n\nОстались три вида платежей, все местные:\n\n- **Сбор муниципалитета или общины.** Ставку устанавливает сам муниципалитет или совет общины, обычно как небольшую долю в промилле от общей оценки (general valuation) объекта. Это не прежний налог Налогового департамента.\n- **Вывоз мусора.** Обычно фиксированная годовая сумма на домохозяйство или помещение, её тоже определяет местная власть.\n- **Канализация и ливнёвка.** Их начисляет местная канализационная организация, если дом подключён к сети: частично от оценки, частично от потреблённой воды.\n\nКаждая власть назначает свои суммы, поэтому честной средней цифры по острову нет. Запросите счёт по конкретному объекту в муниципалитете или общине, а перед покупкой попросите у продавца квитанции за прошлый год. Вода и электричество оплачиваются отдельно, об этом в [справочнике по коммунальным услугам](/ru/guides/resident-handbook/utilities/).\n\n## Какие налоги бывают в другие моменты\n\nНедвижимость на Кипре облагается, когда с ней что-то происходит, а не за сам факт владения:\n\n- **При покупке:** НДС на новое жильё или сбор за переоформление на вторичном рынке. Посчитайте в [калькуляторе сборов за переоформление](/ru/calculators/transfer-fees/) и [калькуляторе НДС](/ru/calculators/vat/). Гербовый сбор с договоров отменён с 2026 года, подробности в [справочнике по гербовому сбору](/ru/guides/stamp-duty/).\n- **При сдаче в аренду:** подоходный налог с аренды. Смотрите [сдачу недвижимости в долгосрочную аренду](/ru/guides/renting-out/) и [калькулятор налога на аренду](/ru/calculators/rental-yield/).\n- **При продаже:** налог на прирост капитала 20% с прироста, с пожизненными вычетами. Смотрите [продажу недвижимости и налоги](/ru/guides/selling-and-taxes/) и [калькулятор налога на прирост капитала](/ru/calculators/capital-gains/).\n\nВсе эти налоги собраны на одной странице в [обзоре налогов на недвижимость Кипра](/ru/guides/taxes-overview/).\n\n## Есть ли калькулятор налога на недвижимость?\n\nДля действующего налога нет, потому что считать нечего. Инструмент, который просит стоимость на 1980 год и выдаёт годовой счёт, считает налог, прекратившийся в 2016 году. Если вам нужна цифра для бюджета, полезны расходы на покупку, налог на аренду и налог на будущую продажу (ссылки выше), плюс местные сборы, которые вы узнаете в своём муниципалитете.",
+    "faq": [
+      {
+        "q": "Есть ли налог на недвижимость на Кипре в 2026 году?",
+        "a": "Общегосударственного ежегодного налога нет, его отменили с 1 января 2017 года. Владельцы платят местные сборы: сбор муниципалитета или общины, вывоз мусора и канализацию."
+      },
+      {
+        "q": "Когда на Кипре отменили налог на недвижимость?",
+        "a": "С 1 января 2017 года, поправкой 86(I)/2016. Последним облагаемым был 2016 год, при оплате до 31 октября 2016 года давалась скидка 75%."
+      },
+      {
+        "q": "Могут ли потребовать старый налог на недвижимость?",
+        "a": "Да, за 2016 год и раньше, если он не был оплачен. Для тех лет старые правила действуют, а долг обычно всплывает при запросе справок перед переоформлением."
+      },
+      {
+        "q": "Платят ли нерезиденты ежегодный налог на недвижимость на Кипре?",
+        "a": "Нет, общегосударственного ежегодного налога нет ни для резидентов, ни для нерезидентов. Нерезидент платит те же местные сборы, а при продаже — налог на прирост капитала."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Поправки к закону о налоге на недвижимость, Legal 500 (июль 2016)",
+        "url": "https://www.legal500.com/intelligence/cyprus/tax/amendments-to-the-immovable-property-tax-law"
+      },
+      {
+        "name": "Недвижимость и налог на прирост капитала, Налоговый департамент",
+        "url": "https://www.mof.gov.cy/mof/TAX/taxdep.nsf/0/8e366d12c1912008c225865e003dbe33?ExpandSection=3%2C1&OpenDocument="
+      },
+      {
+        "name": "Налоги владельца недвижимости на Кипре, журнал RERA",
+        "url": "https://rera.cy/real-estate-journal/property-taxes-in-cyprus-2026-what-you-really-pay-as-an-owner"
+      },
+      {
+        "name": "Tax Facts and Figures 2026, PwC Cyprus",
+        "url": "https://www.pwc.com.cy/en/publications/assets/tff-eng-2026.pdf"
+      }
+    ]
+  }
+}

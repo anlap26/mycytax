@@ -1,0 +1,88 @@
+{
+  "slug": "stamp-duty",
+  "seq": 69,
+  "en": {
+    "title": "Stamp duty in Cyprus: repealed from 2026, old rates and €20,000 cap",
+    "description": "Cyprus repealed stamp duty from 1 January 2026 (Law 239(I)/2025). Contracts a party signed by 31 December 2025 still pay the old scale, capped at €20,000.",
+    "answer": "Law 239(I)/2025 repealed the Stamp Duty Laws from 1 January 2026. A document that no party signed before that date pays no stamp duty. A document signed by at least one party by 31 December 2025 still has to be stamped under the old law: nil up to €5,000, €1.50 per €1,000 from €5,001 to €170,000, €2 per €1,000 above that, with a maximum of €20,000 per document.",
+    "body": "Last checked: 6 December 2026.\n\nFor decades a Cyprus property contract, lease or loan agreement had to be stamped, and the duty was a familiar line on a completion statement. That ended with the 2026 tax reform. This page sets out what changed, which documents are still caught by the old law, how the old scale and its €20,000 maximum worked, and what a buyer still pays now that stamp duty has gone.\n\n## The repeal\n\nThe House of Representatives approved the tax reform package on 22 December 2025. One of its laws, Law 239(I)/2025, repealed the Stamp Duty Laws of 1963 to 2025 with effect from 1 January 2026, and it was published in the Official Gazette on 31 December 2025. The repealing law is short: it simply removes the old regime. On 19 January 2026 the Registrar of Companies confirmed that documents filed with it no longer need stamp duty from 1 January 2026.\n\nSo a sale contract, a lease, a loan agreement or a share purchase agreement drawn up and signed in 2026 pays nothing. That includes contracts with no fixed amount, which used to pay a flat €35 in most cases.\n\n## Documents signed before 2026\n\nThe repeal looks forward only. The Tax Department's guidance says that a document drawn up and signed by at least one of the parties up to 31 December 2025 remains subject to stamp duty under the old laws, and must be stamped under the legislation in force at that time. Two points follow:\n\n- The test is the date of signature, not completion. A contract the buyer signed in December 2025 and the seller countersigned in January 2026 is still on the old law.\n- One signature is enough. Paperwork circulated at the end of 2025 and finished in the new year is exactly the kind most often overlooked.\n\nPractitioner guides report that, from 1 April 2026, such legacy documents go through the Tax For All (TFA) system: the document is submitted, assessed, the duty paid, and the original then stamped at a district tax office. Late stamping carries surcharges under the old law, so a 2025 contract that was never stamped is worth fixing now rather than at the transfer.\n\n## The old scale and the €20,000 maximum\n\nFor a contract stating a fixed amount, the First Schedule of the Stamp Duty Law (Law 19/1963) set:\n\n- up to €5,000: nil\n- €5,001 to €170,000: €1.50 for every €1,000 or part of €1,000\n- above €170,000: €2 for every €1,000 or part of €1,000\n- maximum on any one document: €20,000\n\nA worked example for a €300,000 purchase contract signed in November 2025: the first €5,000 is nil; the next €165,000 is 165 × €1.50 = €247.50; the remaining €130,000 is 130 × €2 = €260. Stamp duty: €507.50. The €20,000 cap is the ceiling on the duty, not on the contract value; on this scale it is reached only on a contract of roughly €10 million. You can run any older figure through the [stamp duty calculator](/calculators/stamp-duty/), which returns €0 for a 2026 signature and the old scale for a 2025 one.\n\n## What a buyer still pays in 2026\n\nStamp duty was always the small item. The larger costs of buying are unchanged:\n\n- **VAT** on a new property: 19%, or 5% on part of a qualifying primary residence within the area and value limits. See the [VAT calculator](/calculators/vat/).\n- **Land Registry transfer fees** on a resale where VAT does not apply, on the 3%, 5% and 8% scale with the 50% exemption. See the [transfer fees calculator](/calculators/transfer-fees/).\n- Legal fees, and the cost of a mortgage if you borrow.\n\nDepositing the sale contract at the Land Registry still matters for the buyer's protection. The repeal removed the stamping step, not the deposit. The [total cost guide](/guides/total-cost/) and the [purchase costs calculator](/calculators/purchase-costs/) put every item together, and the [guide for foreigners buying property](/guides/buying-as-a-foreigner/) walks through the order of steps.\n\n## Why older articles still quote stamp duty\n\nMany relocation and property pages were written before December 2025 and have not been updated. If a quote, a developer's cost sheet or a lawyer's estimate for a 2026 contract still includes stamp duty, ask what document it relates to. Unless a party signed that document in 2025 or earlier, the line should be zero.",
+    "faq": [
+      {
+        "q": "Is stamp duty abolished in Cyprus?",
+        "a": "Yes, from 1 January 2026. Law 239(I)/2025 repealed the Stamp Duty Laws, so a document that no party signed before that date pays no stamp duty."
+      },
+      {
+        "q": "What was the maximum stamp duty in Cyprus?",
+        "a": "€20,000 on any one document. The scale was nil up to €5,000, €1.50 per €1,000 to €170,000 and €2 per €1,000 above, so the cap applied only to very large contracts."
+      },
+      {
+        "q": "Do I pay stamp duty on a contract signed in December 2025?",
+        "a": "Yes, if at least one party signed it by 31 December 2025. It must be stamped under the old law, even if the other party signed in 2026."
+      },
+      {
+        "q": "Does a buyer pay any tax instead of stamp duty in 2026?",
+        "a": "No replacement tax was introduced. A buyer still pays VAT on a new property or Land Registry transfer fees on a resale, as before."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Repeal of the Stamp Duties Laws, Law 239(I)/2025, Registrar of Companies (19 January 2026)",
+        "url": "https://www.companies.gov.cy/en/knowledgebase/news/repeal-of-the-stamp-duties-laws-of-1963-to-2025-law-no-239-i-2025"
+      },
+      {
+        "name": "Cyprus scrapped stamp duty, and unstamped 2025 contracts, Legal 500",
+        "url": "https://www.legal500.com/intelligence/cyprus/tax/cyprus-scrapped-stamp-duty-and-every-unstamped-2025-contract-now-carries-double-penalties"
+      },
+      {
+        "name": "Cyprus stamp duty: abolition from 2026 and historical rates, Rightax",
+        "url": "https://rightax.com.cy/cyprus-stamp-duty-registrar-fees-guide/"
+      },
+      {
+        "name": "Tax Facts and Figures 2026, PwC Cyprus",
+        "url": "https://www.pwc.com.cy/en/publications/assets/tff-eng-2026.pdf"
+      }
+    ]
+  },
+  "ru": {
+    "title": "Гербовый сбор на Кипре: отменён с 2026 года, старые ставки и максимум €20 000",
+    "description": "Гербовый сбор на Кипре отменён с 1 января 2026 года (закон 239(I)/2025). Договоры, подписанные стороной до 31.12.2025, платят по старой шкале, максимум €20 000.",
+    "answer": "Закон 239(I)/2025 отменил законы о гербовом сборе с 1 января 2026 года. Документ, который ни одна сторона не подписала до этой даты, гербовым сбором не облагается. Документ, подписанный хотя бы одной стороной до 31 декабря 2025 года, всё ещё нужно оплатить по старому закону: до €5 000 — ноль, от €5 001 до €170 000 — €1,50 за каждую €1 000, свыше — €2 за €1 000, максимум €20 000 с документа.",
+    "body": "Проверено: 6 декабря 2026 года.\n\nДесятилетиями кипрский договор купли-продажи, аренды или кредита нужно было «проштамповать», и гербовый сбор (stamp duty) был привычной строкой в расчёте расходов. С налоговой реформой 2026 года это закончилось. Здесь разбираем, что изменилось, какие документы всё ещё подпадают под старый закон, как работали старая шкала и максимум €20 000 и что покупатель платит теперь, когда гербового сбора нет.\n\n## Отмена\n\nПарламент одобрил пакет налоговой реформы 22 декабря 2025 года. Один из его законов, 239(I)/2025, отменил законы о гербовом сборе 1963–2025 годов с 1 января 2026 года. Закон опубликован в Официальной газете 31 декабря 2025 года и по сути состоит из одной нормы: прежний режим отменяется. 19 января 2026 года Регистратор компаний подтвердил, что документы, которые к нему подают, с 1 января 2026 года гербовым сбором не облагаются.\n\nЗначит, договор купли-продажи, аренды, кредитный договор или договор купли акций, составленный и подписанный в 2026 году, ничего не стоит в части гербового сбора. Это касается и договоров без фиксированной суммы, с которых раньше обычно брали €35.\n\n## Документы, подписанные до 2026 года\n\nОтмена действует только на будущее. По разъяснению Налогового департамента, документ, составленный и подписанный хотя бы одной из сторон до 31 декабря 2025 года, остаётся под гербовым сбором по старым законам и должен быть оплачен по правилам, действовавшим тогда. Отсюда два вывода:\n\n- Важна дата подписи, а не завершения сделки. Договор, который покупатель подписал в декабре 2025 года, а продавец в январе 2026-го, остаётся под старым законом.\n- Достаточно одной подписи. Чаще всего забывают как раз о документах, которые начали подписывать в конце 2025 года, а закончили в новом.\n\nПрактикующие консультанты пишут, что с 1 апреля 2026 года такие документы проходят через систему Tax For All (TFA): документ подают, его оценивают, сбор оплачивают, а затем оригинал штампуют в районной налоговой. За просрочку по старому закону начисляются надбавки, поэтому неоплаченный договор 2025 года лучше оформить сейчас, а не перед переоформлением.\n\n## Старая шкала и максимум €20 000\n\nДля договора с фиксированной суммой первое приложение закона о гербовом сборе (закон 19/1963) устанавливало:\n\n- до €5 000: ноль\n- от €5 001 до €170 000: €1,50 за каждую €1 000 или её часть\n- свыше €170 000: €2 за каждую €1 000 или её часть\n- максимум с одного документа: €20 000\n\nПример для договора покупки на €300 000, подписанного в ноябре 2025 года: первые €5 000 — ноль; следующие €165 000 — 165 × €1,50 = €247,50; оставшиеся €130 000 — 130 × €2 = €260. Гербовый сбор: €507,50. Предел €20 000 ограничивает сам сбор, а не сумму договора; по этой шкале его достигает только договор примерно на €10 млн. Любую старую сумму можно проверить в [калькуляторе гербового сбора](/ru/calculators/stamp-duty/): для подписи 2026 года он покажет €0, для подписи 2025 года — старую шкалу.\n\n## Что покупатель платит в 2026 году\n\nГербовый сбор всегда был небольшой статьёй. Крупные расходы на покупку не изменились:\n\n- **НДС** на новое жильё: 19% или 5% на часть основного жилья в пределах лимитов по площади и стоимости. Смотрите [калькулятор НДС](/ru/calculators/vat/).\n- **Сбор Земельного кадастра за переоформление** на вторичном рынке, если НДС не взимается: шкала 3%, 5% и 8% со скидкой 50%. Смотрите [калькулятор сборов за переоформление](/ru/calculators/transfer-fees/).\n- Услуги юриста и расходы по ипотеке, если вы берёте кредит.\n\nСдать договор купли-продажи в Земельный кадастр для защиты покупателя по-прежнему важно. Отменили штамп, а не регистрацию договора. Все статьи расходов собраны в [справочнике о полной стоимости покупки](/ru/guides/total-cost/) и [калькуляторе расходов на покупку](/ru/calculators/purchase-costs/), а порядок шагов описан в [справочнике для иностранцев, покупающих недвижимость](/ru/guides/buying-as-a-foreigner/).\n\n## Почему старые статьи всё ещё упоминают гербовый сбор\n\nМногие страницы о переезде и недвижимости написаны до декабря 2025 года и не обновлялись. Если в смете застройщика, расчёте агента или оценке юриста для договора 2026 года стоит гербовый сбор, спросите, к какому документу он относится. Если ни одна сторона не подписывала этот документ в 2025 году или раньше, эта строка должна быть нулевой.",
+    "faq": [
+      {
+        "q": "Отменён ли гербовый сбор на Кипре?",
+        "a": "Да, с 1 января 2026 года. Закон 239(I)/2025 отменил законы о гербовом сборе, поэтому документ, который ни одна сторона не подписала до этой даты, не облагается."
+      },
+      {
+        "q": "Какой был максимальный гербовый сбор на Кипре?",
+        "a": "€20 000 с одного документа. Шкала: до €5 000 — ноль, €1,50 за €1 000 до €170 000 и €2 за €1 000 свыше, поэтому предел касался только очень крупных договоров."
+      },
+      {
+        "q": "Платить ли гербовый сбор с договора, подписанного в декабре 2025 года?",
+        "a": "Да, если хотя бы одна сторона подписала его до 31 декабря 2025 года. Его нужно оплатить по старому закону, даже если вторая сторона подписала в 2026 году."
+      },
+      {
+        "q": "Ввели ли вместо гербового сбора другой налог для покупателя?",
+        "a": "Нет. Покупатель по-прежнему платит НДС на новое жильё или сбор за переоформление на вторичном рынке, как и раньше."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Отмена законов о гербовом сборе, закон 239(I)/2025, Регистратор компаний (19 января 2026)",
+        "url": "https://www.companies.gov.cy/en/knowledgebase/news/repeal-of-the-stamp-duties-laws-of-1963-to-2025-law-no-239-i-2025"
+      },
+      {
+        "name": "Отмена гербового сбора и неоплаченные договоры 2025 года, Legal 500",
+        "url": "https://www.legal500.com/intelligence/cyprus/tax/cyprus-scrapped-stamp-duty-and-every-unstamped-2025-contract-now-carries-double-penalties"
+      },
+      {
+        "name": "Гербовый сбор на Кипре: отмена и прежние ставки, Rightax",
+        "url": "https://rightax.com.cy/cyprus-stamp-duty-registrar-fees-guide/"
+      },
+      {
+        "name": "Tax Facts and Figures 2026, PwC Cyprus",
+        "url": "https://www.pwc.com.cy/en/publications/assets/tff-eng-2026.pdf"
+      }
+    ]
+  }
+}
