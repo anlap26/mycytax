@@ -30,9 +30,10 @@ class RealEstateTests(unittest.TestCase):
         self.assertIn("https://mycytax.com/el/real-estate/", xml)
         self.assertNotIn("example-limassol-apartment", xml)
         for ident in published:
-            self.assertIn(f"https://mycytax.com/real-estate/{ident}/", xml)
-            self.assertIn(f"https://mycytax.com/ru/real-estate/{ident}/", xml)
-            self.assertIn(f"https://mycytax.com/el/real-estate/{ident}/", xml)
+            # Detail pages are noindex (thin copies of the Real Estate page), so not in the sitemap.
+            self.assertNotIn(f"https://mycytax.com/real-estate/{ident}/", xml)
+            self.assertNotIn(f"https://mycytax.com/ru/real-estate/{ident}/", xml)
+            self.assertNotIn(f"https://mycytax.com/el/real-estate/{ident}/", xml)
         olivia = build.listing_detail("en", next(row for row in build.PROPERTIES if row["id"] == "olivia"))
         self.assertIn("Price on request", olivia)
         self.assertNotIn("?value=", olivia)

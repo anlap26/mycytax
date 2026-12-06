@@ -42,8 +42,7 @@ class LinksPageTests(unittest.TestCase):
         self.assertIn('property="og:description"', html)
         self.assertIn('property="og:url" content="https://mycytax.com/links/"', html)
         self.assertIn('property="og:type" content="website"', html)
-        self.assertIn('name="robots" content="index,follow,max-image-preview:large"', html)
-        self.assertNotIn("noindex", html)
+        self.assertIn('name="robots" content="noindex,follow"', html)
         self.assertIn(build.ADSENSE, html)
         self.assertIn('hreflang="en"', html)
         self.assertIn('hreflang="x-default"', html)
@@ -58,12 +57,13 @@ class LinksPageTests(unittest.TestCase):
             header = build.header(lang, lambda l: "/")
             self.assertNotIn("/links/", header)
         xml = build.sitemap()
-        self.assertEqual(xml.count("<loc>https://mycytax.com/links/</loc>"), 1)
+        # noindex pages are kept out of the sitemap
+        self.assertEqual(xml.count("<loc>https://mycytax.com/links/</loc>"), 0)
         self.assertIn('hreflang="ru"', xml)
         self.assertIn('hreflang="el"', xml)
         self.assertIn('hreflang="en"', xml)
-        self.assertIn("https://mycytax.com/ru/links/", xml)
-        self.assertIn("https://mycytax.com/el/links/", xml)
+        self.assertNotIn("https://mycytax.com/ru/links/", xml)
+        self.assertNotIn("https://mycytax.com/el/links/", xml)
 
     def test_russian_and_greek_pages_mirror_the_english_buttons(self):
         self.assertEqual(len(build.LINKS_LABELS["ru"]), len(build.LINKS_ITEMS))

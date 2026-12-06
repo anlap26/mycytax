@@ -25,7 +25,12 @@ class SalaryPageTests(unittest.TestCase):
                 self.assertIn('name="keywords"', html)
                 self.assertIn('"@type": "FAQPage"', html)
                 self.assertIn('hreflang="x-default"', html)
-                self.assertIn(build.absu(build.loc(lang, f"/calculators/net-salary/{amount}/")) + "</loc>", sm)
+                url = build.absu(build.loc(lang, f"/calculators/net-salary/{amount}/")) + "</loc>"
+                if build.INDEX_SALARY_AMOUNT_PAGES:
+                    self.assertIn(url, sm)
+                else:
+                    self.assertNotIn(url, sm)
+                    self.assertIn('content="noindex,follow"', html)
 
 
 if __name__ == "__main__":

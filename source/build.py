@@ -461,6 +461,22 @@ def load_guides():
 GUIDES = {g["slug"]: g for g in load_guides()}
 GUIDE_ORDER = [g["slug"] for g in sorted(GUIDES.values(), key=lambda g: (g["seq"] is None, g["seq"] if g["seq"] is not None else 0, g["slug"]))]
 
+# Country comparison pages whose text says that the other country's 2026 figures were not
+# found on an official page. They stay online for readers who have the link, but they are
+# noindex, out of the sitemap, out of the lists and out of the "related" blocks until the
+# other country's rates are filled in from an official source. Remove a slug from this set
+# once its page has real figures.
+THIN_GUIDES = {
+    "for-foreigners/cyprus-vs-israel",
+    "for-foreigners/cyprus-vs-russia",
+    "for-foreigners/cyprus-vs-south-africa",
+}
+# Net pay by gross amount: pages that differ from one another mainly by the figures in the
+# table. Kept for readers, but noindex and out of the sitemap while AdSense reviews the
+# site. Set to True to index them again.
+INDEX_SALARY_AMOUNT_PAGES = False
+GUIDE_ORDER_VISIBLE = [x for x in GUIDE_ORDER if x not in THIN_GUIDES]
+
 def load_md(lang, slug):
     t = GUIDES[slug]["text"][lang]
     return {"title": t["title"], "description": t["description"]}, t["md"]
@@ -1247,6 +1263,7 @@ def head(lang, title, desc, path, alt_path, jsonld=None, extra="", robots="index
 <link rel="canonical" href="{absu(path)}">
 {chr(10).join(alts)}
 <meta name="robots" content="{e(robots_content(robots))}">
+<meta name="google-adsense-account" content="ca-pub-1547877294743851">
 {social}
 {feed}
 <meta name="theme-color" content="#1e3d34">
@@ -1766,6 +1783,12 @@ def consult_form(lang, next_path):
   Array.prototype.forEach.call(sel.options, function(opt){{ if(opt.value===q) sel.value=q; }});
 }})();
 </script>'''
+def consult_what_block(lang):
+    """What each kind of help covers: the same service descriptions as the Services page."""
+    head = {"en": "What each kind of help covers", "ru": "Что входит в каждый вид помощи", "el": "Τι καλύπτει κάθε είδος βοήθειας"}[lang]
+    items = "".join(f"<h3>{e(copy[lang][0])}</h3><p>{e(copy[lang][1])}</p>" for _value, copy in SERVICE_LIST)
+    return f'<section class="body"><h2>{e(head)}</h2>{items}</section>'
+
 def consultation_page(lang):
     u = UI[lang]
     a = CONSULT[lang]
@@ -1774,7 +1797,8 @@ def consultation_page(lang):
         return loc(l, "/property-consultation/")
     body = (f'<main id="main" class="wrap page"><h1>{e(a["h"])}</h1><p class="lede">{e(a["d"])}</p>'
             f'<p class="banner">{e(DISCLAIMER[lang])}</p>'
-            f'{consult_form(lang, loc(lang, "/property-consultation/thanks/"))}</main>')
+            f'{consult_form(lang, loc(lang, "/property-consultation/thanks/"))}'
+            f'{consult_what_block(lang)}{site_related_block(lang)}</main>')
     return page_shell(lang, f'{u["consult"]} | {SITE}', a["d"], path, alt, body)
 def consultation_thanks(lang):
     a = CONSULT[lang]
@@ -1906,7 +1930,7 @@ def services_page(lang):
             f'<div class="grid">{"".join(cards)}</div>'
             f'<h2 class="sec">{e(free_h)}</h2><p>{e(free_p)}</p>'
             f'<p><a class="go" href="{href(loc(lang, "/buying-checklist/"))}">{e(CHECKLIST[lang]["gate_h"])}</a></p>'
-            f'</main>')
+            f'{site_related_block(lang, with_desc=False)}</main>')
     return page_shell(lang, f'{u["services"]} | {SITE}', intro, path, alt, body, service_nodes())
 
 def checklist_gate(lang):
@@ -1935,7 +1959,7 @@ def checklist_gate_page(lang):
     body = (f'<main id="main" class="wrap page"><h1>{e(c["gate_h"])}</h1>'
             f'<p class="lede">{e(c["h"])}</p><p>{e(c["gate_p"])}</p>'
             f'{checklist_gate(lang)}</main>')
-    return page_shell(lang, f'{c["h"]} | {SITE}', c["gate_p"], path, alt, body)
+    return page_shell(lang, f'{c["h"]} | {SITE}', c["gate_p"], path, alt, body, robots="noindex,follow")
 
 def _checklist_links(lang):
     labels = {
@@ -2060,7 +2084,7 @@ def home(lang):
         t, d = CALCS[slug][lang]
         cards.append(f'<article class="card"><h2>{e(t)}</h2><p>{e(d)}</p><a class="more" href="{href(loc(lang, "/calculators/"+slug+"/"))}">{e(u["open"])}</a></article>')
     guides = []
-    for slug in GUIDE_ORDER:
+    for slug in GUIDE_ORDER_VISIBLE:
         meta, _ = load_md(lang, slug)
         guides.append(f'<article class="card"><h3>{e(meta["title"])}</h3><p>{e(meta["description"])}</p><a class="more" href="{href(loc(lang, "/guides/"+slug+"/"))}">{e(u["read"])}</a></article>')
     ld = [{"@context":"https://schema.org","@type":"WebSite","name":SITE,"url":absu(alt(lang)),"inLanguage":lang,
@@ -2083,7 +2107,7 @@ def listing(lang, kind):
             return f'<article class="card"><h2>{e(t)}</h2><p>{e(d)}</p><a class="more" href="{href(loc(lang, "/calculators/"+slug+"/"))}">{e(u["open"])}</a></article>'
         path = loc(lang, "/calculators/")
     else:
-        title, desc, items = u["guides"], u["list_guides"], GUIDE_ORDER
+        title, desc, items = u["guides"], u["list_guides"], GUIDE_ORDER_VISIBLE
         def card(slug):
             meta, _ = load_md(lang, slug)
             return f'<article class="card"><h2>{e(meta["title"])}</h2><p>{e(meta["description"])}</p><a class="more" href="{href(loc(lang, "/guides/"+slug+"/"))}">{e(u["read"])}</a></article>'
@@ -2202,6 +2226,7 @@ def compare_country_links(lang):
         f'<li><a href="{href(loc(lang, "/guides/for-foreigners/cyprus-vs-" + slug + "/"))}">{e(row[idx])}</a></li>'
         for row in COMPARE_COUNTRY_LINKS
         for slug in (row[3],)
+        if "for-foreigners/cyprus-vs-" + slug not in THIN_GUIDES
     )
     return f"<h2>{e(heads[lang])}</h2><ul>{items}</ul>"
 
@@ -2422,6 +2447,8 @@ def related_catalog():
         return _REL_CATALOG
     items = []
     for slug, g in GUIDES.items():
+        if slug in THIN_GUIDES:
+            continue
         titles, descs, missing = {}, {}, set(g.get("missing") or ())
         for lang in ("en", "ru", "el"):
             if lang in missing:
@@ -2515,6 +2542,16 @@ def related_pages_block(lang, items):
 
 def related_pages_html(lang, kind, slug, exclude_paths=None):
     return related_pages_block(lang, pick_related_pages(lang, kind, slug, exclude_paths=exclude_paths))
+
+def site_related_block(lang, with_desc=True):
+    """«Читайте также» for trust, contact and service pages: the main calculators and guides."""
+    want = [("calc", "net-salary"), ("calc", "transfer-fees"), ("calc", "capital-gains"), ("calc", "tax-residency"),
+            ("guide", "taxes-overview"), ("guide", "buying-as-a-foreigner"), ("guide", "total-cost"), ("guide", "residence-permit")]
+    cat = {(x["kind"], x["slug"]): x for x in related_catalog()}
+    items = [cat[k] for k in want if k in cat and lang not in cat[k]["missing"]]
+    if not with_desc:
+        items = [dict(x, descs={}) for x in items]
+    return related_pages_block(lang, items)
 
 def related_calculations(lang, slug):
     """Links from a calculator to the next calculation and the guide that owns the rule."""
@@ -2971,11 +3008,15 @@ def guide_page(lang, slug, words_out):
 {ad("guide-bottom")}
 {partners_block(lang, "guides", slug)}{telegram_card(lang)}
 {news_block(lang)}</article></main>'''
-    robots = "noindex,follow" if lang in GUIDES[slug]["missing"] else "index,follow,max-image-preview:large"
+    robots = "noindex,follow" if (lang in GUIDES[slug]["missing"] or slug in THIN_GUIDES) else "index,follow,max-image-preview:large"
     kw = GUIDE_KEYWORDS.get(slug, {}).get(lang)
     if kw:
         ld[0]["keywords"] = kw
     return page_shell(lang, f'{meta["title"]} | {SITE}', meta["description"], path, alt, body, ld, robots=robots, share=lead, keywords=kw)
+
+def linkify(escaped):
+    """Turn plain https:// addresses in already escaped text into links."""
+    return re.sub(r'(https://[A-Za-z0-9./_-]+[A-Za-z0-9/_-])', r'<a href="\1" rel="noopener nofollow" target="_blank">\1</a>', escaped)
 
 def static_page(lang, slug):
     title, desc, paras = PAGES[slug]["text"][lang]
@@ -2983,12 +3024,12 @@ def static_page(lang, slug):
     def alt(l, slug=slug):
         return loc(l, f"/{slug}/")
     body_html = "".join(
-        f"<h2>{e(p[3:].strip())}</h2>" if p.startswith("## ") else f"<p>{e(p)}</p>" for p in paras
+        f"<h2>{e(p[3:].strip())}</h2>" if p.startswith("## ") else f"<p>{linkify(e(p))}</p>" for p in paras
     )
     body = f'<main id="main" class="wrap page"><h1>{e(title)}</h1><p class="lede">{e(desc)}</p><div class="body">{body_html}</div>'
     if slug in ("about", "editorial-policy"):
         body += f'<p><a href="{href(loc(lang, "/contact/"))}">{e(UI[lang]["contact"])}</a></p>'
-    body += "</main>"
+    body += site_related_block(lang) + "</main>"
     robots = "noindex,follow" if lang in PAGES[slug]["missing"] else "index,follow,max-image-preview:large"
     if slug == "editorial-policy":
         kw = EDITORIAL_KW[lang]
@@ -3015,7 +3056,7 @@ def contact(lang):
     def alt(l):
         return loc(l, "/contact/")
     title, desc, intro = u["contact_t"], u["contact_d"], u["contact_i"]
-    body = f'<main id="main" class="wrap page"><h1>{e(title)}</h1><p class="lede">{e(desc)}</p><p>{e(intro)}</p><p class="banner">{e(DISCLAIMER[lang])}</p>{form(lang, loc(lang, "/contact/thanks/"))}</main>'
+    body = f'<main id="main" class="wrap page"><h1>{e(title)}</h1><p class="lede">{e(desc)}</p><p>{e(intro)}</p><p class="banner">{e(DISCLAIMER[lang])}</p>{form(lang, loc(lang, "/contact/thanks/"))}{site_related_block(lang)}</main>'
     return page_shell(lang, f"{title} | {SITE}", desc, path, alt, body)
 
 # Instagram link-in-bio. Not linked from the site nav. One page per language.
@@ -3120,7 +3161,7 @@ def links_page(lang="en"):
 <a class="logo" href="{href(loc(lang, "/"))}">{e(SITE)}</a>
 <p class="bio-tag">{e(tagline)}</p></div>
 <nav class="bio-links" aria-label="{e(SITE)}">{"".join(anchors)}</nav></main>'''
-    return head(lang, title, desc, path, alt, with_breadcrumbs(lang, path, title, [ld])) + body + footer(lang)
+    return head(lang, title, desc, path, alt, with_breadcrumbs(lang, path, title, [ld]), robots="noindex,follow") + body + footer(lang)
 
 def thanks(lang):
     u = UI[lang]
@@ -3215,11 +3256,20 @@ def noindexed_version(path):
     bare = bare_path(path).split("?")[0]
     lang = next((l for l in LANGS if l != "en" and path.startswith(f"/{l}/")), "en")
     parts = [part for part in bare.strip("/").split("/") if part]
+    # Thin or near-duplicate pages that are noindex in every language.
+    if parts[:1] in (["links"], ["buying-checklist"]) and len(parts) == 1:
+        return True
+    if len(parts) == 2 and parts[0] == "real-estate":
+        return True
+    if len(parts) == 3 and parts[:2] == ["calculators", "net-salary"] and not INDEX_SALARY_AMOUNT_PAGES:
+        return True
     if len(parts) == 1 and parts[0] in PAGES:
         return lang in PAGES[parts[0]]["missing"]
     if len(parts) >= 2 and parts[0] == "guides":
         slug = "/".join(parts[1:])
         g = GUIDES.get(slug) or GUIDES.get(slug.replace("/", "--"))
+        if slug in THIN_GUIDES:
+            return True
         return bool(g) and lang in g["missing"]
     return False
 
@@ -3655,7 +3705,9 @@ def listing_detail(lang, item):
 {lead_card(lang)}
 <p><a href="{href(loc(lang, "/contact/"))}">{e(u["contact"])}</a></p>
 </article></main>'''
-    return page_shell(lang, f'{item["title"][lang]} | {SITE}', item["description"][lang], path, alt, body)
+    # The listing text is already on the Real Estate page, so the detail page is a thin copy
+    # with a form: noindex, and the Real Estate page stays indexable.
+    return page_shell(lang, f'{item["title"][lang]} | {SITE}', item["description"][lang], path, alt, body, robots="noindex,follow")
 
 def sitemap():
     paths = ["/"]
@@ -3665,7 +3717,7 @@ def sitemap():
         paths.append(f"/calculators/{slug}/")
     for amount in SALARY_AMOUNTS:
         paths.append(f"/calculators/net-salary/{amount}/")
-    for slug in GUIDE_ORDER:
+    for slug in GUIDE_ORDER_VISIBLE:
         paths.append(f"/guides/{slug}/")
     urls = [loc(lang, p) for lang in LANGS for p in paths]
     for lang in LANGS:
@@ -3704,7 +3756,7 @@ def atom_feed(lang):
     path = loc(lang, "/feed.xml")
     updated = page_lastmod(path)
     entries = []
-    for slug in GUIDE_ORDER:
+    for slug in GUIDE_ORDER_VISIBLE:
         if lang in GUIDES[slug]["missing"]:
             continue
         meta = GUIDES[slug]["text"][lang]
@@ -3909,7 +3961,8 @@ def salary_amount_page(lang, g):
 <section class="related"><h2>{e(T["by_amount"])}</h2><ul>{others}</ul><h2>{e(seo_blocks.HEADINGS[lang]["related_g"])}</h2><ul>{glinks}</ul></section>
 {related_pages_html(lang, "calc", "net-salary")}
 {faq_html}{ad("calc-bottom")}{telegram_card(lang)}</main>'''
-    return page_shell(lang, f"{title} | {SITE}", desc, path, alt, body, ld, keywords=T["kw"].format(**ctx))
+    return page_shell(lang, f"{title} | {SITE}", desc, path, alt, body, ld, keywords=T["kw"].format(**ctx),
+                      robots="index,follow,max-image-preview:large" if INDEX_SALARY_AMOUNT_PAGES else "noindex,follow")
 
 def faq_link(lang, kind, ref):
     """(label, path) for a FAQ answer's link, or None when the target is not published in this language."""
@@ -4050,6 +4103,9 @@ def main():
     w("/_headers", embed_headers())
     w(f"/{INDEXNOW_KEY}.txt", INDEXNOW_KEY + "\n")
     w("/robots.txt", (
+        "User-agent: Mediapartners-Google\n"
+        "Allow: /\n"
+        "\n"
         "User-agent: *\n"
         "Allow: /\n"
         "Disallow: /feed.xml\n"

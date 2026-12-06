@@ -23,7 +23,7 @@ class DiscoverTests(unittest.TestCase):
             for slug in build.GUIDE_ORDER:
                 html = build.guide_page(lang, slug, [])
                 meta, _ = build.load_md(lang, slug)
-                if lang in build.GUIDES[slug]["missing"]:
+                if lang in build.GUIDES[slug]["missing"] or slug in build.THIN_GUIDES:
                     self.assertIn('<meta name="robots" content="noindex,follow">', html)
                 else:
                     self.assertIn(

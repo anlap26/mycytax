@@ -34,7 +34,7 @@ class ServiceTests(unittest.TestCase):
             self.assertNotIn(forbidden, guide)
         self.assertIn("@media print", build.css())
         self.assertIn("https://mycytax.com/services/", build.sitemap())
-        self.assertIn("https://mycytax.com/buying-checklist/", build.sitemap())
+        self.assertNotIn("https://mycytax.com/buying-checklist/", build.sitemap())  # noindex gate page
         self.assertNotIn("/buying-checklist/2026/", build.sitemap())
 
 

@@ -59,7 +59,6 @@ class SeoTests(unittest.TestCase):
     def test_share_image_and_twitter_card_on_every_language(self):
         pages = [
             build.home("en"),
-            build.links_page("ru"),
             build.calc_page("en", "vat"),
         ]
         for html in pages:
@@ -105,12 +104,13 @@ class SeoTests(unittest.TestCase):
 
     def test_sitemap_dates_follow_the_source_and_include_links(self):
         xml = build.sitemap()
+        # The link-in-bio pages are noindex, so they are not in the sitemap.
         for url in (
             "https://mycytax.com/links/",
             "https://mycytax.com/ru/links/",
             "https://mycytax.com/el/links/",
         ):
-            self.assertIn(f"<loc>{url}</loc>", xml)
+            self.assertNotIn(f"<loc>{url}</loc>", xml)
         for url in (
             "https://mycytax.com/feed.xml",
             "https://mycytax.com/ru/feed.xml",

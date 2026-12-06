@@ -1,11 +1,7 @@
 {
 "/": {
 "d": "2026-12-06",
-"h": "78a1c5bea9245c2f"
-},
-"/buying-checklist/": {
-"d": "2026-12-06",
-"h": "448317d0fbd7b50d"
+"h": "35a6f4a1e6bd9d58"
 },
 "/calculators/": {
 "d": "2026-12-06",
@@ -25,7 +21,7 @@
 },
 "/calculators/compare-countries/": {
 "d": "2026-12-06",
-"h": "aa42b25de4cc5bae"
+"h": "b77f73f8d7df3d79"
 },
 "/calculators/mortgage/": {
 "d": "2026-12-06",
@@ -34,34 +30,6 @@
 "/calculators/net-salary/": {
 "d": "2026-12-06",
 "h": "189bef1a9dc7177e"
-},
-"/calculators/net-salary/1500/": {
-"d": "2026-12-06",
-"h": "96f1c0974ded62ed"
-},
-"/calculators/net-salary/2000/": {
-"d": "2026-12-06",
-"h": "de4e9a00c34668ff"
-},
-"/calculators/net-salary/2500/": {
-"d": "2026-12-06",
-"h": "4c1fcd41cfa581f5"
-},
-"/calculators/net-salary/3000/": {
-"d": "2026-12-06",
-"h": "833a13624ea76df5"
-},
-"/calculators/net-salary/3500/": {
-"d": "2026-12-06",
-"h": "163dfd926a6cec0b"
-},
-"/calculators/net-salary/4000/": {
-"d": "2026-12-06",
-"h": "5a145257256fd35a"
-},
-"/calculators/net-salary/5000/": {
-"d": "2026-12-06",
-"h": "3443ad85e006d49a"
 },
 "/calculators/non-dom/": {
 "d": "2026-12-06",
@@ -97,15 +65,11 @@
 },
 "/contact/": {
 "d": "2026-12-06",
-"h": "44b4bb0174bc8f4d"
+"h": "5cbeaaaa0c42e05d"
 },
 "/el/": {
 "d": "2026-12-06",
-"h": "c10ee57b7f8d7e95"
-},
-"/el/buying-checklist/": {
-"d": "2026-12-06",
-"h": "0056325c4c2df707"
+"h": "304daa0603c76381"
 },
 "/el/calculators/": {
 "d": "2026-12-06",
@@ -125,7 +89,7 @@
 },
 "/el/calculators/compare-countries/": {
 "d": "2026-12-06",
-"h": "22e13739a0228833"
+"h": "52767d289be56d35"
 },
 "/el/calculators/mortgage/": {
 "d": "2026-12-06",
@@ -134,34 +98,6 @@
 "/el/calculators/net-salary/": {
 "d": "2026-12-06",
 "h": "bf6227c98ed34ae1"
-},
-"/el/calculators/net-salary/1500/": {
-"d": "2026-12-06",
-"h": "4ea6c322ae5083f7"
-},
-"/el/calculators/net-salary/2000/": {
-"d": "2026-12-06",
-"h": "8670f7a77d7a1e8a"
-},
-"/el/calculators/net-salary/2500/": {
-"d": "2026-12-06",
-"h": "d9e1c2f12c4e742d"
-},
-"/el/calculators/net-salary/3000/": {
-"d": "2026-12-06",
-"h": "94e19306a6be4f5e"
-},
-"/el/calculators/net-salary/3500/": {
-"d": "2026-12-06",
-"h": "082617558e9cc0bf"
-},
-"/el/calculators/net-salary/4000/": {
-"d": "2026-12-06",
-"h": "ce779bfd6e3de9a2"
-},
-"/el/calculators/net-salary/5000/": {
-"d": "2026-12-06",
-"h": "a84abd72a56ccbf0"
 },
 "/el/calculators/non-dom/": {
 "d": "2026-12-06",
@@ -197,7 +133,7 @@
 },
 "/el/contact/": {
 "d": "2026-12-06",
-"h": "cdbe5fc3ca7a0893"
+"h": "fb5d10dd328ce7ae"
 },
 "/el/embed/": {
 "d": "2026-12-06",
@@ -209,35 +145,19 @@
 },
 "/el/guides/": {
 "d": "2026-12-06",
-"h": "1675f14cdb61eb7e"
-},
-"/el/links/": {
-"d": "2026-12-06",
-"h": "8703bd2546af1e6f"
+"h": "47bd2eb2261b556a"
 },
 "/el/property-consultation/": {
 "d": "2026-12-06",
-"h": "3cf14c956a59f4cc"
+"h": "10350560298d29d4"
 },
 "/el/real-estate/": {
 "d": "2026-12-06",
 "h": "339e830f303905df"
 },
-"/el/real-estate/bellissimo/": {
-"d": "2026-12-06",
-"h": "c9a1befab19df65c"
-},
-"/el/real-estate/olivia/": {
-"d": "2026-12-06",
-"h": "a4f180d8edb6daad"
-},
-"/el/real-estate/the-city-home-2/": {
-"d": "2026-12-06",
-"h": "40ab07edd4a48d56"
-},
 "/el/services/": {
 "d": "2026-12-06",
-"h": "e8d95abe5160c4e6"
+"h": "e2a9bfff45db0461"
 },
 "/embed/": {
 "d": "2026-12-06",
@@ -249,39 +169,19 @@
 },
 "/guides/": {
 "d": "2026-12-06",
-"h": "53873937171109e0"
-},
-"/links/": {
-"d": "2026-12-06",
-"h": "2dda58675686c010"
+"h": "7468a547c0d0dc5d"
 },
 "/property-consultation/": {
 "d": "2026-12-06",
-"h": "10ff68fe4231c6b7"
+"h": "b737c5df2fad8c35"
 },
 "/real-estate/": {
 "d": "2026-12-06",
 "h": "74aae899b542a715"
 },
-"/real-estate/bellissimo/": {
-"d": "2026-12-06",
-"h": "88c8f6be40551d29"
-},
-"/real-estate/olivia/": {
-"d": "2026-12-06",
-"h": "734695f52b90d8a2"
-},
-"/real-estate/the-city-home-2/": {
-"d": "2026-12-06",
-"h": "69998b28d22ca4cc"
-},
 "/ru/": {
 "d": "2026-12-06",
-"h": "a78c0a5d74b3b6e3"
-},
-"/ru/buying-checklist/": {
-"d": "2026-12-06",
-"h": "1033c38b41b7c1f4"
+"h": "2bf5b1f8e677b35a"
 },
 "/ru/calculators/": {
 "d": "2026-12-06",
@@ -301,7 +201,7 @@
 },
 "/ru/calculators/compare-countries/": {
 "d": "2026-12-06",
-"h": "b43e63baefcd056e"
+"h": "1951ade1cea7022f"
 },
 "/ru/calculators/mortgage/": {
 "d": "2026-12-06",
@@ -310,34 +210,6 @@
 "/ru/calculators/net-salary/": {
 "d": "2026-12-06",
 "h": "815be6d13fd6690b"
-},
-"/ru/calculators/net-salary/1500/": {
-"d": "2026-12-06",
-"h": "1c9f97d76fc4b1b4"
-},
-"/ru/calculators/net-salary/2000/": {
-"d": "2026-12-06",
-"h": "9eb0aeaa2cfa6d06"
-},
-"/ru/calculators/net-salary/2500/": {
-"d": "2026-12-06",
-"h": "55818e17649b9418"
-},
-"/ru/calculators/net-salary/3000/": {
-"d": "2026-12-06",
-"h": "c52cd38750f57591"
-},
-"/ru/calculators/net-salary/3500/": {
-"d": "2026-12-06",
-"h": "a856dcb7f2a12831"
-},
-"/ru/calculators/net-salary/4000/": {
-"d": "2026-12-06",
-"h": "bf28bea267174d49"
-},
-"/ru/calculators/net-salary/5000/": {
-"d": "2026-12-06",
-"h": "5e53991395904d3b"
 },
 "/ru/calculators/non-dom/": {
 "d": "2026-12-06",
@@ -373,7 +245,7 @@
 },
 "/ru/contact/": {
 "d": "2026-12-06",
-"h": "32c43f2e2cf5bbe9"
+"h": "20a79bdfd991f2ae"
 },
 "/ru/embed/": {
 "d": "2026-12-06",
@@ -385,38 +257,22 @@
 },
 "/ru/guides/": {
 "d": "2026-12-06",
-"h": "d25a2f7e4fa85543"
-},
-"/ru/links/": {
-"d": "2026-12-06",
-"h": "a810fdfef7c8650c"
+"h": "c1c6b4f898e07b02"
 },
 "/ru/property-consultation/": {
 "d": "2026-12-06",
-"h": "d13890b9e4e4d3dc"
+"h": "2067ab73c877ebbc"
 },
 "/ru/real-estate/": {
 "d": "2026-12-06",
 "h": "37f8ad9f88d45ce9"
 },
-"/ru/real-estate/bellissimo/": {
-"d": "2026-12-06",
-"h": "6d081d510e7e2a5b"
-},
-"/ru/real-estate/olivia/": {
-"d": "2026-12-06",
-"h": "8cbe994da661a340"
-},
-"/ru/real-estate/the-city-home-2/": {
-"d": "2026-12-06",
-"h": "0e89c20a5fd99744"
-},
 "/ru/services/": {
 "d": "2026-12-06",
-"h": "5ca9530c2b4e46dd"
+"h": "2ae22af8cfa2c857"
 },
 "/services/": {
 "d": "2026-12-06",
-"h": "6b15ad5afc5b1dd1"
+"h": "249627323a197cc5"
 }
 }
