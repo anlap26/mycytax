@@ -1135,7 +1135,7 @@ def bing_meta():
         return ""
     return f'<meta name="msvalidate.01" content="{e(BING_MSVALIDATE)}" />'
 
-def consent_bootstrap():
+def consent_bootstrap():  # Consent Mode v2 advanced: tag loads at once, cookieless pings before consent
     """Consent Mode v2 default, then a stored Accept. Must run before AdSense and gtag.js."""
     return (
         "<script>"
