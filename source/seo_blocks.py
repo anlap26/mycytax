@@ -835,3 +835,9 @@ for _k in ("purchase-costs", "transfer-fees"):
 
 GUIDE_RELATED["for-foreigners/cyprus-citizenship-naturalisation"] = ["citizenship-eligibility", "tax-residency", "non-dom", "compare-countries"]
 GUIDE_RELATED["for-foreigners/relocating"] = ["net-salary", "tax-residency", "citizenship-eligibility", "non-dom"]
+
+# Schengen 90/180 calculator: routes in from the residence guides (added December 2026).
+for _g in ("relocation/residence-options", "resident-handbook/residence-registration", "for-foreigners/digital-nomad", "relocation/first-90-days"):
+    _cur = GUIDE_RELATED.setdefault(_g, [])
+    if "schengen-90-180" not in _cur:
+        _cur.append("schengen-90-180")

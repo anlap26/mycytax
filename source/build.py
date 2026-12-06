@@ -189,7 +189,7 @@ DISCLAIMER = {
  "el": "Τα ποσά σε αυτόν τον ιστότοπο προέρχονται από τις επίσημες και πρωτογενείς πηγές που συνδέονται σε κάθε σελίδα και περιγράφουν όσα έχουν δημοσιευτεί για το 2026. Είναι γενική πληροφόρηση, όχι νομική, φορολογική ή επενδυτική συμβουλή, ούτε βεβαίωση του Κτηματολογίου ή του Τμήματος Φορολογίας. Οι κανόνες, οι απαλλαγές και τα τοπικά τέλη αλλάζουν, και μια συναλλαγή μπορεί να ξεφεύγει από τη συνηθισμένη περίπτωση. Ελέγξτε τη συνδεδεμένη πηγή και ζητήστε συμβουλή για τα δικά σας γεγονότα πριν βασιστείτε σε αποτέλεσμα.",
 }
 
-CALC_ORDER = ["net-salary", "transfer-fees", "stamp-duty", "vat", "capital-gains", "rental-yield", "mortgage", "non-dom", "tax-residency", "citizenship-eligibility", "company-or-self-employed", "purchase-costs", "compare-countries"]
+CALC_ORDER = ["net-salary", "transfer-fees", "stamp-duty", "vat", "capital-gains", "rental-yield", "mortgage", "non-dom", "tax-residency", "citizenship-eligibility", "schengen-90-180", "company-or-self-employed", "purchase-costs", "compare-countries"]
 CALCS = {
  "transfer-fees": {
     "en": ("Property transfer fees", "Land Registry transfer fees on a Cyprus purchase, including the 50% reduction when VAT is not charged and the exemption when it is."),
@@ -258,6 +258,7 @@ CALC_IDS = {
 }
 
 import calc_extra
+import faq_data
 CALCS.update(calc_extra.CALCS_NEW)
 CALC_IDS.update(calc_extra.CALC_IDS_NEW)
 
@@ -956,6 +957,12 @@ table.compare th{font-weight:700}
 .crumbs a+a::before,.crumbs a+span::before{content:" / ";color:var(--muted)}
 .related{margin:22px 0;max-width:72ch}
 .related h2{font-family:Georgia,Palatino,serif;font-size:22px;margin:0 0 8px}
+.faq-toc ul{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px}
+.faq-item{margin:0 0 22px}
+.faq-item h3{font-size:18px;margin:0 0 6px}
+.faq-item p{margin:0 0 6px}
+.faq-more{font-size:15px;color:var(--muted)}
+.faq-sources li{margin:4px 0}
 .related-pages{margin:28px 0;max-width:72ch}
 .related-pages h2{font-family:Georgia,Palatino,serif;font-size:22px;margin:0 0 12px}
 .related-pages ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
@@ -1268,6 +1275,7 @@ def footer(lang):
     u = UI[lang]
     links = [
         (loc(lang, "/guides/for-foreigners/"), u["foreigners"]),
+        (loc(lang, "/faq/"), faq_data.PAGE[lang][2]),
         (loc(lang, "/embed/"), EMBED[lang]["footer"]),
         (loc(lang, "/about/"), u["about"]), (loc(lang, "/contact/"), u["contact"]),
         (loc(lang, "/privacy/"), u["privacy"]), (loc(lang, "/cookies/"), u["cookies"]),
@@ -1551,6 +1559,7 @@ def _crumb_name(lang, parts, current_title):
         "services": u["services"], "calculators": u["calcs"], "guides": u["guides"],
         "real-estate": u["real_estate"], "buying-checklist": CHECKLIST[lang]["gate_h"],
         "embed": EMBED[lang]["footer"],
+        "faq": faq_data.PAGE[lang][2],
     }
     if len(parts) == 1 and parts[0] in known:
         return known[parts[0]]
@@ -2275,7 +2284,7 @@ def embed_page(lang, slug):
     block = (seo_blocks.CALC_BLOCKS.get(slug) or {}).get(lang)
     kw = (block or {}).get("keywords") or title
     app_ld = {"@context": "https://schema.org", "@type": ["WebApplication", "SoftwareApplication"],
-              "name": title, "applicationCategory": "FinanceApplication", "operatingSystem": "Web",
+              "name": title, "applicationCategory": APP_CATEGORY.get(slug, "FinanceApplication"), "operatingSystem": "Web",
               "url": absu(full), "description": _desc, "inLanguage": lang, "keywords": kw,
               "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
               "isAccessibleForFree": True, "publisher": org()}
@@ -2488,8 +2497,7 @@ def related_pages_ld(lang, items):
                  "url": absu(loc(lang, x["path"]))}
                 for i, x in enumerate(items, 1)]}
 
-def related_pages_html(lang, kind, slug, exclude_paths=None):
-    items = pick_related_pages(lang, kind, slug, exclude_paths=exclude_paths)
+def related_pages_block(lang, items):
     if not items:
         return ""
     lis = []
@@ -2502,6 +2510,9 @@ def related_pages_html(lang, kind, slug, exclude_paths=None):
     return (f'<!-- related:start --><section class="related related-pages" aria-labelledby="related-h">'
             f'<h2 id="related-h">{e(RELATED_H[lang])}</h2><ul>{"".join(lis)}</ul>'
             f'</section><!-- related:end -->')
+
+def related_pages_html(lang, kind, slug, exclude_paths=None):
+    return related_pages_block(lang, pick_related_pages(lang, kind, slug, exclude_paths=exclude_paths))
 
 def related_calculations(lang, slug):
     """Links from a calculator to the next calculation and the guide that owns the rule."""
@@ -2562,6 +2573,9 @@ def calc_intent(lang, slug):
                   f'<div class="tablewrap"><table class="compare"><caption>{e(table["caption"])}</caption>'
                   f'<thead><tr>{head_cells}</tr></thead><tbody>{body_rows}</tbody></table></div></section>')
     return html_block, after, block
+
+APP_CATEGORY = {"schengen-90-180": "TravelApplication"}
+NO_PROPERTY_CARDS = {"schengen-90-180"}
 
 def calc_page(lang, slug):
     u = UI[lang]
@@ -2628,7 +2642,7 @@ def calc_page(lang, slug):
     faqs = block["faq"] if block else [(t, d)]
     page_title = block["title"] if block else t
     ld = [{"@context":"https://schema.org","@type":["WebApplication","SoftwareApplication"],"name":t,
-           "applicationCategory":"FinanceApplication","operatingSystem":"Web","url":absu(path),
+           "applicationCategory":APP_CATEGORY.get(slug, "FinanceApplication"),"operatingSystem":"Web","url":absu(path),
            "description":d,"inLanguage":lang,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
            "isAccessibleForFree":True,"publisher":org(),
            **({"keywords": block["keywords"]} if block and block.get("keywords") else {})},
@@ -2647,8 +2661,8 @@ def calc_page(lang, slug):
 {embed_box(lang, slug)}
 {embed_script()}
 {offer}
-{lead_card(lang)}
-{consult_card(lang, {"capital-gains":"Capital gains tax","rental-yield":"Rental income tax"}.get(slug, ""))}
+{"" if slug in NO_PROPERTY_CARDS else lead_card(lang)}
+{"" if slug in NO_PROPERTY_CARDS else consult_card(lang, {"capital-gains":"Capital gains tax","rental-yield":"Rental income tax"}.get(slug, ""))}
 <div class="body"><h2>{e(u["sources"])}</h2><p>{note}</p>{compare_country_links(lang) if slug == "compare-countries" else ""}</div>
 {related_calculations(lang, slug)}
 {related_pages_html(lang, "calc", slug)}
@@ -3160,6 +3174,8 @@ def sources_for(path):
         return ["source/build.py", "data/properties.json"]
     if parts[0] == "calculators" and len(parts) == 2:
         return ["source/build.py", "source/static/calc.js", "source/calc_extra.py"]
+    if parts == ["faq"]:
+        return ["source/build.py", "source/faq_data.py"]
     return ["source/build.py"]
 
 def page_lastmod(path):
@@ -3593,7 +3609,7 @@ def listing_detail(lang, item):
 
 def sitemap():
     paths = ["/"]
-    for slug in ("about", "contact", "privacy", "cookies", "terms", "affiliate-disclosure", "property-consultation", "services", "buying-checklist", "calculators", "guides", "embed"):
+    for slug in ("about", "contact", "privacy", "cookies", "terms", "affiliate-disclosure", "property-consultation", "services", "buying-checklist", "calculators", "guides", "faq", "embed"):
         paths.append(f"/{slug}/")
     for slug in CALC_ORDER:
         paths.append(f"/calculators/{slug}/")
@@ -3837,6 +3853,69 @@ def salary_amount_page(lang, g):
 {faq_html}{ad("calc-bottom")}{telegram_card(lang)}</main>'''
     return page_shell(lang, f"{title} | {SITE}", desc, path, alt, body, ld, keywords=T["kw"].format(**ctx))
 
+def faq_link(lang, kind, ref):
+    """(label, path) for a FAQ answer's link, or None when the target is not published in this language."""
+    u = UI[lang]
+    if kind == "calc":
+        return CALCS[ref][lang][0], f"/calculators/{ref}/"
+    if kind == "guide":
+        if lang in GUIDES[ref]["missing"]:
+            return None
+        return load_md(lang, ref)[0]["title"], f"/guides/{ref}/"
+    labels = {"/calculators/": u["calcs"], "/privacy/": u["privacy"], "/embed/": EMBED[lang]["footer"]}
+    return labels[ref], ref
+
+def faq_page(lang):
+    """One page of real questions. Each answer links to the calculator or guide that holds the source."""
+    title, desc, short = faq_data.PAGE[lang]
+    path = loc(lang, "/faq/")
+    def alt(l):
+        return loc(l, "/faq/")
+    topics = faq_data.TOPICS
+    flat, sections, toc = [], [], []
+    n = 0
+    for tid, tnames in topics:
+        items_html = []
+        for item_topic, links, texts in faq_data.ITEMS:
+            if item_topic != tid:
+                continue
+            n += 1
+            q, a = texts[lang]
+            flat.append((q, a))
+            pairs = [x for x in (faq_link(lang, k, r) for k, r in links) if x]
+            more = ""
+            if pairs:
+                anchors = " · ".join(f'<a href="{href(loc(lang, p))}">{e(t)}</a>' for t, p in pairs)
+                more = f'<p class="faq-more">{e(faq_data.LINK_LEAD[lang])} {anchors}</p>'
+            items_html.append(f'<div class="faq-item" id="q{n}"><h3>{e(q)}</h3><p>{e(a)}</p>{more}</div>')
+        sections.append(f'<section class="body faq-topic" id="{tid}"><h2>{e(tnames[lang])}</h2>{"".join(items_html)}</section>')
+        toc.append(f'<li><a href="#{tid}">{e(tnames[lang])}</a></li>')
+    sources = "".join(f'<li><a href="{e(url)}" rel="noopener">{e(name)}</a></li>' for name, url in faq_data.SOURCES)
+    # Related: the calculators and guides the answers point at, in the order they first appear.
+    seen, picked = set(), []
+    catalog = {(x["kind"], x["slug"]): x for x in related_catalog()}
+    for _t, links, _x in faq_data.ITEMS:
+        for kind, ref in links:
+            key = ("calc" if kind == "calc" else "guide", ref)
+            if kind in ("calc", "guide") and key in catalog and key not in seen and lang not in catalog[key]["missing"]:
+                seen.add(key)
+                picked.append(catalog[key])
+    picked = picked[:8]
+    ld = [{"@context": "https://schema.org", "@type": "FAQPage", "name": title, "description": desc, "inLanguage": lang,
+           "url": absu(path), "dateModified": page_lastmod(path), "publisher": org(),
+           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in flat]}]
+    rel_ld = related_pages_ld(lang, picked)
+    if rel_ld:
+        ld.append(rel_ld)
+    body = f"""<main id="main" class="wrap page">{crumb_nav(lang, path, title)}
+<h1>{e(title)}</h1><p class="lede">{e(desc)}</p>
+<nav class="faq-toc" aria-label="{e(short)}"><ul>{"".join(toc)}</ul></nav>
+<p class="banner">{e(DISCLAIMER[lang])}</p>
+{"".join(sections)}
+<section class="body faq-sources"><h2>{e(faq_data.SOURCES_H[lang])}</h2><ul>{sources}</ul></section>
+{related_pages_block(lang, picked)}{telegram_card(lang)}</main>"""
+    return page_shell(lang, f"{title} | {SITE}", desc, path, alt, body, ld, keywords=faq_data.KEYWORDS[lang])
+
 def main():
     # Headlines are fetched once. A timeout or any other failure leaves the
     # static CyNews24 link in place and does not stop the build.
@@ -3889,6 +3968,7 @@ def main():
         for amount in SALARY_AMOUNTS:
             w(loc(lang, f"/calculators/net-salary/{amount}/") + "index.html", salary_amount_page(lang, amount))
         w(loc(lang, "/embed/") + "index.html", embed_landing(lang))
+        w(loc(lang, "/faq/") + "index.html", faq_page(lang))
         for slug in CALC_ORDER:
             w(loc(lang, f"/embed/{slug}/") + "index.html", embed_page(lang, slug))
         for slug in GUIDE_ORDER:

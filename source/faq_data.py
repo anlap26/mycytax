@@ -1,0 +1,245 @@
+# -*- coding: utf-8 -*-
+"""Questions for /faq/. Every figure here is taken from a guide or calculator page that cites its own
+official source (Tax Department, Civil Registry and Migration Department, Ministry of the Interior,
+Department of Lands and Surveys, European Commission). Rules are those for 2026.
+Links: ("calc", slug), ("guide", slug) or ("page", path)."""
+
+TOPICS = [
+ ("tax", {"en": "Cyprus tax and non-dom", "ru": "Налоги на Кипре и non-dom", "el": "Φόροι στην Κύπρο και non-dom"}),
+ ("property", {"en": "Buying, owning and selling property", "ru": "Покупка, владение и продажа недвижимости", "el": "Αγορά, κατοχή και πώληση ακινήτου"}),
+ ("residence", {"en": "Residence permits, citizenship and Schengen", "ru": "Вид на жительство, гражданство и Шенген", "el": "Άδειες διαμονής, υπηκοότητα και Σένγκεν"}),
+ ("calculators", {"en": "Using the calculators", "ru": "Как пользоваться калькуляторами", "el": "Χρήση των αριθμομηχανών"}),
+]
+
+ITEMS = [
+ # ---- tax ----
+ ("tax", [("calc", "tax-residency"), ("guide", "tax-residency")], {
+  "en": ("How many days do I need to spend in Cyprus to be a tax resident?",
+         "More than 183 days in the tax year, which is the calendar year. There is also a 60-day rule: at least 60 days in Cyprus, no more than 183 days in any other single country, a Cyprus job, business or directorship that has not ended during the year, and a permanent home in Cyprus that you own or rent. The day you leave counts as a day outside Cyprus and the day you arrive counts as a day in Cyprus. Source: the Tax Department's tax residency and domicile page."),
+  "ru": ("Сколько дней нужно провести на Кипре, чтобы стать налоговым резидентом?",
+         "Больше 183 дней в налоговом году, то есть в календарном. Есть и правило 60 дней: не меньше 60 дней на Кипре, не больше 183 дней в любой другой одной стране, работа, бизнес или должность на Кипре, не прекращённые в течение года, и постоянное жильё на Кипре, своё или арендованное. День выезда считается днём вне Кипра, день прибытия — днём на Кипре. Источник: страница Налогового департамента о налоговом резидентстве и домициле."),
+  "el": ("Πόσες ημέρες πρέπει να μείνω στην Κύπρο για να γίνω φορολογικός κάτοικος;",
+         "Πάνω από 183 ημέρες στο φορολογικό έτος, δηλαδή στο ημερολογιακό έτος. Υπάρχει και ο κανόνας των 60 ημερών: τουλάχιστον 60 ημέρες στην Κύπρο, όχι πάνω από 183 ημέρες σε οποιοδήποτε άλλο κράτος, εργασία, επιχείρηση ή θέση διευθυντή στην Κύπρο που δεν τερματίστηκε μέσα στο έτος και μόνιμη κατοικία στην Κύπρο, ιδιόκτητη ή ενοικιαζόμενη. Η ημέρα αναχώρησης μετράει ως ημέρα εκτός Κύπρου και η ημέρα άφιξης ως ημέρα στην Κύπρο. Πηγή: η σελίδα του Τμήματος Φορολογίας για τη φορολογική κατοικία και την κατοικία (domicile)."),
+ }),
+ ("tax", [("calc", "non-dom"), ("guide", "non-dom")], {
+  "en": ("What does non-dom status give me in 2026?",
+         "A person who is tax resident in Cyprus but not domiciled here is outside the Special Defence Contribution on dividends and interest. You are treated as domiciled after being tax resident for 17 of the 20 years before the tax year; in your first year you are not. The contribution on rent was abolished from the 2026 tax year for everyone, so non-dom status no longer matters for rent. It does not change the income tax bands."),
+  "ru": ("Что даёт статус non-dom в 2026 году?",
+         "Налоговый резидент Кипра без домицилия находится вне специального взноса на оборону по дивидендам и процентам. Домицилированным вас считают, если вы были налоговым резидентом 17 из 20 лет перед налоговым годом; в первый год домицилия нет. Взнос с аренды отменён с 2026 налогового года для всех, поэтому для аренды статус non-dom больше ничего не значит. Шкалу подоходного налога он не меняет."),
+  "el": ("Τι μου δίνει το καθεστώς non-dom το 2026;",
+         "Ένας φορολογικός κάτοικος Κύπρου χωρίς domicile στην Κύπρο δεν υπόκειται στην Ειδική Εισφορά για την Άμυνα στα μερίσματα και τους τόκους. Θεωρείστε κάτοικος με domicile αν υπήρξατε φορολογικός κάτοικος 17 από τα 20 έτη πριν από το φορολογικό έτος· το πρώτο έτος δεν έχετε domicile. Η εισφορά στο ενοίκιο καταργήθηκε από το φορολογικό έτος 2026 για όλους, άρα για το ενοίκιο το non-dom δεν παίζει πια ρόλο. Δεν αλλάζει τις κλίμακες φόρου εισοδήματος."),
+ }),
+ ("tax", [("calc", "net-salary")], {
+  "en": ("What is the income tax scale in 2026?",
+         "For the 2026 tax year income tax is 0% on the first €22,000 of taxable income, 20% from €22,001 to €32,000, 25% to €42,000, 30% to €72,000 and 35% above that (Law 244(I)/2025, the tax reform). An employee also pays Social Insurance of 8.8% on earnings up to €68,904 a year and GeSY of 2.65%."),
+  "ru": ("Какая шкала подоходного налога на Кипре в 2026 году?",
+         "На 2026 налоговый год подоходный налог — 0% на первые €22 000 налогооблагаемого дохода, 20% с €22 001 до €32 000, 25% до €42 000, 30% до €72 000 и 35% выше (закон 244(I)/2025, налоговая реформа). Работник ещё платит соцстрахование 8,8% с заработка до €68 904 в год и ГЕСИ 2,65%."),
+  "el": ("Ποια είναι η κλίμακα φόρου εισοδήματος το 2026;",
+         "Για το φορολογικό έτος 2026 ο φόρος εισοδήματος είναι 0% στα πρώτα €22.000 φορολογητέου εισοδήματος, 20% από €22.001 έως €32.000, 25% έως €42.000, 30% έως €72.000 και 35% πάνω από αυτό (Νόμος 244(I)/2025, φορολογική μεταρρύθμιση). Ο εργαζόμενος πληρώνει επιπλέον Κοινωνικές Ασφαλίσεις 8,8% σε αποδοχές έως €68.904 τον χρόνο και ΓεΣΥ 2,65%."),
+ }),
+ ("tax", [("guide", "resident-handbook/income-tax-return")], {
+  "en": ("Do I have to file a tax return if I had no income?",
+         "A tax resident who is aged 25 to 70 on 31 December files a return even with no income. People under 25 or over 70 with no gross income are the exception (Gov.cy, Tax Department)."),
+  "ru": ("Нужно ли подавать налоговую декларацию, если дохода не было?",
+         "Налоговый резидент в возрасте от 25 до 70 лет на 31 декабря подаёт декларацию и без дохода. Исключение — лица моложе 25 или старше 70 лет без валового дохода (Gov.cy, Налоговый департамент)."),
+  "el": ("Πρέπει να υποβάλω φορολογική δήλωση αν δεν είχα εισόδημα;",
+         "Ο φορολογικός κάτοικος που είναι 25 έως 70 ετών στις 31 Δεκεμβρίου υποβάλλει δήλωση ακόμη και χωρίς εισόδημα. Εξαίρεση αποτελούν όσοι είναι κάτω των 25 ή άνω των 70 ετών χωρίς ακαθάριστο εισόδημα (Gov.cy, Τμήμα Φορολογίας)."),
+ }),
+ ("tax", [("guide", "for-foreigners/tax-residency-certificate")], {
+  "en": ("How much is a Cyprus tax residency certificate and how do I apply?",
+         "The fee is €80 in stamps, paid at the Tax Department cashier when the certificate is ready. Individuals use form T.F. 126, which the Tax Department publishes in Greek only; the page asks you to send the completed form and documents to the district office by email or post. The Department issues the certificate only if Cyprus has a double tax treaty with the other country."),
+  "ru": ("Сколько стоит сертификат налогового резидента Кипра и как его получить?",
+         "Пошлина — €80 гербовыми марками, платится в кассе Налогового департамента, когда сертификат готов. Физические лица используют форму Т.Ф. 126, которую департамент публикует только на греческом; страница просит отправить заполненную форму и документы в окружной офис по электронной почте или обычной почтой. Департамент выдаёт сертификат, только если у Кипра есть договор об избежании двойного налогообложения с другой страной."),
+  "el": ("Πόσο κοστίζει το πιστοποιητικό φορολογικής κατοικίας Κύπρου και πώς το ζητώ;",
+         "Το τέλος είναι €80 σε χαρτόσημα, που πληρώνεται στο ταμείο του Τμήματος Φορολογίας όταν είναι έτοιμο το πιστοποιητικό. Τα φυσικά πρόσωπα χρησιμοποιούν το έντυπο Τ.Φ. 126, που το Τμήμα δημοσιεύει μόνο στα ελληνικά· η σελίδα ζητά να στείλετε το συμπληρωμένο έντυπο και τα έγγραφα στο επαρχιακό γραφείο με email ή ταχυδρομείο. Το Τμήμα εκδίδει το πιστοποιητικό μόνο αν η Κύπρος έχει σύμβαση αποφυγής διπλής φορολογίας με την άλλη χώρα."),
+ }),
+ ("tax", [("calc", "rental-yield"), ("guide", "renting-out")], {
+  "en": ("How is rental income taxed in 2026?",
+         "The gross rent is reduced by a statutory 20% deduction, and what is left is taxed on the 2026 scale together with your other income. GeSY of 2.65% applies to gross rent. The Special Defence Contribution on rent was abolished from the 2026 tax year."),
+  "ru": ("Как облагается доход от аренды в 2026 году?",
+         "Из валовой аренды вычитают уставные 20%, остаток облагается по шкале 2026 года вместе с другим доходом. ГЕСИ 2,65% начисляется на валовую аренду. Специальный взнос на оборону с аренды отменён с 2026 налогового года."),
+  "el": ("Πώς φορολογείται το εισόδημα από ενοίκια το 2026;",
+         "Από το ακαθάριστο ενοίκιο αφαιρείται το θεσμοθετημένο 20% και το υπόλοιπο φορολογείται με την κλίμακα του 2026 μαζί με τα άλλα εισοδήματά σας. Το ΓεΣΥ 2,65% υπολογίζεται στο ακαθάριστο ενοίκιο. Η Ειδική Εισφορά για την Άμυνα στο ενοίκιο καταργήθηκε από το φορολογικό έτος 2026."),
+ }),
+ # ---- property ----
+ ("property", [("calc", "purchase-costs"), ("guide", "total-cost")], {
+  "en": ("What do I pay when buying a home in Cyprus besides the price?",
+         "On the usual reading of the Gov.cy note, either VAT or the Land Registry transfer fee, not both. A new home from a developer carries VAT of 19%, or 5% on the eligible part of a main residence, and the transfer fee is then €0 once you bring the VAT certificate. A resale without VAT pays the fee: 3% up to €85,000, 5% up to €170,000 and 8% above, usually reduced by 50%. Stamp duty is €0 on contracts signed from 1 January 2026. Lawyer and agent fees are separate."),
+  "ru": ("Какие расходы при покупке жилья на Кипре, кроме цены?",
+         "По обычному чтению заметки Gov.cy — либо НДС, либо сбор Земельного кадастра за переход, но не оба. На новом жилье от застройщика НДС 19%, или 5% на подходящую часть основного жилья, и тогда сбор за переход €0 при справке об НДС. Вторичная покупка без НДС платит сбор: 3% до €85 000, 5% до €170 000 и 8% сверх этого, обычно со скидкой 50%. Гербовый сбор по договорам, подписанным с 1 января 2026 года, равен €0. Услуги юриста и агента — отдельно."),
+  "el": ("Τι πληρώνω όταν αγοράζω σπίτι στην Κύπρο εκτός από την τιμή;",
+         "Σύμφωνα με τη συνήθη ανάγνωση της σημείωσης του Gov.cy, ή ΦΠΑ ή τέλος μεταβίβασης του Κτηματολογίου, όχι και τα δύο. Η νέα κατοικία από κατασκευαστή έχει ΦΠΑ 19%, ή 5% στο επιλέξιμο μέρος κύριας κατοικίας, και τότε το τέλος μεταβίβασης είναι €0 με το πιστοποιητικό ΦΠΑ. Η μεταπώληση χωρίς ΦΠΑ πληρώνει το τέλος: 3% έως €85.000, 5% έως €170.000 και 8% πάνω από αυτό, συνήθως με έκπτωση 50%. Το χαρτόσημο είναι €0 για συμβόλαια που υπογράφονται από την 1η Ιανουαρίου 2026. Οι αμοιβές δικηγόρου και μεσίτη είναι χωριστές."),
+ }),
+ ("property", [("calc", "vat")], {
+  "en": ("Who gets the 5% VAT rate on a home?",
+         "Only the eligible part of a main and permanent residence: the first 130 m² and up to €350,000 of the price, and only if the whole property is within 190 m² and €475,000. Otherwise VAT is 19%. Tax residency is neither required for this relief nor enough on its own."),
+  "ru": ("Кому положен НДС 5% на жильё?",
+         "Только подходящей части основного и постоянного жилья: первые 130 м² и до €350 000 цены, и только если весь объект не больше 190 м² и €475 000. Иначе НДС 19%. Налоговое резидентство для этой льготы ни необходимо, ни достаточно."),
+  "el": ("Ποιος δικαιούται ΦΠΑ 5% στην κατοικία;",
+         "Μόνο το επιλέξιμο μέρος κύριας και μόνιμης κατοικίας: τα πρώτα 130 τ.μ. και έως €350.000 της τιμής, και μόνο αν ολόκληρο το ακίνητο είναι έως 190 τ.μ. και €475.000. Διαφορετικά ο ΦΠΑ είναι 19%. Η φορολογική κατοικία ούτε απαιτείται για την ελάφρυνση ούτε αρκεί από μόνη της."),
+ }),
+ ("property", [("calc", "stamp-duty"), ("guide", "stamp-duty")], {
+  "en": ("Is there stamp duty on property in 2026?",
+         "Stamp duty is €0 if at least one party signs the contract on or after 1 January 2026 (Law 239(I)/2025). A contract signed by a party on or before 31 December 2025 stays on the old scale, capped at €20,000."),
+  "ru": ("Есть ли гербовый сбор при покупке недвижимости в 2026 году?",
+         "Гербовый сбор равен €0, если хотя бы одна сторона подписывает договор 1 января 2026 года или позже (закон 239(I)/2025). Договор, который сторона подписала не позднее 31 декабря 2025 года, остаётся на старой шкале, не выше €20 000."),
+  "el": ("Υπάρχει χαρτόσημο στα ακίνητα το 2026;",
+         "Το χαρτόσημο είναι €0 αν τουλάχιστον ένα μέρος υπογράφει το συμβόλαιο από την 1η Ιανουαρίου 2026 και μετά (Νόμος 239(I)/2025). Συμβόλαιο που υπέγραψε μέρος έως τις 31 Δεκεμβρίου 2025 μένει στην παλιά κλίμακα, με ανώτατο όριο €20.000."),
+ }),
+ ("property", [("calc", "transfer-fees")], {
+  "en": ("How are Land Registry transfer fees calculated?",
+         "On the contract price, or on the market value if the Director of Lands and Surveys does not accept the price: 3% up to €85,000, 5% from €85,001 to €170,000 and 8% above. The fee is €0 when the transfer is a transaction subject to VAT and you bring the certificate. Where there is no VAT it is reduced by 50%, except in a forced sale."),
+  "ru": ("Как считаются сборы Земельного кадастра за переоформление?",
+         "С цены договора или с рыночной стоимости, если директор Департамента земель и землеустройства цену не принимает: 3% до €85 000, 5% с €85 001 до €170 000 и 8% сверх этого. Сбор равен €0, если переход — сделка, облагаемая НДС, и вы приносите справку. Где НДС нет, сбор снижается на 50%, кроме принудительной продажи."),
+  "el": ("Πώς υπολογίζονται τα τέλη μεταβίβασης του Κτηματολογίου;",
+         "Στην τιμή του συμβολαίου ή στην αγοραία αξία αν ο Διευθυντής του Τμήματος Κτηματολογίου και Χωρομετρίας δεν δεχθεί την τιμή: 3% έως €85.000, 5% από €85.001 έως €170.000 και 8% πάνω από αυτό. Το τέλος είναι €0 όταν η μεταβίβαση είναι συναλλαγή που υπόκειται σε ΦΠΑ και φέρετε το πιστοποιητικό. Όπου δεν υπάρχει ΦΠΑ μειώνεται κατά 50%, εκτός από αναγκαστική πώληση."),
+ }),
+ ("property", [("guide", "immovable-property-tax")], {
+  "en": ("Is there an annual property tax in Cyprus?",
+         "The state immovable property tax has not been charged for tax years from 2017. Local charges are separate and remain. Older international guides sometimes still list the abolished tax."),
+  "ru": ("Есть ли на Кипре ежегодный налог на недвижимость?",
+         "Государственный налог на недвижимое имущество не взимается за налоговые годы с 2017-го. Местные сборы — отдельное дело, они остаются. Старые международные обзоры иногда всё ещё перечисляют отменённый налог."),
+  "el": ("Υπάρχει ετήσιος φόρος ακινήτων στην Κύπρο;",
+         "Ο κρατικός φόρος ακίνητης ιδιοκτησίας δεν επιβάλλεται για τα φορολογικά έτη από το 2017. Οι τοπικές επιβαρύνσεις είναι χωριστές και παραμένουν. Παλαιότεροι διεθνείς οδηγοί εξακολουθούν μερικές φορές να αναφέρουν τον καταργημένο φόρο."),
+ }),
+ ("property", [("calc", "capital-gains"), ("guide", "selling-and-taxes")], {
+  "en": ("How much tax do I pay when I sell a property?",
+         "Capital gains tax is 20% of the gain after the official inflation index and selling costs. An individual has one lifetime exemption: €30,000 in general, €50,000 for farmland sold by a farmer or €150,000 for a qualifying main residence. The general and the residence exemptions cannot be added together."),
+  "ru": ("Сколько налога платят при продаже недвижимости на Кипре?",
+         "Налог на прирост капитала — 20% прироста после официального коэффициента инфляции и расходов на продажу. У физического лица один пожизненный вычет: €30 000 в общем случае, €50 000 для сельхозземли фермера или €150 000 для подходящего основного жилья. Общий вычет и вычет за жильё не складываются."),
+  "el": ("Πόσο φόρο πληρώνω όταν πουλάω ακίνητο;",
+         "Ο φόρος κεφαλαιουχικών κερδών είναι 20% του κέρδους μετά τον επίσημο δείκτη πληθωρισμού και τα έξοδα πώλησης. Το φυσικό πρόσωπο έχει μία εφάπαξ απαλλαγή εφ' όρου ζωής: €30.000 γενικά, €50.000 για αγροτική γη που πουλά αγρότης ή €150.000 για κύρια κατοικία που πληροί τις προϋποθέσεις. Η γενική απαλλαγή και η απαλλαγή κατοικίας δεν αθροίζονται."),
+ }),
+ ("property", [("guide", "for-foreigners/buying-property")], {
+  "en": ("Is there a fee for the permit to buy property as a non-EU citizen?",
+         "The Ministry of the Interior says there is no fee for the permit itself. The limits on area and number of properties are on its Purchasing property page."),
+  "ru": ("Сколько стоит разрешение на покупку недвижимости для гражданина не из ЕС?",
+         "Министерство внутренних дел пишет, что пошлины за само разрешение нет. Пределы площади и числа объектов указаны на его странице о покупке недвижимости."),
+  "el": ("Υπάρχει τέλος για την άδεια αγοράς ακινήτου από πολίτη εκτός ΕΕ;",
+         "Το Υπουργείο Εσωτερικών αναφέρει ότι δεν υπάρχει τέλος για την ίδια την άδεια. Τα όρια εμβαδού και αριθμού ακινήτων βρίσκονται στη σελίδα του για την αγορά ακινήτων."),
+ }),
+ # ---- residence ----
+ ("residence", [("guide", "resident-handbook/residence-registration"), ("guide", "relocation/residence-options")], {
+  "en": ("What is the difference between the yellow slip (MEU1) and the pink slip?",
+         "The yellow slip is the MEU1 registration certificate of an EU citizen. The Civil Registry and Migration Department says registration certificates have no expiry date. The pink slip is a visitor's permit for a third-country national, and its holder cannot work. Neither document makes you a tax resident."),
+  "ru": ("Чем жёлтый слип (MEU1) отличается от розового?",
+         "Жёлтый слип — свидетельство о регистрации MEU1 гражданина ЕС. Департамент гражданского реестра и миграции пишет, что свидетельства о регистрации не имеют срока действия. Розовый слип — разрешение посетителя для гражданина третьей страны, и работать с ним нельзя. Ни один из документов не делает вас налоговым резидентом."),
+  "el": ("Ποια η διαφορά του κίτρινου (MEU1) από το ροζ έγγραφο;",
+         "Το κίτρινο έγγραφο είναι το πιστοποιητικό εγγραφής MEU1 πολίτη της ΕΕ. Το Τμήμα Αρχείου Πληθυσμού και Μετανάστευσης αναφέρει ότι τα πιστοποιητικά εγγραφής δεν έχουν ημερομηνία λήξης. Το ροζ είναι άδεια επισκέπτη για υπήκοο τρίτης χώρας και ο κάτοχος δεν μπορεί να εργαστεί. Κανένα από τα δύο δεν σας κάνει φορολογικό κάτοικο."),
+ }),
+ ("residence", [("guide", "residence-permit")], {
+  "en": ("Can I get a residence permit by buying property?",
+         "Under Regulation 6(2) the Migration Department describes a first sale of a house or apartment worth at least €300,000 plus VAT. A resale does not qualify in the current housing category unless the contract was deposited before 7 May 2013. The permit does not let you work, except as a director of the company you invested in under the policy."),
+  "ru": ("Можно ли получить вид на жительство, купив недвижимость?",
+         "По правилу 6(2) департамент описывает первую продажу дома или квартиры стоимостью не менее €300 000 плюс НДС. Вторичная покупка не подходит по нынешней жилищной категории, если только договор не был сдан до 7 мая 2013 года. Разрешение не позволяет работать, кроме должности директора компании, в которую вы инвестировали по этой политике."),
+  "el": ("Μπορώ να πάρω άδεια διαμονής αγοράζοντας ακίνητο;",
+         "Με τον Κανονισμό 6(2) το Τμήμα Μετανάστευσης περιγράφει πρώτη πώληση σπιτιού ή διαμερίσματος αξίας τουλάχιστον €300.000 συν ΦΠΑ. Η μεταπώληση δεν πληροί τα κριτήρια στην τρέχουσα κατηγορία κατοικίας, εκτός αν το συμβόλαιο κατατέθηκε πριν από τις 7 Μαΐου 2013. Η άδεια δεν επιτρέπει εργασία, εκτός από τη θέση διευθυντή της εταιρείας στην οποία επενδύσατε βάσει της πολιτικής."),
+ }),
+ ("residence", [("guide", "for-foreigners/digital-nomad")], {
+  "en": ("Is the €3,500 for the digital nomad visa before or after tax?",
+         "The Migration Department page says net, after contributions and taxes, not the gross salary. The work must not be for an employer registered in Cyprus or for a client located in Cyprus. The visa does not make you non-dom."),
+  "ru": ("€3 500 для визы цифрового кочевника — это до налогов или после?",
+         "Страница департамента миграции пишет «чистыми», после вычета взносов и налогов, а не зарплата до удержаний. Работа не должна быть на работодателя, зарегистрированного на Кипре, или для клиента, который находится на Кипре. Виза не делает человека non-dom."),
+  "el": ("Τα €3.500 για τη θεώρηση ψηφιακού νομάδα είναι πριν ή μετά τους φόρους;",
+         "Η σελίδα του Τμήματος Μετανάστευσης αναφέρει καθαρά, μετά από εισφορές και φόρους, όχι μικτός μισθός. Η εργασία δεν πρέπει να γίνεται για εργοδότη εγγεγραμμένο στην Κύπρο ή για πελάτη που βρίσκεται στην Κύπρο. Η θεώρηση δεν σας κάνει non-dom."),
+ }),
+ ("residence", [("calc", "citizenship-eligibility"), ("guide", "for-foreigners/cyprus-citizenship-naturalisation")], {
+  "en": ("How long must I live in Cyprus to apply for citizenship?",
+         "At least 7 years of legal residence in the 10 years before the last 12 months, plus 12 months of legal, continuous residence right before the application: about 8 years without gaps. Up to 90 days outside Cyprus in total in those 12 months, Greek at B1 (unless you hold a Greek-taught diploma) and the political and social reality exam with at least 60%. The Ministry of the Interior also looks at good character, the intention to reside and your documents."),
+  "ru": ("Сколько нужно прожить на Кипре, чтобы подать на гражданство?",
+         "Не менее 7 лет законного проживания в 10 годах до последних 12 месяцев и 12 месяцев законного непрерывного проживания непосредственно перед подачей: без перерывов около 8 лет. До 90 дней вне Кипра в сумме за эти 12 месяцев, греческий на уровне B1 (кроме тех, у кого диплом с обучением на греческом) и экзамен по реалиям Кипра не ниже 60%. Министерство внутренних дел оценивает ещё репутацию, намерение проживать и документы."),
+  "el": ("Πόσο πρέπει να ζήσω στην Κύπρο για να αιτηθώ υπηκοότητα;",
+         "Τουλάχιστον 7 έτη νόμιμης διαμονής στα 10 έτη πριν από τους τελευταίους 12 μήνες, και 12 μήνες νόμιμης και συνεχούς διαμονής αμέσως πριν την αίτηση: περίπου 8 έτη χωρίς κενά. Έως 90 ημέρες εκτός Κύπρου συνολικά στους 12 αυτούς μήνες, Ελληνικά B1 (εκτός αν έχετε δίπλωμα με γλώσσα διδασκαλίας την ελληνική) και η εξέταση κυπριακής πολιτικής και κοινωνικής πραγματικότητας με τουλάχιστον 60%. Το Υπουργείο Εσωτερικών εξετάζει επίσης τον χαρακτήρα, την πρόθεση διαμονής και τα έγγραφα."),
+ }),
+ ("residence", [("guide", "resident-handbook/residence-registration")], {
+  "en": ("How long can I be away before my temporary residence permit is cancelled?",
+         "The Civil Registry and Migration Department says a temporary residence permit is cancelled if you leave Cyprus and do not return within three months of the date of departure, even when the validity printed on it has not expired. You would then follow the entry procedures for your purpose of stay again."),
+  "ru": ("Как долго можно отсутствовать, прежде чем аннулируют временный вид на жительство?",
+         "Департамент гражданского реестра и миграции пишет: если вы выехали с Кипра и не вернулись в течение трёх месяцев со дня выезда, временное разрешение аннулируется, даже если указанный на нём срок не истёк. Тогда нужно снова проходить процедуру въезда по цели пребывания."),
+  "el": ("Πόσο καιρό μπορώ να λείψω πριν ακυρωθεί η προσωρινή άδεια διαμονής;",
+         "Το Τμήμα Αρχείου Πληθυσμού και Μετανάστευσης αναφέρει ότι η προσωρινή άδεια διαμονής ακυρώνεται αν αναχωρήσετε από την Κύπρο και δεν επιστρέψετε εντός τριών μηνών από την ημερομηνία αναχώρησης, ακόμη κι αν η ισχύς που αναγράφεται δεν έχει λήξει. Τότε ακολουθείτε ξανά τις διαδικασίες εισόδου ανάλογα με τον σκοπό παραμονής."),
+ }),
+ ("residence", [("calc", "schengen-90-180")], {
+  "en": ("Is Cyprus in Schengen, and do days in Cyprus count in the 90/180 rule?",
+         "Not yet, and no. Cyprus is in the EU but not in Schengen, so days there do not count and do not reset the 180-day window. On 1 December 2026 the European Commission concluded that Cyprus meets the conditions and asked the Council to decide; as of 6 December 2026 there is no Council decision and no date. A Cyprus residence permit does not by itself give the right to enter or stay in the Schengen area."),
+  "ru": ("Входит ли Кипр в Шенген и считаются ли дни на Кипре в правиле 90/180?",
+         "Пока нет и нет. Кипр в ЕС, но не в Шенгене, поэтому дни там не считаются и окно в 180 дней не обнуляют. 1 декабря 2026 года Европейская комиссия заключила, что Кипр выполняет условия, и попросила Совет ЕС принять решение; на 6 декабря 2026 решения Совета и даты нет. Кипрский вид на жительство сам по себе не даёт права въезжать в Шенген и оставаться там."),
+  "el": ("Ανήκει η Κύπρος στο Σένγκεν και μετρούν οι ημέρες στην Κύπρο στον κανόνα 90/180;",
+         "Όχι ακόμη, και όχι. Η Κύπρος ανήκει στην ΕΕ αλλά όχι στο Σένγκεν, οπότε οι ημέρες εκεί δεν μετρούν και δεν μηδενίζουν το παράθυρο των 180 ημερών. Την 1η Δεκεμβρίου 2026 η Ευρωπαϊκή Επιτροπή έκρινε ότι η Κύπρος πληροί τις προϋποθέσεις και ζήτησε από το Συμβούλιο να αποφασίσει· στις 6 Δεκεμβρίου 2026 δεν υπάρχει απόφαση ούτε ημερομηνία. Η κυπριακή άδεια διαμονής από μόνη της δεν δίνει δικαίωμα εισόδου ή παραμονής στον χώρο Σένγκεν."),
+ }),
+ # ---- calculators ----
+ ("calculators", [("calc", "schengen-90-180")], {
+  "en": ("How do I use the Schengen 90/180 calculator?",
+         "Add each stay in a Schengen country with its entry and exit dates and set the check date. The result shows the days used in the 180 days ending on that date, the days left, the latest exit date and the next date a full 90-day stay is possible. To plan a trip, enter the planned entry date to see how many days you can stay from it."),
+  "ru": ("Как пользоваться калькулятором Шенгена 90/180?",
+         "Добавьте каждое пребывание в стране Шенгена с датами въезда и выезда и укажите дату проверки. Результат покажет дни, использованные в 180 днях по эту дату, остаток, последний день выезда и дату, когда снова возможно полное пребывание 90 дней. Чтобы спланировать поездку, введите планируемую дату въезда: увидите, сколько дней можно пробыть с неё."),
+  "el": ("Πώς χρησιμοποιώ την αριθμομηχανή Σένγκεν 90/180;",
+         "Προσθέστε κάθε διαμονή σε χώρα Σένγκεν με τις ημερομηνίες εισόδου και εξόδου και ορίστε την ημερομηνία ελέγχου. Το αποτέλεσμα δείχνει τις ημέρες που χρησιμοποιήθηκαν στις 180 ημέρες έως εκείνη την ημερομηνία, τις ημέρες που απομένουν, την τελευταία ημερομηνία εξόδου και πότε είναι ξανά δυνατή πλήρης παραμονή 90 ημερών. Για να προγραμματίσετε ταξίδι, εισαγάγετε την προγραμματισμένη ημερομηνία εισόδου."),
+ }),
+ ("calculators", [("calc", "net-salary")], {
+  "en": ("How do I work out my take-home pay in Cyprus?",
+         "Enter your gross monthly salary and the number of salaries a year (12 or 13) in the net salary calculator. It takes off Social Insurance, GeSY and income tax on the 2026 scale and also shows the employer's cost. The 2026 family deductions and the holiday fund are not included."),
+  "ru": ("Как посчитать зарплату на руки на Кипре?",
+         "Введите зарплату брутто в месяц и число зарплат в году (12 или 13) в калькуляторе чистой зарплаты. Он вычитает соцстрахование, ГЕСИ и подоходный налог по шкале 2026 года и показывает расходы работодателя. Семейные вычеты 2026 года и фонд отпусков не включены."),
+  "el": ("Πώς υπολογίζω τον καθαρό μισθό μου στην Κύπρο;",
+         "Εισαγάγετε τον μικτό μηνιαίο μισθό και τον αριθμό μισθών τον χρόνο (12 ή 13) στην αριθμομηχανή καθαρού μισθού. Αφαιρεί Κοινωνικές Ασφαλίσεις, ΓεΣΥ και φόρο εισοδήματος με την κλίμακα του 2026 και δείχνει και το κόστος του εργοδότη. Οι οικογενειακές εκπτώσεις του 2026 και το ταμείο αδειών δεν περιλαμβάνονται."),
+ }),
+ ("calculators", [("calc", "purchase-costs"), ("calc", "vat"), ("calc", "transfer-fees")], {
+  "en": ("Which calculators should I use when buying property, and in what order?",
+         "Start with the purchase costs calculator, which brings together VAT or the transfer fee and stamp duty. Open the VAT, transfer fees and stamp duty calculators for the detail behind each line. Later, use the rental yield calculator if you let the property and the capital gains calculator when you sell."),
+  "ru": ("Какими калькуляторами пользоваться при покупке недвижимости и в каком порядке?",
+         "Начните с калькулятора расходов на покупку: он объединяет НДС или сбор за переход и гербовый сбор. Калькуляторы НДС, сборов за переход и гербового сбора покажут детали по каждой строке. Позже пригодятся калькулятор доходности аренды, если вы сдаёте жильё, и калькулятор налога на прирост капитала при продаже."),
+  "el": ("Ποιες αριθμομηχανές να χρησιμοποιήσω όταν αγοράζω ακίνητο και με ποια σειρά;",
+         "Ξεκινήστε από την αριθμομηχανή κόστους αγοράς, που συγκεντρώνει ΦΠΑ ή τέλος μεταβίβασης και χαρτόσημο. Ανοίξτε τις αριθμομηχανές ΦΠΑ, τελών μεταβίβασης και χαρτοσήμου για τη λεπτομέρεια κάθε γραμμής. Αργότερα χρησιμοποιήστε την αριθμομηχανή απόδοσης ενοικίου αν νοικιάζετε το ακίνητο και την αριθμομηχανή κεφαλαιουχικών κερδών όταν το πουλάτε."),
+ }),
+ ("calculators", [("page", "/calculators/")], {
+  "en": ("How accurate are the calculators?",
+         "Each calculator uses the rates and rules published for 2026 and lists its official sources under the result. They give an illustration, not a tax assessment or legal advice, and they do not replace the Tax Department, the Land Registry or a lawyer. If your case is unusual, check the source linked on the calculator page."),
+  "ru": ("Насколько точны калькуляторы?",
+         "Каждый калькулятор использует ставки и правила, опубликованные на 2026 год, и перечисляет официальные источники под результатом. Это пример расчёта, а не налоговое начисление и не юридическая консультация, и он не заменяет Налоговый департамент, Земельный кадастр или юриста. Если ваш случай необычный, проверьте источник по ссылке на странице калькулятора."),
+  "el": ("Πόσο ακριβείς είναι οι αριθμομηχανές;",
+         "Κάθε αριθμομηχανή χρησιμοποιεί τους συντελεστές και τους κανόνες που έχουν δημοσιευτεί για το 2026 και παραθέτει τις επίσημες πηγές της κάτω από το αποτέλεσμα. Δίνουν ενδεικτικό υπολογισμό, όχι φορολογική εκκαθάριση ή νομική συμβουλή, και δεν αντικαθιστούν το Τμήμα Φορολογίας, το Κτηματολόγιο ή δικηγόρο. Αν η περίπτωσή σας είναι ασυνήθιστη, ελέγξτε την πηγή που αναφέρεται στη σελίδα της αριθμομηχανής."),
+ }),
+ ("calculators", [("page", "/privacy/")], {
+  "en": ("Are the amounts and dates I enter stored anywhere?",
+         "The calculations run in your browser and the figures you type are not sent to the site. The two day counters, tax residency and Schengen, remember your trips in this browser only so that you do not retype them; clear your browser data to remove them. The site records only that a calculator was used."),
+  "ru": ("Сохраняются ли суммы и даты, которые я ввожу?",
+         "Расчёты идут в вашем браузере, введённые цифры на сайт не отправляются. Два счётчика дней, налоговое резидентство и Шенген, запоминают ваши поездки только в этом браузере, чтобы не вводить их заново; чтобы стереть их, очистите данные браузера. Сайт фиксирует только сам факт использования калькулятора."),
+  "el": ("Αποθηκεύονται κάπου τα ποσά και οι ημερομηνίες που εισάγω;",
+         "Οι υπολογισμοί γίνονται στον browser σας και τα στοιχεία που πληκτρολογείτε δεν στέλνονται στον ιστότοπο. Οι δύο μετρητές ημερών, φορολογική κατοικία και Σένγκεν, θυμούνται τα ταξίδια σας μόνο σε αυτόν τον browser για να μην τα ξαναγράφετε· για να τα διαγράψετε, καθαρίστε τα δεδομένα του browser. Ο ιστότοπος καταγράφει μόνο ότι χρησιμοποιήθηκε μια αριθμομηχανή."),
+ }),
+ ("calculators", [("page", "/embed/")], {
+  "en": ("Can I put a calculator on my own website?",
+         "Yes. Every calculator has a ready-made embed code under it and on the Embed calculators page, with a choice of size. The code includes a link back to MyCyTax."),
+  "ru": ("Можно ли поставить калькулятор на свой сайт?",
+         "Да. У каждого калькулятора есть готовый код для вставки под ним и на странице «Калькуляторы для сайта», с выбором размера. В код входит ссылка на MyCyTax."),
+  "el": ("Μπορώ να βάλω μια αριθμομηχανή στον δικό μου ιστότοπο;",
+         "Ναι. Κάθε αριθμομηχανή έχει έτοιμο κώδικα ενσωμάτωσης από κάτω της και στη σελίδα «Υπολογιστές για ιστότοπο», με επιλογή μεγέθους. Ο κώδικας περιλαμβάνει σύνδεσμο προς το MyCyTax."),
+ }),
+]
+
+KEYWORDS = {
+ "en": "Cyprus tax FAQ, Cyprus non-dom 2026, Cyprus tax residency 183 days 60 days, Cyprus property purchase costs, Cyprus residence permit, Cyprus citizenship, Schengen 90/180 Cyprus, MyCyTax calculators",
+ "ru": "вопросы и ответы налоги Кипр, non-dom Кипр 2026, налоговое резидентство Кипра 183 дня 60 дней, расходы при покупке недвижимости на Кипре, вид на жительство Кипр, гражданство Кипра, Шенген 90/180 Кипр, калькуляторы MyCyTax",
+ "el": "συχνές ερωτήσεις φόροι Κύπρος, non-dom Κύπρος 2026, φορολογική κατοικία Κύπρου 183 ημέρες 60 ημέρες, κόστος αγοράς ακινήτου Κύπρος, άδεια διαμονής Κύπρος, κυπριακή υπηκοότητα, Σένγκεν 90/180 Κύπρος, αριθμομηχανές MyCyTax",
+}
+PAGE = {
+ "en": ("Cyprus tax, residence and property FAQ 2026", "Short answers to the questions readers ask most: tax residency, non-dom, property purchase costs, residence permits, citizenship, Schengen and how to use the calculators. Each answer links to the calculator or guide with the official source.", "FAQ"),
+ "ru": ("Вопросы и ответы: налоги, ВНЖ и недвижимость на Кипре, 2026", "Короткие ответы на самые частые вопросы: налоговое резидентство, non-dom, расходы на покупку недвижимости, вид на жительство, гражданство, Шенген и как пользоваться калькуляторами. К каждому ответу ссылка на калькулятор или справочник с официальным источником.", "Вопросы и ответы"),
+ "el": ("Συχνές ερωτήσεις: φόροι, άδειες διαμονής και ακίνητα στην Κύπρο 2026", "Σύντομες απαντήσεις στις πιο συχνές ερωτήσεις: φορολογική κατοικία, non-dom, κόστος αγοράς ακινήτου, άδειες διαμονής, υπηκοότητα, Σένγκεν και χρήση των αριθμομηχανών. Κάθε απάντηση παραπέμπει στην αριθμομηχανή ή τον οδηγό με την επίσημη πηγή.", "Συχνές ερωτήσεις"),
+}
+LINK_LEAD = {"en": "More:", "ru": "Подробнее:", "el": "Περισσότερα:"}
+SOURCES_H = {"en": "Official sources", "ru": "Официальные источники", "el": "Επίσημες πηγές"}
+SOURCES = [
+ ("Tax Department, tax residency and domicile", "https://www.gov.cy/mof-tax/en/documents/tax-residency-domicility/"),
+ ("Tax Department, immovable property and capital gains tax", "https://www.mof.gov.cy/mof/TAX/taxdep.nsf/0/8e366d12c1912008c225865e003dbe33?ExpandSection=3%2C1&OpenDocument="),
+ ("Tax Department, individual income tax return", "https://www.gov.cy/mof-tax/en/documents/forologiki-dilosi-eisodimatos-atomoy/"),
+ ("Civil Registry and Migration Department, entry in Cyprus", "https://www.gov.cy/mip-md/en/documents/entry-in-cyprus/"),
+ ("Civil Registry and Migration Department, immigration permits for investors", "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/"),
+ ("Civil Registry and Migration Department, registration certificate MEU1", "https://www.gov.cy/mip-md/en/documents/e-u-e-e-a-citizens-and-family-members-2/e-u-e-e-a-citizens-family-member/registration-of-e-u-citizens-and-members-of-their-families-who-are-also-e-u-e-e-a-citizens-meu1/"),
+ ("Ministry of the Interior, purchasing property", "https://www.gov.cy/moi/en/purchasing-property/"),
+ ("Ministry of the Interior, naturalisation (form M127)", "https://www.gov.cy/moi/en/documents/acquisition-of-cypriot-citizenship-by-naturalization-due-to-years-of-residence-form-m127/"),
+ ("Department of Lands and Surveys, sale and exchange fees", "https://portal.dls.moi.gov.cy/en/application_forms/polisi-antallagi/"),
+ ("European Commission, Cyprus ready to fully integrate into Schengen (1 December 2026)", "https://home-affairs.ec.europa.eu/news/commission-concludes-cyprus-ready-fully-integrate-schengen-area-2026-12-01_en"),
+ ("European Commission, Schengen short-stay calculator", "https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en"),
+]
