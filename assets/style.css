@@ -112,14 +112,15 @@ a.ig-nav:hover{background:#a02b6e;color:#fff}
 .ig-mark{width:18px;height:18px;display:block;flex:none}
 footer a.ig-foot{display:inline-flex;align-items:center;gap:6px}
 footer a.ig-foot .ig-mark{width:16px;height:16px}
-.cookie-banner{position:fixed;z-index:20;left:16px;right:16px;bottom:16px;margin:0 auto;max-width:1080px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--copper);border-radius:16px;box-shadow:0 12px 32px rgba(30,61,52,.18);padding:14px 16px;display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center}
+.cookie-banner{position:fixed;z-index:20;left:0;right:0;bottom:0;background:var(--card);color:var(--ink);border-top:2px solid var(--copper);box-shadow:0 -2px 8px rgba(30,61,52,.12);padding:6px 14px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:center;font-size:12.5px;line-height:1.35}
 .cookie-banner[hidden]{display:none}
-.cookie-banner p{margin:0;flex:1 1 280px;font-size:15px}
-.cookie-actions{display:flex;gap:8px;flex-wrap:wrap}
-.cookie-banner button{font:inherit;font-weight:700;border-radius:999px;padding:8px 16px;cursor:pointer}
-.cookie-banner button.accept{background:var(--pine);color:#fff;border:0}
-.cookie-banner button.reject{background:#fff;color:var(--pine);border:2px solid var(--pine)}
-.cookie-banner button.accept:hover{background:var(--copper)}
+.cookie-banner p{margin:0;flex:0 1 auto;font-size:12.5px}
+.cookie-banner a{text-decoration:underline}
+.cookie-actions{display:flex;gap:6px;flex:none}
+.cookie-banner button{font:inherit;font-weight:700;border-radius:999px;padding:3px 12px;cursor:pointer}
+.cookie-banner button.accept{background:var(--pine);color:#fff;border:1px solid var(--pine)}
+.cookie-banner button.reject{background:#fff;color:var(--pine);border:1px solid var(--pine)}
+.cookie-banner button.accept:hover{background:var(--copper);border-color:var(--copper)}
 .cookie-banner button.reject:hover{background:var(--pine);color:#fff}
 .guide-fig{margin:0 0 18px}
 .guide-fig img{width:100%;border-radius:16px;display:block}
