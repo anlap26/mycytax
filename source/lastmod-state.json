@@ -1,0 +1,422 @@
+{
+"/": {
+"d": "2026-12-06",
+"h": "78a1c5bea9245c2f"
+},
+"/buying-checklist/": {
+"d": "2026-12-06",
+"h": "448317d0fbd7b50d"
+},
+"/calculators/": {
+"d": "2026-12-06",
+"h": "5364efc99be93dae"
+},
+"/calculators/capital-gains/": {
+"d": "2026-12-06",
+"h": "0f646d1725c1efc2"
+},
+"/calculators/citizenship-eligibility/": {
+"d": "2026-12-06",
+"h": "020d98d0af78a649"
+},
+"/calculators/company-or-self-employed/": {
+"d": "2026-12-06",
+"h": "c5f08d3894f05ab3"
+},
+"/calculators/compare-countries/": {
+"d": "2026-12-06",
+"h": "aa42b25de4cc5bae"
+},
+"/calculators/mortgage/": {
+"d": "2026-12-06",
+"h": "d2a4f741ea6fcf37"
+},
+"/calculators/net-salary/": {
+"d": "2026-12-06",
+"h": "189bef1a9dc7177e"
+},
+"/calculators/net-salary/1500/": {
+"d": "2026-12-06",
+"h": "96f1c0974ded62ed"
+},
+"/calculators/net-salary/2000/": {
+"d": "2026-12-06",
+"h": "de4e9a00c34668ff"
+},
+"/calculators/net-salary/2500/": {
+"d": "2026-12-06",
+"h": "4c1fcd41cfa581f5"
+},
+"/calculators/net-salary/3000/": {
+"d": "2026-12-06",
+"h": "833a13624ea76df5"
+},
+"/calculators/net-salary/3500/": {
+"d": "2026-12-06",
+"h": "163dfd926a6cec0b"
+},
+"/calculators/net-salary/4000/": {
+"d": "2026-12-06",
+"h": "5a145257256fd35a"
+},
+"/calculators/net-salary/5000/": {
+"d": "2026-12-06",
+"h": "3443ad85e006d49a"
+},
+"/calculators/non-dom/": {
+"d": "2026-12-06",
+"h": "8cc0416f4416d325"
+},
+"/calculators/purchase-costs/": {
+"d": "2026-12-06",
+"h": "8bed3f3cfc87118f"
+},
+"/calculators/rental-yield/": {
+"d": "2026-12-06",
+"h": "316836a4c51a0a8d"
+},
+"/calculators/schengen-90-180/": {
+"d": "2026-12-06",
+"h": "4379bc1bc24b3dd2"
+},
+"/calculators/stamp-duty/": {
+"d": "2026-12-06",
+"h": "7e31ce1651bdbb61"
+},
+"/calculators/tax-residency/": {
+"d": "2026-12-06",
+"h": "4650c3ae16123e5d"
+},
+"/calculators/transfer-fees/": {
+"d": "2026-12-06",
+"h": "02f4e1a6a922045f"
+},
+"/calculators/vat/": {
+"d": "2026-12-06",
+"h": "b8bb8391ae05d916"
+},
+"/contact/": {
+"d": "2026-12-06",
+"h": "44b4bb0174bc8f4d"
+},
+"/el/": {
+"d": "2026-12-06",
+"h": "c10ee57b7f8d7e95"
+},
+"/el/buying-checklist/": {
+"d": "2026-12-06",
+"h": "0056325c4c2df707"
+},
+"/el/calculators/": {
+"d": "2026-12-06",
+"h": "32614f8466962555"
+},
+"/el/calculators/capital-gains/": {
+"d": "2026-12-06",
+"h": "fa272f65ec6d86e3"
+},
+"/el/calculators/citizenship-eligibility/": {
+"d": "2026-12-06",
+"h": "7cd4d11abd30fd59"
+},
+"/el/calculators/company-or-self-employed/": {
+"d": "2026-12-06",
+"h": "c53a605b95788cea"
+},
+"/el/calculators/compare-countries/": {
+"d": "2026-12-06",
+"h": "22e13739a0228833"
+},
+"/el/calculators/mortgage/": {
+"d": "2026-12-06",
+"h": "34570465c735479b"
+},
+"/el/calculators/net-salary/": {
+"d": "2026-12-06",
+"h": "bf6227c98ed34ae1"
+},
+"/el/calculators/net-salary/1500/": {
+"d": "2026-12-06",
+"h": "4ea6c322ae5083f7"
+},
+"/el/calculators/net-salary/2000/": {
+"d": "2026-12-06",
+"h": "8670f7a77d7a1e8a"
+},
+"/el/calculators/net-salary/2500/": {
+"d": "2026-12-06",
+"h": "d9e1c2f12c4e742d"
+},
+"/el/calculators/net-salary/3000/": {
+"d": "2026-12-06",
+"h": "94e19306a6be4f5e"
+},
+"/el/calculators/net-salary/3500/": {
+"d": "2026-12-06",
+"h": "082617558e9cc0bf"
+},
+"/el/calculators/net-salary/4000/": {
+"d": "2026-12-06",
+"h": "ce779bfd6e3de9a2"
+},
+"/el/calculators/net-salary/5000/": {
+"d": "2026-12-06",
+"h": "a84abd72a56ccbf0"
+},
+"/el/calculators/non-dom/": {
+"d": "2026-12-06",
+"h": "4c9d2cb5f8dfdb4e"
+},
+"/el/calculators/purchase-costs/": {
+"d": "2026-12-06",
+"h": "10f22f672a9216fd"
+},
+"/el/calculators/rental-yield/": {
+"d": "2026-12-06",
+"h": "931359598fc2e8c0"
+},
+"/el/calculators/schengen-90-180/": {
+"d": "2026-12-06",
+"h": "5367edaa0f795567"
+},
+"/el/calculators/stamp-duty/": {
+"d": "2026-12-06",
+"h": "0761baae48787072"
+},
+"/el/calculators/tax-residency/": {
+"d": "2026-12-06",
+"h": "9cf936e41e7c0e7d"
+},
+"/el/calculators/transfer-fees/": {
+"d": "2026-12-06",
+"h": "3384e23081f940c6"
+},
+"/el/calculators/vat/": {
+"d": "2026-12-06",
+"h": "c7b5d720c3fdc56b"
+},
+"/el/contact/": {
+"d": "2026-12-06",
+"h": "cdbe5fc3ca7a0893"
+},
+"/el/embed/": {
+"d": "2026-12-06",
+"h": "3788b1ebc88696ed"
+},
+"/el/faq/": {
+"d": "2026-12-06",
+"h": "a9c40a38fc09b782"
+},
+"/el/guides/": {
+"d": "2026-12-06",
+"h": "1675f14cdb61eb7e"
+},
+"/el/links/": {
+"d": "2026-12-06",
+"h": "8703bd2546af1e6f"
+},
+"/el/property-consultation/": {
+"d": "2026-12-06",
+"h": "3cf14c956a59f4cc"
+},
+"/el/real-estate/": {
+"d": "2026-12-06",
+"h": "339e830f303905df"
+},
+"/el/real-estate/bellissimo/": {
+"d": "2026-12-06",
+"h": "c9a1befab19df65c"
+},
+"/el/real-estate/olivia/": {
+"d": "2026-12-06",
+"h": "a4f180d8edb6daad"
+},
+"/el/real-estate/the-city-home-2/": {
+"d": "2026-12-06",
+"h": "40ab07edd4a48d56"
+},
+"/el/services/": {
+"d": "2026-12-06",
+"h": "e8d95abe5160c4e6"
+},
+"/embed/": {
+"d": "2026-12-06",
+"h": "681fa467509f0a3b"
+},
+"/faq/": {
+"d": "2026-12-06",
+"h": "04480d9d99e83c46"
+},
+"/guides/": {
+"d": "2026-12-06",
+"h": "53873937171109e0"
+},
+"/links/": {
+"d": "2026-12-06",
+"h": "2dda58675686c010"
+},
+"/property-consultation/": {
+"d": "2026-12-06",
+"h": "10ff68fe4231c6b7"
+},
+"/real-estate/": {
+"d": "2026-12-06",
+"h": "74aae899b542a715"
+},
+"/real-estate/bellissimo/": {
+"d": "2026-12-06",
+"h": "88c8f6be40551d29"
+},
+"/real-estate/olivia/": {
+"d": "2026-12-06",
+"h": "734695f52b90d8a2"
+},
+"/real-estate/the-city-home-2/": {
+"d": "2026-12-06",
+"h": "69998b28d22ca4cc"
+},
+"/ru/": {
+"d": "2026-12-06",
+"h": "a78c0a5d74b3b6e3"
+},
+"/ru/buying-checklist/": {
+"d": "2026-12-06",
+"h": "1033c38b41b7c1f4"
+},
+"/ru/calculators/": {
+"d": "2026-12-06",
+"h": "b85e160b256d2764"
+},
+"/ru/calculators/capital-gains/": {
+"d": "2026-12-06",
+"h": "bc32472f92f14bf8"
+},
+"/ru/calculators/citizenship-eligibility/": {
+"d": "2026-12-06",
+"h": "dc52ec864016a7b9"
+},
+"/ru/calculators/company-or-self-employed/": {
+"d": "2026-12-06",
+"h": "94acbf9e5621a607"
+},
+"/ru/calculators/compare-countries/": {
+"d": "2026-12-06",
+"h": "b43e63baefcd056e"
+},
+"/ru/calculators/mortgage/": {
+"d": "2026-12-06",
+"h": "cee5741e6217fcf9"
+},
+"/ru/calculators/net-salary/": {
+"d": "2026-12-06",
+"h": "815be6d13fd6690b"
+},
+"/ru/calculators/net-salary/1500/": {
+"d": "2026-12-06",
+"h": "1c9f97d76fc4b1b4"
+},
+"/ru/calculators/net-salary/2000/": {
+"d": "2026-12-06",
+"h": "9eb0aeaa2cfa6d06"
+},
+"/ru/calculators/net-salary/2500/": {
+"d": "2026-12-06",
+"h": "55818e17649b9418"
+},
+"/ru/calculators/net-salary/3000/": {
+"d": "2026-12-06",
+"h": "c52cd38750f57591"
+},
+"/ru/calculators/net-salary/3500/": {
+"d": "2026-12-06",
+"h": "a856dcb7f2a12831"
+},
+"/ru/calculators/net-salary/4000/": {
+"d": "2026-12-06",
+"h": "bf28bea267174d49"
+},
+"/ru/calculators/net-salary/5000/": {
+"d": "2026-12-06",
+"h": "5e53991395904d3b"
+},
+"/ru/calculators/non-dom/": {
+"d": "2026-12-06",
+"h": "df772eef0e1b7d17"
+},
+"/ru/calculators/purchase-costs/": {
+"d": "2026-12-06",
+"h": "2cc58c162d2e8572"
+},
+"/ru/calculators/rental-yield/": {
+"d": "2026-12-06",
+"h": "da40c412c9723491"
+},
+"/ru/calculators/schengen-90-180/": {
+"d": "2026-12-06",
+"h": "d507a93d98e59b95"
+},
+"/ru/calculators/stamp-duty/": {
+"d": "2026-12-06",
+"h": "668d62639a0b42b6"
+},
+"/ru/calculators/tax-residency/": {
+"d": "2026-12-06",
+"h": "7204cca2c16fd083"
+},
+"/ru/calculators/transfer-fees/": {
+"d": "2026-12-06",
+"h": "a85f1f3d6fbe15fc"
+},
+"/ru/calculators/vat/": {
+"d": "2026-12-06",
+"h": "3fe223a918e31d3d"
+},
+"/ru/contact/": {
+"d": "2026-12-06",
+"h": "32c43f2e2cf5bbe9"
+},
+"/ru/embed/": {
+"d": "2026-12-06",
+"h": "fc9477f0b82cd800"
+},
+"/ru/faq/": {
+"d": "2026-12-06",
+"h": "f7fc5a3f0d42707e"
+},
+"/ru/guides/": {
+"d": "2026-12-06",
+"h": "d25a2f7e4fa85543"
+},
+"/ru/links/": {
+"d": "2026-12-06",
+"h": "a810fdfef7c8650c"
+},
+"/ru/property-consultation/": {
+"d": "2026-12-06",
+"h": "d13890b9e4e4d3dc"
+},
+"/ru/real-estate/": {
+"d": "2026-12-06",
+"h": "37f8ad9f88d45ce9"
+},
+"/ru/real-estate/bellissimo/": {
+"d": "2026-12-06",
+"h": "6d081d510e7e2a5b"
+},
+"/ru/real-estate/olivia/": {
+"d": "2026-12-06",
+"h": "8cbe994da661a340"
+},
+"/ru/real-estate/the-city-home-2/": {
+"d": "2026-12-06",
+"h": "0e89c20a5fd99744"
+},
+"/ru/services/": {
+"d": "2026-12-06",
+"h": "5ca9530c2b4e46dd"
+},
+"/services/": {
+"d": "2026-12-06",
+"h": "6b15ad5afc5b1dd1"
+}
+}

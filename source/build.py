@@ -70,7 +70,7 @@ INDEXNOW_KEY = SITE_CONFIG["indexnow_key"]
 CONTENT = os.path.join(HERE, "content")
 GUIDE_DIR = os.path.join(CONTENT, "guides")
 PAGE_DIR = os.path.join(CONTENT, "pages")
-PAGE_ORDER = ("about", "privacy", "cookies", "terms", "affiliate-disclosure")
+PAGE_ORDER = ("about", "privacy", "cookies", "terms", "affiliate-disclosure", "editorial-policy")
 
 UI = {
  "en": dict(
@@ -1280,6 +1280,7 @@ def footer(lang):
         (loc(lang, "/about/"), u["about"]), (loc(lang, "/contact/"), u["contact"]),
         (loc(lang, "/privacy/"), u["privacy"]), (loc(lang, "/cookies/"), u["cookies"]),
         (loc(lang, "/terms/"), u["terms"]),
+        (loc(lang, "/editorial-policy/"), PAGES["editorial-policy"]["text"][lang][0]),
         (loc(lang, "/property-consultation/"), u["consult"]),
         (loc(lang, "/affiliate-disclosure/"), u["affiliates"]),
     ]
@@ -1556,6 +1557,7 @@ def _crumb_name(lang, parts, current_title):
         "about": u["about"], "contact": u["contact"], "privacy": u["privacy"],
         "cookies": u["cookies"], "terms": u["terms"],
         "affiliate-disclosure": u["affiliates"], "property-consultation": u["consult"],
+        "editorial-policy": PAGES["editorial-policy"]["text"][lang][0],
         "services": u["services"], "calculators": u["calcs"], "guides": u["guides"],
         "real-estate": u["real_estate"], "buying-checklist": CHECKLIST[lang]["gate_h"],
         "embed": EMBED[lang]["footer"],
@@ -2980,13 +2982,32 @@ def static_page(lang, slug):
     path = loc(lang, f"/{slug}/")
     def alt(l, slug=slug):
         return loc(l, f"/{slug}/")
-    body_html = "".join(f"<p>{e(p)}</p>" for p in paras)
+    body_html = "".join(
+        f"<h2>{e(p[3:].strip())}</h2>" if p.startswith("## ") else f"<p>{e(p)}</p>" for p in paras
+    )
     body = f'<main id="main" class="wrap page"><h1>{e(title)}</h1><p class="lede">{e(desc)}</p><div class="body">{body_html}</div>'
-    if slug == "about":
+    if slug in ("about", "editorial-policy"):
         body += f'<p><a href="{href(loc(lang, "/contact/"))}">{e(UI[lang]["contact"])}</a></p>'
     body += "</main>"
     robots = "noindex,follow" if lang in PAGES[slug]["missing"] else "index,follow,max-image-preview:large"
+    if slug == "editorial-policy":
+        kw = EDITORIAL_KW[lang]
+        ld = [{
+            "@context": "https://schema.org", "@type": "WebPage", "name": title,
+            "description": desc, "url": absu(path), "inLanguage": lang, "keywords": kw,
+            "isPartOf": {"@type": "WebSite", "name": SITE, "url": absu("/")},
+            "publisher": {"@type": "Organization", "name": SITE, "url": absu("/"),
+                          "email": "info@mycytax.com"},
+            "about": {"@type": "Thing", "name": title},
+        }]
+        return page_shell(lang, f"{title} | {SITE}", desc, path, alt, body, ld, robots=robots, keywords=kw)
     return page_shell(lang, f"{title} | {SITE}", desc, path, alt, body, robots=robots)
+
+EDITORIAL_KW = {
+    "en": "MyCyTax editorial policy, Cyprus tax calculator sources, corrections, editorial team",
+    "ru": "редакционная политика MyCyTax, источники налоговых ставок Кипра, исправления, редакция",
+    "el": "συντακτική πολιτική MyCyTax, πηγές φορολογικών συντελεστών Κύπρου, διορθώσεις",
+}
 
 def contact(lang):
     u = UI[lang]
@@ -3188,6 +3209,35 @@ def page_lastmod(path):
     if found:
         return max(found)
     return datetime.date.today().isoformat()
+
+def noindexed_version(path):
+    """True when this language version is a noindex fallback to the Russian text."""
+    bare = bare_path(path).split("?")[0]
+    lang = next((l for l in LANGS if l != "en" and path.startswith(f"/{l}/")), "en")
+    parts = [part for part in bare.strip("/").split("/") if part]
+    if len(parts) == 1 and parts[0] in PAGES:
+        return lang in PAGES[parts[0]]["missing"]
+    if len(parts) >= 2 and parts[0] == "guides":
+        slug = "/".join(parts[1:])
+        g = GUIDES.get(slug) or GUIDES.get(slug.replace("/", "--"))
+        return bool(g) and lang in g["missing"]
+    return False
+
+def lastmod_store():
+    import lastmod_state
+    path = os.environ.get("LASTMOD_STATE", os.path.join(HERE, "lastmod-state.json"))
+    return lastmod_state.LastmodStore(path, datetime.date.today().isoformat())
+
+def sitemap_lastmod(store, path):
+    """Pages generated from build.py alone change their git date on every code commit.
+    For those, keep the day the page text last changed (content hash store), seeded
+    with the git date. Pages with their own content file keep the git date."""
+    git_day = page_lastmod(path)
+    if "source/build.py" not in sources_for(path):
+        return git_day
+    rel = path.lstrip("/")
+    html_file = os.path.join(OUT, rel, "index.html") if path.endswith("/") else os.path.join(OUT, rel)
+    return store.date(path, html_file, first_seen=git_day)
 
 PROPERTIES_PATH = os.path.join(ROOT, "data", "properties.json")
 LISTING_TYPES = ("project", "apartment", "villa", "house", "land", "commercial")
@@ -3609,7 +3659,7 @@ def listing_detail(lang, item):
 
 def sitemap():
     paths = ["/"]
-    for slug in ("about", "contact", "privacy", "cookies", "terms", "affiliate-disclosure", "property-consultation", "services", "buying-checklist", "calculators", "guides", "faq", "embed"):
+    for slug in ("about", "contact", "privacy", "cookies", "terms", "affiliate-disclosure", "editorial-policy", "property-consultation", "services", "buying-checklist", "calculators", "guides", "faq", "embed"):
         paths.append(f"/{slug}/")
     for slug in CALC_ORDER:
         paths.append(f"/calculators/{slug}/")
@@ -3627,19 +3677,25 @@ def sitemap():
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
     ]
+    store = lastmod_store()
     for u in urls:
         # Atom and any other XML feed stay on the site, but they are not pages.
         if u.endswith(".xml"):
             continue
         bare = bare_path(u)
+        # A language version that falls back to the Russian text is noindex: keep it
+        # out of the sitemap and out of the hreflang set (GSC flags it as a warning).
+        if noindexed_version(u):
+            continue
         alternates = "".join(
             f'<xhtml:link rel="alternate" hreflang="{lang}" href="{e(absu(loc(lang, bare)))}"/>'
-            for lang in LANGS
+            for lang in LANGS if not noindexed_version(loc(lang, bare))
         )
         alternates += f'<xhtml:link rel="alternate" hreflang="x-default" href="{e(absu(loc("en", bare)))}"/>'
         # loc and lastmod stay adjacent: the SEO test matches that string.
-        lines.append(f"<url><loc>{e(absu(u))}</loc><lastmod>{page_lastmod(u)}</lastmod>{alternates}</url>")
+        lines.append(f"<url><loc>{e(absu(u))}</loc><lastmod>{sitemap_lastmod(store, u)}</lastmod>{alternates}</url>")
     lines.append("</urlset>")
+    store.save()
     return "\n".join(lines) + "\n"
 
 def atom_feed(lang):
