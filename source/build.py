@@ -258,6 +258,8 @@ CALC_IDS = {
 }
 
 import calc_extra
+import deep_calc
+import home_hub
 import faq_data
 CALCS.update(calc_extra.CALCS_NEW)
 CALC_IDS.update(calc_extra.CALC_IDS_NEW)
@@ -2074,6 +2076,22 @@ def form(lang, next_path):
 }})();
 </script>'''
 
+def home_hub_html(lang):
+    """Explanatory hub: where to start by situation, key figures and how they are checked."""
+    H = {k: (deep_calc.localize(lang, v) if isinstance(v, str) else v) for k, v in home_hub.HUB[lang].items()}
+    parts = [f'<section class="body hub"><h2 class="sec">{e(H["h"])}</h2><p>{e(H["intro"])}</p>']
+    for key, calcs, guides in home_hub.PATHS:
+        title, text = (deep_calc.localize(lang, x) for x in H["paths"][key])
+        cl = "".join(f'<li><a href="{href(loc(lang, "/calculators/"+c+"/"))}">{e(CALCS[c][lang][0])}</a></li>' for c in calcs)
+        gl = "".join(f'<li><a href="{href(loc(lang, "/guides/"+g+"/"))}">{e(load_md(lang, g)[0]["title"])}</a></li>'
+                     for g in guides if g in GUIDES and g not in THIN_GUIDES and lang not in GUIDES[g]["missing"])
+        parts.append(f'<h3>{e(title)}</h3><p>{e(text)}</p><p class="rel-title">{e(H["paths_h_calcs"])}</p><ul>{cl}</ul>'
+                     + (f'<p class="rel-title">{e(H["paths_h_guides"])}</p><ul>{gl}</ul>' if gl else ""))
+    facts = "".join(f"<li>{e(deep_calc.localize(lang, f))}</li>" for f in H["facts"])
+    parts.append(f'<h2 class="sec">{e(H["facts_h"])}</h2><ul>{facts}</ul>'
+                 f'<h2 class="sec">{e(H["how_h"])}</h2><p>{e(deep_calc.localize(lang, H["how"]))}</p></section>')
+    return "".join(parts)
+
 def home(lang):
     u = UI[lang]
     def alt(l):
@@ -2092,9 +2110,9 @@ def home(lang):
     body = f'''<main id="main"><div class="wrap hero"><h1>{e(title)}</h1><p class="lede">{e(intro)}</p>
 <p class="banner">{e(DISCLAIMER[lang])}</p>
 <p><a href="{href(loc(lang, "/guides/for-foreigners/"))}">{e(u["foreigners"])}</a></p>{ad("home-top")}</div>
-<div class="wrap"><h2 class="sec">{e(u["calcs"])}</h2><div class="grid">{"".join(cards)}</div>
+<div class="wrap">{home_hub_html(lang)}<h2 class="sec">{e(u["calcs"])}</h2><div class="grid">{"".join(cards)}</div>
 <h2 class="sec">{e(u["guides"])}</h2><div class="grid">{"".join(guides)}</div>
-{lead_card(lang)}{ad("home-bottom")}
+{site_related_block(lang)}{lead_card(lang)}{ad("home-bottom")}
 {news_block(lang)}</div></main>'''
     return page_shell(lang, f"{title} | {SITE}", desc, alt(lang), alt, body, ld)
 
@@ -2679,6 +2697,8 @@ def calc_page(lang, slug):
     offer = calc_offer(lang, slug)
     answer_html, after_html, block = calc_intent(lang, slug)
     faqs = block["faq"] if block else [(t, d)]
+    faqs = list(faqs) + deep_calc.faq_pairs(lang, slug)
+    deep_html = deep_calc.render(lang, slug, e)
     page_title = block["title"] if block else t
     ld = [{"@context":"https://schema.org","@type":["WebApplication","SoftwareApplication"],"name":t,
            "applicationCategory":APP_CATEGORY.get(slug, "FinanceApplication"),"operatingSystem":"Web","url":absu(path),
@@ -2697,6 +2717,7 @@ def calc_page(lang, slug):
 <h1>{e(t)}</h1><p class="lede">{e(d)}</p>{answer_html}<p class="banner">{e(DISCLAIMER[lang])}</p>{ad("calc-top")}
 <div id="calc" data-consult="{contact_href(lang,"buy")}" data-calc="{e(CALC_IDS[slug])}"></div>
 {after_html}
+{deep_html}
 {embed_box(lang, slug)}
 {embed_script()}
 {offer}

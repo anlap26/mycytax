@@ -1,7 +1,7 @@
 {
 "/": {
 "d": "2026-12-06",
-"h": "35a6f4a1e6bd9d58"
+"h": "6ba9535b15f414bc"
 },
 "/calculators/": {
 "d": "2026-12-06",
@@ -9,7 +9,7 @@
 },
 "/calculators/capital-gains/": {
 "d": "2026-12-06",
-"h": "0f646d1725c1efc2"
+"h": "452d1bd251912c5c"
 },
 "/calculators/citizenship-eligibility/": {
 "d": "2026-12-06",
@@ -25,23 +25,23 @@
 },
 "/calculators/mortgage/": {
 "d": "2026-12-06",
-"h": "d2a4f741ea6fcf37"
+"h": "6615209cd0d5c73f"
 },
 "/calculators/net-salary/": {
 "d": "2026-12-06",
-"h": "189bef1a9dc7177e"
+"h": "b84d463a141a3bbb"
 },
 "/calculators/non-dom/": {
 "d": "2026-12-06",
-"h": "8cc0416f4416d325"
+"h": "53539a64bf0c9898"
 },
 "/calculators/purchase-costs/": {
 "d": "2026-12-06",
-"h": "8bed3f3cfc87118f"
+"h": "f8be431f7624648d"
 },
 "/calculators/rental-yield/": {
 "d": "2026-12-06",
-"h": "316836a4c51a0a8d"
+"h": "5790e8096ff32e8c"
 },
 "/calculators/schengen-90-180/": {
 "d": "2026-12-06",
@@ -49,19 +49,19 @@
 },
 "/calculators/stamp-duty/": {
 "d": "2026-12-06",
-"h": "7e31ce1651bdbb61"
+"h": "0edc3da4e316159a"
 },
 "/calculators/tax-residency/": {
 "d": "2026-12-06",
-"h": "4650c3ae16123e5d"
+"h": "0d750cb6aa0e7492"
 },
 "/calculators/transfer-fees/": {
 "d": "2026-12-06",
-"h": "02f4e1a6a922045f"
+"h": "45dd529c4c52e7ba"
 },
 "/calculators/vat/": {
 "d": "2026-12-06",
-"h": "b8bb8391ae05d916"
+"h": "80f3a085630f0f45"
 },
 "/contact/": {
 "d": "2026-12-06",
@@ -69,7 +69,7 @@
 },
 "/el/": {
 "d": "2026-12-06",
-"h": "304daa0603c76381"
+"h": "030f92f2a34ba111"
 },
 "/el/calculators/": {
 "d": "2026-12-06",
@@ -77,7 +77,7 @@
 },
 "/el/calculators/capital-gains/": {
 "d": "2026-12-06",
-"h": "fa272f65ec6d86e3"
+"h": "3bcba359cbf2630a"
 },
 "/el/calculators/citizenship-eligibility/": {
 "d": "2026-12-06",
@@ -93,23 +93,23 @@
 },
 "/el/calculators/mortgage/": {
 "d": "2026-12-06",
-"h": "34570465c735479b"
+"h": "704492bec4f2d241"
 },
 "/el/calculators/net-salary/": {
 "d": "2026-12-06",
-"h": "bf6227c98ed34ae1"
+"h": "c5075979e27a3f16"
 },
 "/el/calculators/non-dom/": {
 "d": "2026-12-06",
-"h": "4c9d2cb5f8dfdb4e"
+"h": "2f98a8296a7d3ac1"
 },
 "/el/calculators/purchase-costs/": {
 "d": "2026-12-06",
-"h": "10f22f672a9216fd"
+"h": "66b64659c744f2de"
 },
 "/el/calculators/rental-yield/": {
 "d": "2026-12-06",
-"h": "931359598fc2e8c0"
+"h": "66c5e745fc054fff"
 },
 "/el/calculators/schengen-90-180/": {
 "d": "2026-12-06",
@@ -117,19 +117,19 @@
 },
 "/el/calculators/stamp-duty/": {
 "d": "2026-12-06",
-"h": "0761baae48787072"
+"h": "2fbca03b0bc98f93"
 },
 "/el/calculators/tax-residency/": {
 "d": "2026-12-06",
-"h": "9cf936e41e7c0e7d"
+"h": "bc483a60efdec9fa"
 },
 "/el/calculators/transfer-fees/": {
 "d": "2026-12-06",
-"h": "3384e23081f940c6"
+"h": "0afed2c3dd2e5a5a"
 },
 "/el/calculators/vat/": {
 "d": "2026-12-06",
-"h": "c7b5d720c3fdc56b"
+"h": "2dbc7703fffca152"
 },
 "/el/contact/": {
 "d": "2026-12-06",
@@ -181,7 +181,7 @@
 },
 "/ru/": {
 "d": "2026-12-06",
-"h": "2bf5b1f8e677b35a"
+"h": "fb77397133728d71"
 },
 "/ru/calculators/": {
 "d": "2026-12-06",
@@ -189,7 +189,7 @@
 },
 "/ru/calculators/capital-gains/": {
 "d": "2026-12-06",
-"h": "bc32472f92f14bf8"
+"h": "83d623da212615bb"
 },
 "/ru/calculators/citizenship-eligibility/": {
 "d": "2026-12-06",
@@ -205,23 +205,23 @@
 },
 "/ru/calculators/mortgage/": {
 "d": "2026-12-06",
-"h": "cee5741e6217fcf9"
+"h": "2846aeed35050257"
 },
 "/ru/calculators/net-salary/": {
 "d": "2026-12-06",
-"h": "815be6d13fd6690b"
+"h": "fc5119d04e65e5cb"
 },
 "/ru/calculators/non-dom/": {
 "d": "2026-12-06",
-"h": "df772eef0e1b7d17"
+"h": "495ab9a591751fe4"
 },
 "/ru/calculators/purchase-costs/": {
 "d": "2026-12-06",
-"h": "2cc58c162d2e8572"
+"h": "a6cef12634458a7c"
 },
 "/ru/calculators/rental-yield/": {
 "d": "2026-12-06",
-"h": "da40c412c9723491"
+"h": "acb31f03efd1491f"
 },
 "/ru/calculators/schengen-90-180/": {
 "d": "2026-12-06",
@@ -229,19 +229,19 @@
 },
 "/ru/calculators/stamp-duty/": {
 "d": "2026-12-06",
-"h": "668d62639a0b42b6"
+"h": "16cb4e725fad03f0"
 },
 "/ru/calculators/tax-residency/": {
 "d": "2026-12-06",
-"h": "7204cca2c16fd083"
+"h": "62fa73867a8941f8"
 },
 "/ru/calculators/transfer-fees/": {
 "d": "2026-12-06",
-"h": "a85f1f3d6fbe15fc"
+"h": "74601fa5bcac058e"
 },
 "/ru/calculators/vat/": {
 "d": "2026-12-06",
-"h": "3fe223a918e31d3d"
+"h": "e75da20354a047b3"
 },
 "/ru/contact/": {
 "d": "2026-12-06",
