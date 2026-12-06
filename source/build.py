@@ -3678,8 +3678,10 @@ def atom_feed(lang):
     )
 
 # ---- Net pay by gross amount: one page per amount and language (2026 rules, same maths as calc.js) ----
-SALARY_AMOUNTS = (2000, 2500, 3000, 4000)
-SALARY_COMPARE = (1500, 2000, 2500, 3000, 3500, 4000, 5000)
+SALARY_AMOUNTS = (1500, 2000, 2500, 3000, 3500, 4000, 5000)
+SALARY_COMPARE = (1500, 2000, 2500, 3000, 3500, 4000, 5000, 6000)
+# first published: 2 000, 2 500, 3 000, 4 000 on 5 Dec 2026; 1 500, 3 500, 5 000 on 6 Dec 2026
+SALARY_PUBLISHED = {1500: "2026-12-06", 3500: "2026-12-06", 5000: "2026-12-06"}
 
 def salary_calc(monthly, pays=12):
     gross = monthly * pays
@@ -3832,7 +3834,7 @@ def salary_amount_page(lang, g):
     glinks = _link_list(lang, [(load_md(lang, s)[0]["title"], p) for s, p in guides if s in GUIDES])
     others = _link_list(lang, [(_eur(lang, m), f"/calculators/net-salary/{m}/") for m in SALARY_AMOUNTS if m != g])
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "inLanguage": lang,
-           "keywords": T["kw"].format(**ctx), "datePublished": "2026-12-05", "dateModified": "2026-12-05",
+           "keywords": T["kw"].format(**ctx), "datePublished": SALARY_PUBLISHED.get(g, "2026-12-05"), "dateModified": SALARY_PUBLISHED.get(g, "2026-12-05"),
            "mainEntityOfPage": absu(path), "author": org(), "publisher": org(),
            "about": {"@type": "Thing", "name": name}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
