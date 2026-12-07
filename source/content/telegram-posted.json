@@ -302,6 +302,10 @@
       }
     },
     "import-parcels-customs-vat": {
+      "en": {
+        "at": "2026-12-07T07:34:45Z",
+        "status": "sent"
+      },
       "ru": {
         "at": "2026-12-07T07:34:45Z",
         "status": "sent"
