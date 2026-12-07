@@ -104,7 +104,7 @@ UI = {
     home_desc="Transfer fees, VAT, capital gains, rental income and a mortgage payment, plus practical guides.",
     home_intro="Work out the Land Registry fee, VAT, stamp duty, capital gains tax, rental tax and a mortgage payment. Every rate on MyCyTax is tied to a source. The publisher is Anna, in Cyprus.",
     list_calcs="Cyprus property calculators, plus non-dom, company or self-employed, purchase costs and a comparison with other countries. Every rate is tied to a source.",
-    list_guides="Practical guides to buying, selling, tax residency, non-dom status, moving to Cyprus, companies, treaties, crypto, title deeds, renting, a mortgage, savings, brokers and a VPN.",
+    list_guides="Practical guides to buying, selling, tax residency, non-dom status, moving to Cyprus, companies, treaties, crypto, title deeds, renting, a mortgage, savings, brokers, a VPN, and customs duty and VAT on parcels from outside the EU.",
     contact_t="Contact", contact_d="Write to MyCyTax about buying or selling. The form goes to 2877novosti@gmail.com.",
     contact_i="The publisher is Anna. Email info@mycytax.com, or use the form. The first message through the form asks FormSubmit to send a confirmation email to 2877novosti@gmail.com. Until that link is opened, the form will not deliver. We reply within 24 hours.",
     thanks_t="Thank you", thanks_d="Your message has been sent.",
@@ -140,7 +140,7 @@ UI = {
     home_desc="Сборы кадастра, НДС, прирост капитала, аренда и ипотечный платёж, плюс практические справочники.",
     home_intro="Посчитайте сбор Земельного кадастра, НДС, гербовый сбор, налог на прирост капитала, налог с аренды и ипотечный платёж. Каждая ставка на MyCyTax привязана к источнику. Издатель — Анна, Кипр.",
     list_calcs="Калькуляторы по недвижимости Кипра, а также non-dom, компания или самозанятость, расходы на покупку и сравнение с другими странами. Каждая ставка привязана к источнику.",
-    list_guides="Практические справочники о покупке, продаже, налоговом резидентстве, статусе non-dom, переезде, компаниях, соглашениях, криптовалюте, титулах, аренде, ипотеке, сбережениях, брокерах и VPN.",
+    list_guides="Практические справочники о покупке, продаже, налоговом резидентстве, статусе non-dom, переезде, компаниях, соглашениях, криптовалюте, титулах, аренде, ипотеке, сбережениях, брокерах, VPN, а также о пошлине и НДС на посылки из-за пределов ЕС.",
     contact_t="Контакты", contact_d="Напишите MyCyTax о покупке или продаже. Форма уходит на 2877novosti@gmail.com.",
     contact_i="Издатель — Анна. Пишите на info@mycytax.com или через форму. Первое сообщение через форму FormSubmit подтверждает письмом на 2877novosti@gmail.com. Пока ссылка не открыта, форма не доставляет заявки. Ответим в течение 24 часов.",
     thanks_t="Спасибо", thanks_d="Сообщение отправлено.",
@@ -176,7 +176,7 @@ UI = {
     home_desc="Τέλη μεταβίβασης, ΦΠΑ, κεφαλαιουχικά κέρδη, ενοίκιο και δόση δανείου, μαζί με πρακτικούς οδηγούς.",
     home_intro="Υπολογίστε το τέλος του Κτηματολογίου, τον ΦΠΑ, το χαρτόσημο, τον φόρο κεφαλαιουχικών κερδών, τον φόρο ενοικίου και τη δόση στεγαστικού. Κάθε συντελεστής στο MyCyTax δένεται με πηγή. Εκδότρια είναι η Άννα, στην Κύπρο.",
     list_calcs="Υπολογιστές ακινήτων Κύπρου, και ακόμη non-dom, εταιρεία ή αυτοαπασχόληση, κόστος αγοράς και σύγκριση με άλλες χώρες. Κάθε συντελεστής δένεται με πηγή.",
-    list_guides="Πρακτικοί οδηγοί για αγορά, πώληση, φορολογική κατοικία, καθεστώς non-dom, μετεγκατάσταση, εταιρείες, συμβάσεις, κρυπτοστοιχεία, τίτλους, ενοικίαση, στεγαστικό, αποταμιεύσεις, χρηματιστές και VPN.",
+    list_guides="Πρακτικοί οδηγοί για αγορά, πώληση, φορολογική κατοικία, καθεστώς non-dom, μετεγκατάσταση, εταιρείες, συμβάσεις, κρυπτοστοιχεία, τίτλους, ενοικίαση, στεγαστικό, αποταμιεύσεις, χρηματιστές, VPN, καθώς και δασμό και ΦΠΑ στα δέματα από χώρες εκτός ΕΕ.",
     contact_t="Επικοινωνία", contact_d="Γράψτε στο MyCyTax για αγορά ή πώληση. Η φόρμα πηγαίνει στο 2877novosti@gmail.com.",
     contact_i="Εκδότρια είναι η Άννα. Στείλτε email στο info@mycytax.com ή χρησιμοποιήστε τη φόρμα. Το πρώτο μήνυμα μέσω της φόρμας το επιβεβαιώνει το FormSubmit με email στο 2877novosti@gmail.com. Μέχρι να ανοίξει ο σύνδεσμος, η φόρμα δεν παραδίδει αιτήματα. Απαντάμε μέσα σε 24 ώρες.",
     thanks_t="Ευχαριστούμε", thanks_d="Το μήνυμά σας στάλθηκε.",
@@ -587,7 +587,7 @@ PARTNERS = load_partners()
 AFFILIATES_PATH = os.path.join(HERE, "static", "affiliates.js")
 AFFILIATE_KEYS = (
     "nordvpn", "surfshark", "proton", "ledger", "trezor", "binance", "bybit",
-    "interactivebrokers", "genki", "semrush", "amazon",
+    "interactivebrokers", "genki", "semrush", "amazon", "temu",
 )
 _AFFILIATE_PLACEHOLDER = re.compile(r"^#(?:AFFILIATE_[A-Z0-9]+|TREZOR_AFFILIATE_URL)$")
 # The one central Trezor value. Placeholder until the partner URL is pasted into
@@ -2952,6 +2952,11 @@ GUIDE_KEYWORDS = {
         "en": "Cyprus citizenship by naturalisation, Cyprus citizenship requirements, form M127, Cyprus citizenship exam, Greek B1 Cyprus, 7 years residence Cyprus citizenship, 90 days absence Cyprus citizenship, Cyprus citizenship fees",
         "ru": "гражданство Кипра по натурализации, требования гражданства Кипра, форма M127, экзамен на гражданство Кипра, греческий B1 Кипр, 7 лет проживания гражданство Кипра, 90 дней отсутствия, сборы за гражданство Кипра",
         "el": "πολιτογράφηση Κύπρος, προϋποθέσεις κυπριακής υπηκοότητας, έντυπο M127, εξέταση πολιτογράφησης Κύπρος, ελληνικά B1, 7 έτη διαμονής, 90 ημέρες απουσίας, τέλη πολιτογράφησης",
+    },
+    "import-parcels-customs-vat": {
+        "en": "Cyprus customs duty parcels 2026, EU €3 parcel duty, €150 duty exemption ended, Union handling fee €2, import VAT Cyprus 19%, IOSS Cyprus, Cyprus Post THALISUPP, presentation to customs fee, Temu Shein customs Cyprus, gift exemption €45",
+        "ru": "таможенная пошлина Кипр посылки 2026, пошлина €3 ЕС, отмена освобождения €150, единый сбор за оформление €2, ввозной НДС Кипр 19%, IOSS Кипр, Кипрская почта THALISUPP, сбор за предъявление таможне, пошлина Temu Shein Кипр, подарок до €45",
+        "el": "τελωνειακός δασμός Κύπρος δέματα 2026, δασμός €3 ΕΕ, κατάργηση απαλλαγής €150, ενωσιακό τέλος διεκπεραίωσης €2, ΦΠΑ εισαγωγής Κύπρος 19%, IOSS Κύπρος, Ταχυδρομικές Υπηρεσίες THALISUPP, τέλος παρουσίασης στο τελωνείο, τελωνείο Temu Shein Κύπρος, δώρο έως €45",
     },
 }
 

@@ -36,6 +36,8 @@ class AffiliateTests(unittest.TestCase):
                     data[key],
                     "https://affil.trezor.io/aff_c?offer_id=352&aff_id=847056",
                 )
+            elif key == "temu":
+                self.assertEqual(data[key], "https://temu.to/k/edc7ll0w44a")
             else:
                 self.assertEqual(data[key], "#AFFILIATE_" + key.upper())
             self.assertTrue(build._affiliate_url_ok(data[key]))
@@ -73,6 +75,7 @@ class AffiliateTests(unittest.TestCase):
             "store-savings-and-crypto": ["ledger", "trezor", "binance", "bybit"],
             "international-brokers": ["interactivebrokers"],
             "vpn-abroad": ["nordvpn", "surfshark", "proton"],
+            "import-parcels-customs-vat": ["temu"],
         }
         for lang in build.LANGS:
             for slug, keys in expected.items():

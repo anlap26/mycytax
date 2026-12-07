@@ -29,7 +29,8 @@ window.MYCYTAX_AFFILIATES = {
   "interactivebrokers": "#AFFILIATE_INTERACTIVEBROKERS",
   "genki": "#AFFILIATE_GENKI",
   "semrush": "#AFFILIATE_SEMRUSH",
-  "amazon": "https://www.amazon.de/?tag=cynews24-21"
+  "amazon": "https://www.amazon.de/?tag=cynews24-21",
+  "temu": "https://temu.to/k/edc7ll0w44a"
 };
 /* The Trezor slots read the central value above. */
 window.MYCYTAX_AFFILIATES.trezor = window.TREZOR_AFFILIATE_URL;

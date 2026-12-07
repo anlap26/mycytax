@@ -62,6 +62,14 @@ ITEMS = [
          "Από το ακαθάριστο ενοίκιο αφαιρείται το θεσμοθετημένο 20% και το υπόλοιπο φορολογείται με την κλίμακα του 2026 μαζί με τα άλλα εισοδήματά σας. Το ΓεΣΥ 2,65% υπολογίζεται στο ακαθάριστο ενοίκιο. Η Ειδική Εισφορά για την Άμυνα στο ενοίκιο καταργήθηκε από το φορολογικό έτος 2026."),
  }),
  # ---- property ----
+ ("tax", [("guide", "import-parcels-customs-vat")], {
+  "en": ("What duty and VAT do I pay on a parcel from outside the EU?",
+         "From 1 July 2026 the €150 duty exemption ended. On a distance-sale consignment with an intrinsic value under €150, a temporary customs duty of €3 per item applies until 1 July 2028. From 1 November 2026 a separate Union handling fee of €2 per item also applies to distance sales, at any value. Cyprus charges import VAT at 19% on the customs value plus the duty and other levies, unless the VAT was already paid under IOSS. Cyprus Post adds a presentation-to-customs fee, currently €3.50, on postal items that owe tax or duty. Genuine private gifts of up to €45 remain exempt when the official conditions are met."),
+  "ru": ("Какую пошлину и НДС берут с посылки из-за пределов ЕС?",
+         "С 1 июля 2026 года освобождение от пошлины до €150 отменено. На отправление дистанционной продажи собственной стоимостью меньше €150 действует временная таможенная пошлина €3 за вид — до 1 июля 2028 года. С 1 ноября 2026 года к дистанционным продажам любой стоимости добавляется отдельный единый сбор за оформление €2 за вид. Кипр берёт ввозной НДС 19% с таможенной стоимости плюс пошлина и иные сборы, если НДС уже не уплачен через IOSS. Кипрская почта добавляет сбор за предъявление таможне, сейчас €3,50, к почтовым отправлениям, по которым есть налог или пошлина. Настоящие частные подарки до €45 по-прежнему освобождены, если выполнены официальные условия."),
+  "el": ("Τι δασμό και ΦΠΑ πληρώνω σε δέμα από χώρα εκτός ΕΕ;",
+         "Από την 1η Ιουλίου 2026 καταργήθηκε η απαλλαγή δασμού έως €150. Σε αποστολή εξ αποστάσεως πώλησης με ίδια αξία κάτω από €150 ισχύει προσωρινός τελωνειακός δασμός €3 ανά είδος έως την 1η Ιουλίου 2028. Από την 1η Νοεμβρίου 2026 επιβάλλεται επίσης χωριστό ενωσιακό τέλος διεκπεραίωσης €2 ανά είδος στις εξ αποστάσεως πωλήσεις, σε οποιαδήποτε αξία. Η Κύπρος επιβάλλει ΦΠΑ εισαγωγής 19% επί της τελωνειακής αξίας συν τον δασμό και τις άλλες επιβαρύνσεις, εκτός αν ο ΦΠΑ έχει ήδη καταβληθεί μέσω IOSS. Οι Ταχυδρομικές Υπηρεσίες προσθέτουν τέλος παρουσίασης στο τελωνείο, σήμερα €3,50, στα ταχυδρομικά αντικείμενα που οφείλουν φόρο ή δασμό. Τα γνήσια ιδιωτικά δώρα έως €45 εξακολουθούν να απαλλάσσονται όταν πληρούνται οι επίσημες προϋποθέσεις."),
+ }),
  ("property", [("calc", "purchase-costs"), ("guide", "total-cost")], {
   "en": ("What do I pay when buying a home in Cyprus besides the price?",
          "On the usual reading of the Gov.cy note, either VAT or the Land Registry transfer fee, not both. A new home from a developer carries VAT of 19%, or 5% on the eligible part of a main residence, and the transfer fee is then €0 once you bring the VAT certificate. A resale without VAT pays the fee: 3% up to €85,000, 5% up to €170,000 and 8% above, usually reduced by 50%. Stamp duty is €0 on contracts signed from 1 January 2026. Lawyer and agent fees are separate."),
@@ -242,4 +250,7 @@ SOURCES = [
  ("Department of Lands and Surveys, sale and exchange fees", "https://portal.dls.moi.gov.cy/en/application_forms/polisi-antallagi/"),
  ("European Commission, Cyprus ready to fully integrate into Schengen (1 December 2026)", "https://home-affairs.ec.europa.eu/news/commission-concludes-cyprus-ready-fully-integrate-schengen-area-2026-12-01_en"),
  ("European Commission, Schengen short-stay calculator", "https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en"),
+ ("European Commission, guidance on the temporary €3 customs duty", "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"),
+ ("Cyprus Customs, e-commerce information and circulars", "https://www.mof.gov.cy/mof/customs/customs.nsf/All/49AD0DBA8B82886AC2258E1A004046DF?OpenDocument"),
+ ("Cyprus Post, FAQs on receiving parcels (presentation-to-customs fee and IOSS)", "https://www.cypruspost.post/en/faq-receive-items"),
 ]
