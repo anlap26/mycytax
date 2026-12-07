@@ -301,6 +301,12 @@
         "status": "sent"
       }
     },
+    "import-parcels-customs-vat": {
+      "ru": {
+        "at": "2026-12-07T07:34:45Z",
+        "status": "sent"
+      }
+    },
     "inheritance-tax": {
       "en": {
         "at": "2026-12-04T07:23:26Z",
