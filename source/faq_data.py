@@ -249,7 +249,7 @@ SOURCES = [
  ("Ministry of the Interior, naturalisation (form M127)", "https://www.gov.cy/moi/en/documents/acquisition-of-cypriot-citizenship-by-naturalization-due-to-years-of-residence-form-m127/"),
  ("Department of Lands and Surveys, sale and exchange fees", "https://portal.dls.moi.gov.cy/en/application_forms/polisi-antallagi/"),
  ("European Commission, Cyprus ready to fully integrate into Schengen (1 December 2026)", "https://home-affairs.ec.europa.eu/news/commission-concludes-cyprus-ready-fully-integrate-schengen-area-2026-12-01_en"),
- ("European Commission, Schengen short-stay calculator", "https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en"),
+ ("European Commission, Schengen short-stay calculator", "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en"),
  ("European Commission, guidance on the temporary €3 customs duty", "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"),
  ("Cyprus Customs, e-commerce information and circulars", "https://www.mof.gov.cy/mof/customs/customs.nsf/All/49AD0DBA8B82886AC2258E1A004046DF?OpenDocument"),
  ("Cyprus Post, FAQs on receiving parcels (presentation-to-customs fee and IOSS)", "https://www.cypruspost.post/en/faq-receive-items"),

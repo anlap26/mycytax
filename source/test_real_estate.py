@@ -59,7 +59,7 @@ class RealEstateTests(unittest.TestCase):
         self.assertIn("/assets/guides/kouris-dam.jpg", page)
         self.assertIn("Kouris Dam", page)
         self.assertIn("https://commons.wikimedia.org/wiki/File:Kouris_Dam,_Cyprus.jpg", page)
-        self.assertIn("https://en.philenews.com/insider/cyprus-uniform-water-charges-cabinet/", page)
+        self.assertIn("https://en.philenews.com/insider/cyprus-uniform-water-charges-cabinet-live/", page)
         self.assertIn("1.2 per cent", page)
         self.assertLess(page.index('class="guide-fig"'), page.index('class="cta"'))
         self.assertIn("€10", build.guide_page("el", "water-tariff-proposal", []))
