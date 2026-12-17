@@ -4140,7 +4140,7 @@ def main():
         "Disallow: /embed/\n"
         "Disallow: /ru/embed/\n"
         "Disallow: /el/embed/\n"
-        "Disallow: /*?\n"
+        # 17 Dec 2026: removed "Disallow: /*?" so Google can read canonicals on utm URLs
         "\n"
         f"Sitemap: {BASE}/sitemap.xml\n"
     ))
