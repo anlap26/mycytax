@@ -960,6 +960,18 @@ article .body p{margin:0 0 14px;max-width:72ch}
 article .body ul,article .body ol{margin:0 0 14px;padding-left:1.2em;max-width:72ch}
 article .body li{margin:4px 0}
 .table-wrap{overflow-x:auto;max-width:72ch;margin:0 0 16px}
+/* Comparison tables on the Europe company guides: on a narrow screen each row becomes a
+   small card with the column name above each value, so nothing scrolls sideways. */
+@media(max-width:640px){
+.table-wrap.stack{overflow-x:visible}
+.table-wrap.stack table.compare,.table-wrap.stack tbody,.table-wrap.stack tr,.table-wrap.stack td{display:block;width:100%;box-sizing:border-box}
+.table-wrap.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.table-wrap.stack tr{border:1px solid var(--line);border-radius:12px;margin:0 0 12px;padding:6px 10px;background:var(--card)}
+.table-wrap.stack td{border-bottom:1px dashed var(--line);padding:6px 0}
+.table-wrap.stack td:last-child{border-bottom:0}
+.table-wrap.stack td:first-child{font-weight:700}
+.table-wrap.stack td[data-label]::before{content:attr(data-label);display:block;font-size:13px;font-weight:700;color:var(--muted);margin-bottom:2px}
+}
 
 .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 table.compare caption{caption-side:bottom;text-align:left;color:var(--muted);font-size:14px;padding-top:6px}
@@ -1827,6 +1839,9 @@ WORK_CONSULT = {
     d="A short form for self-employed people, companies and relocation.",
     title="Work and relocation",
     interest="What you need",
+    country="Country of the company (optional)",
+    country_none="Not specified",
+    countries=[("Cyprus", "Cyprus"), ("Netherlands", "Netherlands"), ("Estonia", "Estonia"), ("Other country", "Other country")],
     area="Area or city",
     msg="Message",
     consent="I agree that these details are used to reply to this request.",
@@ -1849,6 +1864,9 @@ WORK_CONSULT = {
     d="Короткая форма для самозанятых, компаний и переезда.",
     title="Работа и переезд",
     interest="Что нужно",
+    country="Страна компании (необязательно)",
+    country_none="Не указана",
+    countries=[("Cyprus", "Кипр"), ("Netherlands", "Нидерланды"), ("Estonia", "Эстония"), ("Other country", "Другая страна")],
     area="Район или город",
     msg="Сообщение",
     consent="Я согласен, что эти сведения используются, чтобы ответить на этот запрос.",
@@ -1871,6 +1889,9 @@ WORK_CONSULT = {
     d="Σύντομη φόρμα για αυτοτελώς εργαζομένους, εταιρείες και μετεγκατάσταση.",
     title="Εργασία και μετεγκατάσταση",
     interest="Τι χρειάζεστε",
+    country="Χώρα της εταιρείας (προαιρετικό)",
+    country_none="Δεν αναφέρεται",
+    countries=[("Cyprus", "Κύπρος"), ("Netherlands", "Ολλανδία"), ("Estonia", "Εσθονία"), ("Other country", "Άλλη χώρα")],
     area="Περιοχή ή πόλη",
     msg="Μήνυμα",
     consent="Συμφωνώ ότι αυτά τα στοιχεία χρησιμοποιούνται για απάντηση σε αυτό το αίτημα.",
@@ -1918,6 +1939,7 @@ def work_consult_form(lang, next_path):
 <label class="fld"><span>{e(base["phone"])}</span><input name="phone" required autocomplete="tel"></label>
 <label class="fld"><span>{e(a["interest"])}</span><select name="interest" required>{options}</select></label>
 <label class="fld"><span>{e(a["area"])}</span><input name="area" required></label>
+<label class="fld"><span>{e(a["country"])}</span><select name="company_country"><option value="">{e(a["country_none"])}</option>{"".join(f'<option value="{e(v)}">{e(l)}</option>' for v, l in a["countries"])}</select></label>
 <label class="fld"><span>{e(a["msg"])}</span><textarea name="message" required></textarea></label>
 <label class="chk"><input type="checkbox" name="consent" value="yes" required><span>{e(a["consent"])} <a href="{privacy}">{e(UI[lang]["privacy"])}</a>.</span></label>
 <label class="chk"><input type="checkbox" name="partner_share" value="yes"><span>{e(a["partner"])}</span></label>
@@ -3098,10 +3120,51 @@ GUIDE_KEYWORDS = {
     },
 }
 
+# Guides about companies in Cyprus, the Netherlands and Estonia. Their comparison tables
+# stack on phones, and their call to action is the work and relocation form.
+STACK_TABLE_GUIDES = {
+    "for-foreigners/company-cyprus-netherlands-estonia",
+    "for-foreigners/open-bv-netherlands-non-resident",
+}
+WORK_GUIDES = set(STACK_TABLE_GUIDES)
+
+COMPANY_COUNTRY_CARD = {
+    "en": ("Company in Cyprus, the Netherlands or Estonia? Send a short request",
+           "Say which country the company is in or would be in, and what you need. This is not a tax assessment."),
+    "ru": ("Компания на Кипре, в Нидерландах или в Эстонии? Короткий запрос",
+           "Напишите, в какой стране компания есть или планируется и что вам нужно. Это не расчёт налога."),
+    "el": ("Εταιρεία στην Κύπρο, στην Ολλανδία ή στην Εσθονία; Στείλτε σύντομο αίτημα",
+           "Γράψτε σε ποια χώρα είναι ή θα είναι η εταιρεία και τι χρειάζεστε. Δεν είναι φορολογικός υπολογισμός."),
+}
+
+def company_country_card(lang):
+    h, p = COMPANY_COUNTRY_CARD[lang]
+    return (f'<aside class="cta consult-cta"><h2>{e(h)}</h2><p>{e(p)}</p>'
+            f'<div class="cta-btns"><a class="go" href="{work_consult_href(lang, "Company")}">{e(WORK_CONSULT[lang]["go"])}</a></div></aside>')
+
+def stack_tables(body_html):
+    """Mark guide tables so they stack on narrow screens, labelling each cell with its column."""
+    def fix(m):
+        table = m.group(0)
+        heads = [re.sub(r"<[^>]+>", "", h).strip() for h in re.findall(r"<th>(.*?)</th>", table, flags=re.S)]
+        def row(rm):
+            cells = re.findall(r"<td>(.*?)</td>", rm.group(0), flags=re.S)
+            out = []
+            for i, c in enumerate(cells):
+                label = heads[i] if i < len(heads) else ""
+                attr = f' data-label="{e(label)}"' if i > 0 and label else ""
+                out.append(f"<td{attr}>{c}</td>")
+            return "<tr>" + "".join(out) + "</tr>"
+        table = re.sub(r"<tr><td>.*?</tr>", row, table, flags=re.S)
+        return table.replace('<div class="table-wrap">', '<div class="table-wrap stack">', 1)
+    return re.sub(r'<div class="table-wrap"><table class="compare">.*?</table></div>', fix, body_html, flags=re.S)
+
 def guide_page(lang, slug, words_out):
     u = UI[lang]
     meta, md = load_md(lang, slug)
     body_html, faqs, src, count = parse(md)
+    if slug in STACK_TABLE_GUIDES:
+        body_html = stack_tables(body_html)
     words_out.append((lang, slug, count))
     path = loc(lang, f"/guides/{slug}/")
     def alt(l, slug=slug):
@@ -3167,8 +3230,8 @@ def guide_page(lang, slug, words_out):
 {faq_html}
 {sources_html}
 {related_pages_html(lang, "guide", slug)}
-{lead_card(lang)}
-{consult_card(lang)}
+{company_country_card(lang) if slug in WORK_GUIDES else lead_card(lang)}
+{"" if slug in WORK_GUIDES else consult_card(lang)}
 {ad("guide-bottom")}
 {partners_block(lang, "guides", slug)}{telegram_card(lang)}
 {news_block(lang)}</article></main>'''
