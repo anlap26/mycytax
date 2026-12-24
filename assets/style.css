@@ -82,6 +82,9 @@ table.out th{text-align:left;font-weight:600;padding:8px 8px 8px 0;vertical-alig
 table.out td{text-align:right;font-variant-numeric:tabular-nums;padding:8px 0;white-space:nowrap}
 table.out td.note{white-space:normal;text-align:left;font-weight:400}
 table.out tr{border-bottom:1px solid var(--line)}
+/* Company or self-employed results on phones: the long "Year used" value may wrap, and below 480 px the columns get fixed shares so both fit, and the closing note spans the full width. Scoped to this calculator only. */
+@media(max-width:480px){#calc[data-calc="company"] table.out{table-layout:fixed}#calc[data-calc="company"] table.out th:first-child{width:56%}#calc[data-calc="company"] table.out td{white-space:normal}
+#calc[data-calc="company"] table.out th:empty{display:none}#calc[data-calc="company"] table.out td.note{display:block}}
 .result{margin-top:16px;background:#fff;border-radius:16px;padding:8px 16px 16px;border:1px solid var(--line);max-width:720px}
 .fine{color:var(--muted);font-size:13px}
 .adslot{border:1px dashed #c9bfb0;border-radius:12px;min-height:90px;margin:16px 0;display:flex;align-items:center;justify-content:center;color:#8a8174;font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:transparent}
