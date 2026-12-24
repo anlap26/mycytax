@@ -2,8 +2,10 @@
 """2026 company versus self-employed figures, including Social Insurance and GESY.
 
 Rates and weekly amounts are the official 2026 figures cited on the calculator page.
-Income tax is still charged on the profit with no deduction for contributions,
-because a 2026 individual-return completion guide was not published when this was written.
+Income tax on the self-employed profit is charged after deducting Social Insurance
+and GESY, capped together at one fifth of the profit (Income Tax Law art. 14;
+Tax Department TD59_2026 and the 2025 individual-return guide). The HRDA levy is
+not deducted, because the official pages checked do not say it is deductible.
 """
 from decimal import Decimal, ROUND_HALF_UP
 
@@ -160,7 +162,9 @@ def compare(profit, category="16", domiciled=False, typed_weekly=None, accept_lo
     hrda = money(annual_ins * HRDA_RATE)
     gesy_base = min(GESY_CAP, max(profit, annual_ins))
     gesy_se = money(gesy_base * GESY_SE)
-    tax = income_tax(profit)
+    deduction = money(min(si + gesy_se, profit / 5)) if profit > 0 else Decimal("0.00")
+    taxable = money(max(Decimal("0"), profit - deduction))
+    tax = income_tax(taxable)
     se_total = money(tax + si + hrda + gesy_se)
     cit = money(profit * CIT)
     dividend = money(profit - cit)
@@ -173,6 +177,8 @@ def compare(profit, category="16", domiciled=False, typed_weekly=None, accept_lo
         "si": si,
         "hrda": hrda,
         "gesy_se": gesy_se,
+        "deduction": deduction,
+        "taxable": taxable,
         "tax": tax,
         "se_total": se_total,
         "cit": cit,
