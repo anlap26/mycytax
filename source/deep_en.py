@@ -22,10 +22,10 @@ DEEP = {
  "who": "Anyone employed in Cyprus who wants to know what a gross salary leaves after deductions: a new arrival comparing job offers, an employee checking a payslip, or an employer pricing a hire. It assumes an ordinary employee on a payroll with 12 or 13 salaries a year. It does not cover the self-employed, who pay Social Insurance on a different base, or directors paid mainly in dividends.",
  "ex": [
   ("A second example: €2,000 a month, 13 salaries", "Gross is €26,000 a year. Social Insurance is 8.8%, €2,288, and GeSY is 2.65%, €689. Together that is €2,977, well under one fifth of gross, so all of it is deducted from income. Taxable income is €23,023. The first €22,000 is at 0%, and the remaining €1,023 is at 20%, so income tax is €204.60. Net pay is €22,818.40 a year, about €1,901.53 for each of 12 months or €1,755.26 over 13 payments. The employer's cost is about €30,004."),
-  ("A third example: €8,000 a month, 12 salaries, above the Social Insurance ceiling", "Gross is €96,000. Social Insurance stops at the ceiling of €68,904 of insurable earnings, so it is €6,063.55, not 8.8% of the whole. GeSY runs to €180,000, so it is the full €2,544. Taxable income is €87,392.45. Tax is €0 on the first €22,000, €2,000 on the next €10,000 at 20%, €2,500 on the next €10,000 at 25%, €9,000 on the next €30,000 at 30%, and €5,387.36 on the last €15,392.45 at 35%, in total €18,887.36. Net pay is €68,505.09 a year, about €5,708.76 a month."),
+  ("A third example: €8,000 a month, 12 salaries, above the Social Insurance ceiling", "Gross is €96,000. In 2026 Social Insurance stops at the ceiling of €68,904 of insurable earnings, so it is €6,063.55, not 8.8% of the whole. GeSY runs to €180,000, so it is the full €2,544. Taxable income is €87,392.45. Tax is €0 on the first €22,000, €2,000 on the next €10,000 at 20%, €2,500 on the next €10,000 at 25%, €9,000 on the next €30,000 at 30%, and €5,387.36 on the last €15,392.45 at 35%, in total €18,887.36. Net pay is €68,505.09 a year, about €5,708.76 a month. In 2027 the ceiling is €73,008, so Social Insurance is €6,424.70, income tax €18,760.96 and net pay €68,270.34 a year, about €5,689.20 a month."),
  ],
  "mistakes": [
-  "Applying Social Insurance to the whole salary. It is capped at €5,742 a month, €68,904 a year, so the percentage falls on high salaries.",
+  "Applying Social Insurance to the whole salary. It is capped at €5,742 a month, €68,904 a year in 2026, and at €6,084 a month, €73,008 a year in 2027, so the percentage falls on high salaries.",
   "Forgetting that the bands apply to taxable income, after Social Insurance and GeSY are deducted, not to gross pay.",
   "Reading the employer's cost as a deduction from your pay. Employer contributions are paid on top of the gross salary and never appear as a line you lose.",
   "Comparing a 13-salary offer with a 12-salary one by the monthly figure alone. Compare the annual net, which this page gives for both.",
@@ -38,7 +38,7 @@ DEEP = {
  ],
  "faq": [
   ("Is a 13th salary taxed at a higher rate in Cyprus?", "There is no separate rate. The 13th salary is added to the year's income, and the same bands apply to the total. That is why the annual net is the right figure to compare."),
-  ("Do I pay Social Insurance on pay above €68,904 a year?", "No. Insurable earnings are capped at €5,742 a month, €68,904 a year, from January 2026. GeSY continues up to €180,000 a year."),
+  ("Do I pay Social Insurance on pay above the ceiling?", "No. Insurable earnings are capped at €5,742 a month, €68,904 a year, from January 2026, and at €6,084 a month, €73,008 a year, from January 2027. GeSY continues up to €180,000 a year."),
   ("Who pays employer contributions?", "The employer pays them on top of your gross salary. For 2026 the page counts Social Insurance 8.8%, GeSY 2.90%, the Social Cohesion Fund 2%, the Redundancy Fund 1.2% and the Human Resource Development levy 0.5%. The holiday fund is not included."),
   ("Are the 2026 tax bands the same for everyone?", "For an employee they are the same: 0% to €22,000, 20% to €32,000, 25% to €42,000, 30% to €72,000 and 35% above. Family deductions and the Article 8(23A) exemption can change the taxable income they apply to."),
  ],

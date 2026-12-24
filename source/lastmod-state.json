@@ -1,11 +1,11 @@
 {
 "/": {
 "d": "2026-12-24",
-"h": "4832d183ce59aeb5"
+"h": "0104fb116b087196"
 },
 "/calculators/": {
 "d": "2026-12-24",
-"h": "57860390f71b0114"
+"h": "5bda3901892c3f4e"
 },
 "/calculators/capital-gains/": {
 "d": "2026-12-06",
@@ -17,11 +17,11 @@
 },
 "/calculators/company-or-self-employed/": {
 "d": "2026-12-24",
-"h": "f53914e93d3879bd"
+"h": "87efc1380a690000"
 },
 "/calculators/compare-countries/": {
 "d": "2026-12-24",
-"h": "e92319b2074295d7"
+"h": "a3436fe0d8fa7e7d"
 },
 "/calculators/mortgage/": {
 "d": "2026-12-06",
@@ -29,11 +29,11 @@
 },
 "/calculators/net-salary/": {
 "d": "2026-12-24",
-"h": "46b763f0209b6dfd"
+"h": "5210f3bd7993e5fc"
 },
 "/calculators/non-dom/": {
 "d": "2026-12-24",
-"h": "1a128bb159579ad8"
+"h": "bdd4b3e33230b2e3"
 },
 "/calculators/purchase-costs/": {
 "d": "2026-12-06",
@@ -41,7 +41,7 @@
 },
 "/calculators/rental-yield/": {
 "d": "2026-12-24",
-"h": "dbe57e7c75254973"
+"h": "8e02c2bca705946a"
 },
 "/calculators/schengen-90-180/": {
 "d": "2026-12-06",
@@ -52,8 +52,8 @@
 "h": "0edc3da4e316159a"
 },
 "/calculators/tax-residency/": {
-"d": "2026-12-06",
-"h": "0d750cb6aa0e7492"
+"d": "2026-12-24",
+"h": "d66fe71f1293a756"
 },
 "/calculators/transfer-fees/": {
 "d": "2026-12-06",
@@ -65,31 +65,31 @@
 },
 "/consultation/": {
 "d": "2026-12-24",
-"h": "a9d096e805b94ecb"
+"h": "af15e05f1ad4a01f"
 },
 "/contact/": {
-"d": "2026-12-06",
-"h": "5cbeaaaa0c42e05d"
+"d": "2026-12-24",
+"h": "f4199e04c0322afc"
 },
 "/el/": {
 "d": "2026-12-24",
-"h": "5e2195ebdd38ed0a"
+"h": "9139a1f21cd5b214"
 },
 "/el/calculators/": {
 "d": "2026-12-24",
-"h": "f12d88b8278ed84a"
+"h": "43ecc60f244a9e42"
 },
 "/el/calculators/capital-gains/": {
 "d": "2026-12-24",
 "h": "50cd240b5419000b"
 },
 "/el/calculators/citizenship-eligibility/": {
-"d": "2026-12-06",
-"h": "7cd4d11abd30fd59"
+"d": "2026-12-24",
+"h": "6a5f32ae3185ce9a"
 },
 "/el/calculators/company-or-self-employed/": {
 "d": "2026-12-24",
-"h": "93577266179c6e47"
+"h": "b80bdf93dea17c23"
 },
 "/el/calculators/compare-countries/": {
 "d": "2026-12-24",
@@ -101,19 +101,19 @@
 },
 "/el/calculators/net-salary/": {
 "d": "2026-12-24",
-"h": "9e18c95421b3f45c"
+"h": "6d2bcd1d04328085"
 },
 "/el/calculators/non-dom/": {
 "d": "2026-12-24",
-"h": "16862e6ad63621af"
+"h": "303bce8f7e686783"
 },
 "/el/calculators/purchase-costs/": {
-"d": "2026-12-06",
-"h": "66b64659c744f2de"
+"d": "2026-12-24",
+"h": "56e231353c83be4c"
 },
 "/el/calculators/rental-yield/": {
 "d": "2026-12-24",
-"h": "06c1420c7ed3097f"
+"h": "ca9d870803c43442"
 },
 "/el/calculators/schengen-90-180/": {
 "d": "2026-12-06",
@@ -124,12 +124,12 @@
 "h": "2fbca03b0bc98f93"
 },
 "/el/calculators/tax-residency/": {
-"d": "2026-12-06",
-"h": "bc483a60efdec9fa"
+"d": "2026-12-24",
+"h": "8ddb810d3f0af9ef"
 },
 "/el/calculators/transfer-fees/": {
-"d": "2026-12-06",
-"h": "0afed2c3dd2e5a5a"
+"d": "2026-12-24",
+"h": "3708221efc77c1c0"
 },
 "/el/calculators/vat/": {
 "d": "2026-12-06",
@@ -137,63 +137,63 @@
 },
 "/el/consultation/": {
 "d": "2026-12-24",
-"h": "93d8b764b2e05553"
+"h": "eb11a3363eac8f55"
 },
 "/el/contact/": {
-"d": "2026-12-06",
-"h": "fb5d10dd328ce7ae"
+"d": "2026-12-24",
+"h": "fd7c410f3ebf1f4b"
 },
 "/el/embed/": {
 "d": "2026-12-24",
-"h": "d2afcd26cdb3a6ab"
+"h": "8ddf07fbac8443b1"
 },
 "/el/faq/": {
-"d": "2026-12-07",
-"h": "fb0114b98165ba0b"
+"d": "2026-12-24",
+"h": "16389928b905ce14"
 },
 "/el/guides/": {
 "d": "2026-12-07",
 "h": "20c839e4d7e35320"
 },
 "/el/property-consultation/": {
-"d": "2026-12-06",
-"h": "10350560298d29d4"
+"d": "2026-12-24",
+"h": "32b9a6f9aae52e79"
 },
 "/el/real-estate/": {
 "d": "2026-12-24",
-"h": "c1ee2707dc01578d"
+"h": "1cd54a7f3ee8945c"
 },
 "/el/services/": {
-"d": "2026-12-06",
-"h": "e2a9bfff45db0461"
+"d": "2026-12-24",
+"h": "2cf1ae5a0324615f"
 },
 "/embed/": {
 "d": "2026-12-24",
-"h": "0ddaae36b320425a"
+"h": "43af9f5eaa95980a"
 },
 "/faq/": {
-"d": "2026-12-07",
-"h": "79bdb3566b22ba97"
+"d": "2026-12-24",
+"h": "d28b8ed49c110113"
 },
 "/guides/": {
 "d": "2026-12-07",
 "h": "d3121891b32f3086"
 },
 "/property-consultation/": {
-"d": "2026-12-06",
-"h": "b737c5df2fad8c35"
+"d": "2026-12-24",
+"h": "0cd5e6718dbad940"
 },
 "/real-estate/": {
 "d": "2026-12-24",
-"h": "90d2c14c84873409"
+"h": "27cd48d3423b952f"
 },
 "/ru/": {
 "d": "2026-12-24",
-"h": "059eeb9455577db6"
+"h": "75108f7af811daaa"
 },
 "/ru/calculators/": {
 "d": "2026-12-24",
-"h": "b7e6fdec8323dbbe"
+"h": "34e9f2994b2bba89"
 },
 "/ru/calculators/capital-gains/": {
 "d": "2026-12-06",
@@ -201,15 +201,15 @@
 },
 "/ru/calculators/citizenship-eligibility/": {
 "d": "2026-12-24",
-"h": "16d404e39ec0db8c"
+"h": "94bce49de4f366cc"
 },
 "/ru/calculators/company-or-self-employed/": {
 "d": "2026-12-24",
-"h": "70e14e2ad3c4635f"
+"h": "ffb647a8dcf601e6"
 },
 "/ru/calculators/compare-countries/": {
-"d": "2026-12-06",
-"h": "1951ade1cea7022f"
+"d": "2026-12-24",
+"h": "6619bc825d8bbf14"
 },
 "/ru/calculators/mortgage/": {
 "d": "2026-12-06",
@@ -217,31 +217,31 @@
 },
 "/ru/calculators/net-salary/": {
 "d": "2026-12-24",
-"h": "198e27cc490a477a"
+"h": "a8136cf6c2e3ca53"
 },
 "/ru/calculators/non-dom/": {
 "d": "2026-12-24",
 "h": "1816c1bbfa4a8da0"
 },
 "/ru/calculators/purchase-costs/": {
-"d": "2026-12-06",
-"h": "a6cef12634458a7c"
+"d": "2026-12-24",
+"h": "5a0fdc6317cb88c6"
 },
 "/ru/calculators/rental-yield/": {
 "d": "2026-12-24",
-"h": "75d56f344cb85361"
+"h": "94e482e650860320"
 },
 "/ru/calculators/schengen-90-180/": {
 "d": "2026-12-06",
 "h": "d507a93d98e59b95"
 },
 "/ru/calculators/stamp-duty/": {
-"d": "2026-12-06",
-"h": "16cb4e725fad03f0"
+"d": "2026-12-24",
+"h": "f5aa31c3986078a3"
 },
 "/ru/calculators/tax-residency/": {
-"d": "2026-12-06",
-"h": "62fa73867a8941f8"
+"d": "2026-12-24",
+"h": "6f98e07b9f59b8f7"
 },
 "/ru/calculators/transfer-fees/": {
 "d": "2026-12-06",
@@ -253,38 +253,38 @@
 },
 "/ru/consultation/": {
 "d": "2026-12-24",
-"h": "853eb70f94ce1752"
+"h": "fcd88cfa863607bb"
 },
 "/ru/contact/": {
-"d": "2026-12-06",
-"h": "20a79bdfd991f2ae"
+"d": "2026-12-24",
+"h": "699b1a92b68122fd"
 },
 "/ru/embed/": {
 "d": "2026-12-24",
-"h": "69600737c17e4ac6"
+"h": "61f93a13a6573e43"
 },
 "/ru/faq/": {
-"d": "2026-12-07",
-"h": "23457d4af97b3874"
+"d": "2026-12-24",
+"h": "0a29ebff1d38ca59"
 },
 "/ru/guides/": {
 "d": "2026-12-07",
 "h": "6a83ca8ad386c915"
 },
 "/ru/property-consultation/": {
-"d": "2026-12-06",
-"h": "2067ab73c877ebbc"
+"d": "2026-12-24",
+"h": "4a008cd78609d76c"
 },
 "/ru/real-estate/": {
 "d": "2026-12-24",
-"h": "64f315453bf91d96"
+"h": "b736c25b460ae0ff"
 },
 "/ru/services/": {
-"d": "2026-12-06",
-"h": "2ae22af8cfa2c857"
+"d": "2026-12-24",
+"h": "18d53040b20090a9"
 },
 "/services/": {
-"d": "2026-12-06",
-"h": "249627323a197cc5"
+"d": "2026-12-24",
+"h": "821d229c999edd2e"
 }
 }
