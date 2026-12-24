@@ -5,6 +5,72 @@ import unittest
 import build
 
 
+# Three developer listings were removed from the site on 24 December 2026.
+# These copies keep testing how a published listing is shown; they are not on the site.
+REMOVED_LISTINGS = [{'id': 'sample-villa-a',
+  'published': True,
+  'title': {'en': 'Sample listing', 'ru': 'Пример объявления', 'el': 'Δείγμα αγγελίας'},
+  'type': 'villa',
+  'city': 'Paphos',
+  'area': 'Chloraka',
+  'price_eur': 955600,
+  'price_from': False,
+  'bedrooms': 3,
+  'area_m2': 209.5,
+  'status': 'available',
+  'description': {'en': 'Sample description +VAT.', 'ru': 'Пример описания без НДС.', 'el': 'Δείγμα περιγραφής πλέον ΦΠΑ.'},
+  'photos': ['images/properties/sample-villa-a/01.jpg',
+             'images/properties/sample-villa-a/01.jpg',
+             'images/properties/sample-villa-a/01.jpg',
+             'images/properties/sample-villa-a/01.jpg',
+             'images/properties/sample-villa-a/01.jpg',
+             'images/properties/sample-villa-a/01.jpg']},
+ {'id': 'sample-villa-b',
+  'published': True,
+  'title': {'en': 'Sample listing', 'ru': 'Пример объявления', 'el': 'Δείγμα αγγελίας'},
+  'type': 'villa',
+  'city': 'Paphos',
+  'area': 'Tala',
+  'price_eur': None,
+  'price_from': False,
+  'bedrooms': 6,
+  'area_m2': 286,
+  'status': 'available',
+  'description': {'en': 'Sample description +VAT.', 'ru': 'Пример описания без НДС.', 'el': 'Δείγμα περιγραφής πλέον ΦΠΑ.'},
+  'photos': ['images/properties/sample-villa-b/01.jpg',
+             'images/properties/sample-villa-b/01.jpg',
+             'images/properties/sample-villa-b/01.jpg',
+             'images/properties/sample-villa-b/01.jpg',
+             'images/properties/sample-villa-b/01.jpg',
+             'images/properties/sample-villa-b/01.jpg']},
+ {'id': 'sample-project-c',
+  'published': True,
+  'title': {'en': 'Sample listing', 'ru': 'Пример объявления', 'el': 'Δείγμα αγγελίας'},
+  'type': 'project',
+  'city': 'Paphos',
+  'area': 'Geroskipou',
+  'price_eur': 715000,
+  'price_from': True,
+  'bedrooms': 3,
+  'area_m2': 148,
+  'status': 'available',
+  'description': {'en': 'Sample description +VAT.', 'ru': 'Пример описания без НДС.', 'el': 'Δείγμα περιγραφής πλέον ΦΠΑ.'},
+  'photos': ['images/properties/sample-project-c/01.jpg',
+             'images/properties/sample-project-c/01.jpg',
+             'images/properties/sample-project-c/01.jpg',
+             'images/properties/sample-project-c/01.jpg',
+             'images/properties/sample-project-c/01.jpg',
+             'images/properties/sample-project-c/01.jpg']}]
+REMOVED_IDS = ("bellissimo", "olivia", "the-city-home-2")
+
+
+SAMPLE_IDS = {"bellissimo": "sample-villa-a", "olivia": "sample-villa-b", "the-city-home-2": "sample-project-c"}
+
+
+def removed(ident):
+    return next(row for row in REMOVED_LISTINGS if row["id"] == SAMPLE_IDS[ident])
+
+
 class RealEstateTests(unittest.TestCase):
     def test_navigation_and_section_list_the_property_guides(self):
         for lang, name in (("en", "Real Estate"), ("ru", "Недвижимость"), ("el", "Ακίνητα")):
@@ -14,16 +80,19 @@ class RealEstateTests(unittest.TestCase):
             page = build.real_estate_page(lang)
             self.assertIn(name, page)
             self.assertNotIn("example-limassol-apartment", page)
-            self.assertIn("/real-estate/bellissimo/", page)
-            self.assertIn("/real-estate/olivia/", page)
-            self.assertIn("/real-estate/the-city-home-2/", page)
+            for ident in REMOVED_IDS:
+                self.assertNotIn(f"/real-estate/{ident}/", page)
+            self.assertIn(build.PROPERTY_LABELS[lang]["empty"], page)
             self.assertIn("water-tariff-proposal", page)
             self.assertIn(build.href(build.loc(lang, "/calculators/vat/")), page)
             self.assertIn(build.href(build.loc(lang, "/calculators/transfer-fees/")), page)
 
     def test_sample_listing_is_hidden_and_a_published_one_links_the_price(self):
         published = [row["id"] for row in build.published_listings()]
-        self.assertEqual(published, ["bellissimo", "olivia", "the-city-home-2"])
+        self.assertEqual(published, [])
+        ids = [row["id"] for row in build.PROPERTIES]
+        for ident in REMOVED_IDS:
+            self.assertNotIn(ident, ids)
         xml = build.sitemap()
         self.assertIn("https://mycytax.com/real-estate/", xml)
         self.assertIn("https://mycytax.com/ru/real-estate/", xml)
@@ -34,7 +103,7 @@ class RealEstateTests(unittest.TestCase):
             self.assertNotIn(f"https://mycytax.com/real-estate/{ident}/", xml)
             self.assertNotIn(f"https://mycytax.com/ru/real-estate/{ident}/", xml)
             self.assertNotIn(f"https://mycytax.com/el/real-estate/{ident}/", xml)
-        olivia = build.listing_detail("en", next(row for row in build.PROPERTIES if row["id"] == "olivia"))
+        olivia = build.listing_detail("en", removed("olivia"))
         self.assertIn("Price on request", olivia)
         self.assertNotIn("?value=", olivia)
         self.assertNotIn("?price=", olivia)
@@ -81,7 +150,12 @@ class RealEstateTests(unittest.TestCase):
             self.assertIn('name="robots" content="noindex,follow"', thanks)
             self.assertIn(build.LISTING_LEAD[lang]["thanks_d"], thanks)
             self.assertNotIn("/real-estate/thanks/", section)
-            for item in build.published_listings():
+            sample = dict(build.PROPERTIES[0])
+            sample["published"] = True
+            sample["photos"] = []
+            shown = build.published_listings() or [sample]
+            section_rows = build.published_listings()
+            for item in shown:
                 page = build.listing_detail(lang, item)
                 title = item["title"][lang]
                 detail = build.href(build.loc(lang, f"/real-estate/{item['id']}/"))
@@ -90,11 +164,12 @@ class RealEstateTests(unittest.TestCase):
                 self.assertLess(page.index("<h1>"), top)
                 self.assertLess(top, page.index('class="gallery"') if 'class="gallery"' in page else form_at)
                 self.assertIn(f'<a class="request" href="#listing-lead">{label}</a>', page)
-                self.assertIn(f'<a class="request" href="{detail}#listing-lead">{label}</a>', section)
-                self.assertLess(
-                    section.index(f'href="{detail}#listing-lead"'),
-                    section.index(item["description"][lang][:80]),
-                )
+                if section_rows:
+                    self.assertIn(f'<a class="request" href="{detail}#listing-lead">{label}</a>', section)
+                    self.assertLess(
+                        section.index(f'href="{detail}#listing-lead"'),
+                        section.index(item["description"][lang][:80]),
+                    )
                 form = page[form_at:page.index("</form>", form_at)]
                 self.assertIn(f'action="https://formsubmit.co/{build.LEADS_EMAIL}"', form)
                 self.assertIn('method="POST"', form)
@@ -133,12 +208,10 @@ class CatalogueCardTests(unittest.TestCase):
             "el": ("€955.600 πλέον ΦΠΑ", "Από €715.000 πλέον ΦΠΑ", "Τιμή κατόπιν αιτήματος", "209.5 τ.μ.", "286 τ.μ.", "148 τ.μ."),
         }
         for lang, bits in expected.items():
-            page = build.real_estate_page(lang)
+            page = build.listings_block(lang, REMOVED_LISTINGS)
             for bit in bits:
                 self.assertIn(bit, page)
-            bellissimo = build.listing_detail(
-                lang, next(row for row in build.PROPERTIES if row["id"] == "bellissimo"),
-            )
+            bellissimo = build.listing_detail(lang, removed("bellissimo"))
             self.assertIn(bits[0], bellissimo)
         sample = dict(build.PROPERTIES[0])
         sample["published"] = True
@@ -172,9 +245,7 @@ class CatalogueCardTests(unittest.TestCase):
             self.assertNotIn("+ VAT", notes)
             self.assertNotIn("πλέον ΦΠΑ", notes)
             self.assertNotIn("без НДС", notes)
-            detail = build.listing_detail(
-                lang, next(row for row in build.PROPERTIES if row["id"] == "bellissimo"),
-            )
+            detail = build.listing_detail(lang, removed("bellissimo"))
             self.assertNotIn(heading, detail)
         en = build.real_estate_page("en")
         notes = en[en.index("Notes on other new projects"):en.index('class="sec">Guides')]
