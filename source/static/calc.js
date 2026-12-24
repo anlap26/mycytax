@@ -137,11 +137,21 @@
       profit: "Profit before this comparison (EUR)",
       shNon: "The shareholder is not domiciled",
       shDom: "The shareholder is domiciled, and the dividend is out of 2026 profits",
+      seCat: "Self-employed occupational category (Social Insurance Services, 2026)",
+      seWeekly: "Weekly insurable earnings accepted by Social Insurance Services (EUR). Leave blank to use the category minimum.",
+      seLower: "Social Insurance Services accepted actual earnings below the category minimum",
       cit: "Corporate tax at 15%",
       afterCit: "Paid out as a dividend after that corporate tax",
-      coTotal: "Company route",
-      seTax: "Self-employed route, income tax only",
-      notSi: "Social insurance, GHS and expenses are not in either figure.",
+      coGesy: "GESY on the dividend at 2.65% (income earner)",
+      coSi: "Social Insurance on the dividend",
+      coTotal: "Company route: tax, defence contribution and GESY",
+      seIns: "Self-employed weekly insurable earnings used",
+      seSi: "Self-employed Social Insurance at 16.6%",
+      seHrda: "Self-employed Human Resource Development levy at 0.5%",
+      seGesy: "Self-employed GESY at 4%",
+      seTax: "Self-employed income tax on the profit, with no deduction for contributions",
+      seTotal: "Self-employed route: income tax, Social Insurance, HRDA and GESY",
+      notSi: "The company line assumes the whole after-tax profit is paid as a dividend and that no salary is drawn. A salary would add employee and employer contributions. Income tax is not reduced by Social Insurance or GESY here, because a 2026 individual-return guide was not published when this page was checked. Expenses are not included.",
       resale: "Resale: no VAT, transfer fees apply",
       newbuild: "New build: VAT is charged, so transfer fees are nil",
       vatPart: "VAT",
@@ -163,7 +173,8 @@
       grCo: "Greece corporate tax at 22%",
       uaeCo: "UAE corporate tax",
       compareNote: "Malta’s 2026 personal bands and the Greek personal scale are not calculated. Social insurance is not included.",
-      consult: "Want an exact calculation for your property? Get a free consultation"
+      consult: "Want an exact calculation for your property? Get a free consultation",
+      consultWork: "Need help with self-employment, a company or relocation? Send a request"
     },
     el: {
       value: "Αποδεκτή αξία (EUR)",
@@ -239,11 +250,21 @@
       profit: "Κέρδος πριν από αυτή τη σύγκριση (EUR)",
       shNon: "Ο μέτοχος δεν έχει κατοικία",
       shDom: "Ο μέτοχος έχει κατοικία, και το μέρισμα είναι από κέρδη του 2026",
+      seCat: "Επαγγελματική κατηγορία αυτοτελώς εργαζομένου (Υπηρεσίες Κοινωνικών Ασφαλίσεων, 2026)",
+      seWeekly: "Εβδομαδιαίες ασφαλιστέες αποδοχές που δέχθηκαν οι Υπηρεσίες Κοινωνικών Ασφαλίσεων (EUR). Αφήστε κενό για το ελάχιστο της κατηγορίας.",
+      seLower: "Οι Υπηρεσίες Κοινωνικών Ασφαλίσεων δέχθηκαν πραγματικές αποδοχές κάτω από το ελάχιστο της κατηγορίας",
       cit: "Εταιρικός φόρος 15%",
       afterCit: "Πληρώνεται ως μέρισμα μετά από αυτόν τον εταιρικό φόρο",
-      coTotal: "Οδός εταιρείας",
-      seTax: "Οδός αυτοαπασχολούμενου, μόνο φόρος εισοδήματος",
-      notSi: "Κοινωνικές ασφαλίσεις, ΓεΣΥ και έξοδα δεν είναι σε κανένα από τα δύο ποσά.",
+      coGesy: "ΓεΣΥ στο μέρισμα 2,65% (εισοδηματίας)",
+      coSi: "Κοινωνικές ασφαλίσεις στο μέρισμα",
+      coTotal: "Οδός εταιρείας: φόρος, εισφορά άμυνας και ΓεΣΥ",
+      seIns: "Εβδομαδιαίες ασφαλιστέες αποδοχές αυτοτελώς εργαζομένου που χρησιμοποιήθηκαν",
+      seSi: "Κοινωνικές ασφαλίσεις αυτοτελώς εργαζομένου 16,6%",
+      seHrda: "Τέλος Αρχής Ανάπτυξης Ανθρώπινου Δυναμικού αυτοτελώς εργαζομένου 0,5%",
+      seGesy: "ΓεΣΥ αυτοτελώς εργαζομένου 4%",
+      seTax: "Φόρος εισοδήματος αυτοτελώς εργαζομένου στο κέρδος, χωρίς έκπτωση εισφορών",
+      seTotal: "Οδός αυτοτελώς εργαζομένου: φόρος εισοδήματος, κοινωνικές ασφαλίσεις, ΑνΑΔ και ΓεΣΥ",
+      notSi: "Η γραμμή της εταιρείας υποθέτει ότι όλο το κέρδος μετά τον φόρο πληρώνεται ως μέρισμα και ότι δεν λαμβάνεται μισθός. Μισθός θα πρόσθετε εισφορές εργοδοτουμένου και εργοδότη. Ο φόρος εισοδήματος εδώ δεν μειώνεται με κοινωνικές ασφαλίσεις ή ΓεΣΥ, γιατί οδηγός συμπλήρωσης δήλωσης για το 2026 δεν είχε δημοσιευθεί όταν ελέγχθηκε η σελίδα. Έξοδα δεν περιλαμβάνονται.",
       resale: "Μεταπώληση: χωρίς ΦΠΑ, ισχύουν τέλη μεταβίβασης",
       newbuild: "Νέα οικοδομή: επιβάλλεται ΦΠΑ, οπότε τα τέλη μεταβίβασης είναι μηδέν",
       vatPart: "ΦΠΑ",
@@ -265,7 +286,8 @@
       grCo: "Εταιρικός φόρος Ελλάδας 22%",
       uaeCo: "Εταιρικός φόρος ΗΑΕ",
       compareNote: "Οι προσωπικές κλίμακες της Μάλτας για το 2026 και η προσωπική κλίμακα της Ελλάδας δεν υπολογίζονται. Οι κοινωνικές ασφαλίσεις δεν περιλαμβάνονται.",
-      consult: "Θέλετε ακριβή υπολογισμό για το ακίνητό σας; Ζητήστε δωρεάν συμβουλή"
+      consult: "Θέλετε ακριβή υπολογισμό για το ακίνητό σας; Ζητήστε δωρεάν συμβουλή",
+      consultWork: "Χρειάζεστε βοήθεια για αυτοεργοδότηση, εταιρεία ή μετεγκατάσταση; Στείλτε αίτημα"
     },
     ru: {
       value: "Принятая стоимость (EUR)",
@@ -341,11 +363,21 @@
       profit: "Прибыль до этого сравнения (EUR)",
       shNon: "У акционера нет домициля",
       shDom: "У акционера есть домициль, и дивиденд из прибыли 2026 года",
+      seCat: "Профессиональная категория самозанятого (Службы социального страхования, 2026)",
+      seWeekly: "Недельный страхуемый доход, принятый Службами социального страхования (EUR). Оставьте пустым, чтобы взять минимум категории.",
+      seLower: "Службы социального страхования приняли фактический доход ниже минимума категории",
       cit: "Корпоративный налог 15%",
       afterCit: "Выплачивается дивидендом после этого корпоративного налога",
-      coTotal: "Путь компании",
-      seTax: "Путь самозанятого, только подоходный налог",
-      notSi: "Социальное страхование, ГЕСИ и расходы ни в одну цифру не входят.",
+      coGesy: "ГЕСИ с дивиденда 2,65% (лицо с доходом)",
+      coSi: "Социальное страхование с дивиденда",
+      coTotal: "Путь компании: налог, взнос на оборону и ГЕСИ",
+      seIns: "Использованный недельный страхуемый доход самозанятого",
+      seSi: "Социальное страхование самозанятого 16,6%",
+      seHrda: "Сбор Управления развития человеческих ресурсов самозанятого 0,5%",
+      seGesy: "ГЕСИ самозанятого 4%",
+      seTax: "Подоходный налог самозанятого с прибыли, без вычета взносов",
+      seTotal: "Путь самозанятого: подоходный налог, соцстрахование, HRDA и ГЕСИ",
+      notSi: "Строка компании предполагает, что вся прибыль после налога выплачена дивидендом и зарплата не снимается. Зарплата добавила бы взносы работника и работодателя. Подоходный налог здесь не уменьшается на соцстрахование и ГЕСИ, потому что руководство по декларации за 2026 год на момент проверки страницы не было опубликовано. Расходы не включены.",
       resale: "Вторичная продажа: без НДС, сборы за переход есть",
       newbuild: "Новостройка: НДС взимается, поэтому сборы за переход равны нулю",
       vatPart: "НДС",
@@ -367,7 +399,8 @@
       grCo: "Корпоративный налог Греции 22%",
       uaeCo: "Корпоративный налог ОАЭ",
       compareNote: "Личные шкалы Мальты на 2026 год и личная шкала Греции не считаются. Социальное страхование не включено.",
-      consult: "Нужен точный расчёт по вашему объекту? Получите бесплатную консультацию"
+      consult: "Нужен точный расчёт по вашему объекту? Получите бесплатную консультацию",
+      consultWork: "Нужна помощь с самозанятостью, компанией или переездом? Отправьте запрос"
     }
   }[lang];
   var TX = {
@@ -566,9 +599,41 @@
   function radio(name, id, label, on) {
     return '<label class="chk"><input type="radio" name="' + name + '" id="' + id + '"' + (on ? " checked" : "") + '><span>' + label + "</span></label>";
   }
+  var SE_CATS = [
+    ["1a", 485.67, {en:"1a. Medical doctors, pharmacists, health professionals, up to 10 years", ru:"1a. Врачи, фармацевты, медработники, до 10 лет", el:"1α. Ιατροί, φαρμακοποιοί, επαγγελματίες υγείας, έως 10 έτη"}],
+    ["1b", 982.38, {en:"1b. The same health professions, more than 10 years", ru:"1b. Те же медицинские профессии, больше 10 лет", el:"1β. Τα ίδια επαγγέλματα υγείας, πάνω από 10 έτη"}],
+    ["2a", 485.67, {en:"2a. Accountants, economists, lawyers and other professionals, up to 10 years", ru:"2a. Бухгалтеры, экономисты, юристы и другие специалисты, до 10 лет", el:"2α. Λογιστές, οικονομολόγοι, δικηγόροι και άλλοι επαγγελματίες, έως 10 έτη"}],
+    ["2b", 982.38, {en:"2b. The same professions, more than 10 years", ru:"2b. Те же профессии, больше 10 лет", el:"2β. Τα ίδια επαγγέλματα, πάνω από 10 έτη"}],
+    ["3", 982.38, {en:"3. Directors (entrepreneurs), estate agents, wholesalers", ru:"3. Директора (предприниматели), агенты недвижимости, оптовики", el:"3. Διευθυντές (επιχειρηματίες), κτηματομεσίτες, χονδρέμποροι"}],
+    ["4a", 474.63, {en:"4a. Teaching professionals, up to 10 years", ru:"4a. Преподаватели, до 10 лет", el:"4α. Εκπαιδευτικοί, έως 10 έτη"}],
+    ["4b", 949.27, {en:"4b. Teaching professionals, more than 10 years", ru:"4b. Преподаватели, больше 10 лет", el:"4β. Εκπαιδευτικοί, πάνω από 10 έτη"}],
+    ["5", 596.05, {en:"5. Builders and construction trades", ru:"5. Строители и строительные профессии", el:"5. Κτίστες και οικοδομικά επαγγέλματα"}],
+    ["6", 331.14, {en:"6. Farmers, livestock, fishermen and related", ru:"6. Фермеры, животноводы, рыбаки и близкие занятия", el:"6. Γεωργοί, κτηνοτρόφοι, αλιείς και συναφή"}],
+    ["7", 474.63, {en:"7. Drivers, excavator operators and related", ru:"7. Водители, экскаваторщики и близкие занятия", el:"7. Οδηγοί, χειριστές εκσκαφέων και συναφή"}],
+    ["8", 474.63, {en:"8. Technicians and machine operators outside construction", ru:"8. Техники и операторы машин вне строительства", el:"8. Τεχνικοί και χειριστές μηχανών εκτός οικοδομής"}],
+    ["9", 474.63, {en:"9. Clerks, typists, cashiers, secretaries", ru:"9. Клерки, машинистки, кассиры, секретари", el:"9. Γραφείς, δακτυλογράφοι, ταμίες, γραμματείς"}],
+    ["10", 474.63, {en:"10. Workers not classified elsewhere", ru:"10. Рабочие, не отнесённые к другим категориям", el:"10. Εργάτες που δεν κατατάσσονται αλλού"}],
+    ["11", 452.56, {en:"11. Shop owners, hairdressers, beauticians", ru:"11. Владельцы магазинов, парикмахеры, косметологи", el:"11. Καταστηματάρχες, κομμωτές, αισθητικοί"}],
+    ["12", 364.25, {en:"12. Butchers, bakers, pastry-cooks and related food trades", ru:"12. Мясники, пекари, кондитеры и близкие пищевые профессии", el:"12. Κρεοπώλες, αρτοποιοί, ζαχαροπλάστες και συναφή"}],
+    ["13", 331.14, {en:"13. Street vendors, salespersons and the other trades listed in category 13", ru:"13. Уличные торговцы, продавцы и другие занятия категории 13", el:"13. Πλανόδιοι, πωλητές και τα λοιπά επαγγέλματα της κατηγορίας 13"}],
+    ["14", 452.56, {en:"14. Cleaners, messengers, porters, cleaning-shop owners", ru:"14. Уборщики, курьеры, носильщики, владельцы химчисток", el:"14. Καθαριστές, αγγελιαφόροι, αχθοφόροι, ιδιοκτήτες καθαριστηρίων"}],
+    ["15", 485.67, {en:"15. Draughtspersons, computer operators, agents, musicians and related", ru:"15. Чертёжники, операторы компьютеров, агенты, музыканты и близкие занятия", el:"15. Σχεδιαστές, χειριστές υπολογιστών, πράκτορες, μουσικοί και συναφή"}],
+    ["16", 485.67, {en:"16. Persons not classified in any other occupational category", ru:"16. Лица, не отнесённые ни к одной другой категории", el:"16. Πρόσωπα που δεν κατατάσσονται σε άλλη επαγγελματική κατηγορία"}]
+  ];
+  function seSelect() {
+    return '<label class="fld" for="seCat"><span>' + T.seCat + '</span><select id="seCat">' +
+      SE_CATS.map(function (c) {
+        return '<option value="' + c[0] + '"' + (c[0] === "16" ? " selected" : "") + ">" + c[2][lang] + " — €" + c[1].toFixed(2) + "</option>";
+      }).join("") + "</select></label>";
+  }
+  function seWeeklyMin(key) {
+    for (var i = 0; i < SE_CATS.length; i++) if (SE_CATS[i][0] === key) return SE_CATS[i][1];
+    return 485.67;
+  }
   function rows(list) {
     return '<table class="out"><tbody>' + list.map(function (r) {
-      return "<tr><th>" + r[0] + "</th><td>" + r[1] + "</td></tr>";
+      var note = !r[0];
+      return "<tr><th>" + r[0] + "</th><td" + (note ? ' class="note"' : "") + ">" + r[1] + "</td></tr>";
     }).join("") + "</tbody></table>";
   }
   function transferScale(v) {
@@ -774,7 +839,8 @@
     },
     company: function () {
       return field("profit", T.profit, "80000") +
-        radio("shareholder", "shNon", T.shNon, true) + radio("shareholder", "shDom", T.shDom, false);
+        radio("shareholder", "shNon", T.shNon, true) + radio("shareholder", "shDom", T.shDom, false) +
+        seSelect() + field("seWeekly", T.seWeekly, "") + check("seLower", T.seLower, false);
     },
     purchase: function () {
       return field("price", T.price, qnum(["price", "value"]) || "300000") + field("area", T.area, qnum(["area"]) || "120", "0.1") +
@@ -899,11 +965,32 @@
       var cit = profit * 0.15;
       var left = Math.max(0, profit - cit);
       var sdc = document.getElementById("shDom").checked ? left * 0.05 : 0;
+      var gesyDiv = Math.min(left, 180000) * 0.0265;
+      var cat = document.getElementById("seCat").value;
+      var minW = seWeeklyMin(cat);
+      var typedW = num("seWeekly");
+      var weekly = typedW > 0 ? typedW : minW;
+      if (typedW > 0 && typedW < minW && !document.getElementById("seLower").checked) weekly = minW;
+      if (weekly > 1325) weekly = 1325;
+      var annualIns = weekly * 52;
+      var siSe = Math.round(annualIns * 0.166 * 100) / 100;
+      var hrdaSe = Math.round(annualIns * 0.005 * 100) / 100;
+      var gesySe = Math.round(Math.min(180000, Math.max(profit, annualIns)) * 0.04 * 100) / 100;
+      var seTax = incomeTax(profit);
+      var gesyDivRounded = Math.round(gesyDiv * 100) / 100;
+      gesyDiv = gesyDivRounded;
       list.push([T.cit, money(cit)]);
       list.push([T.afterCit, money(left)]);
       list.push([T.sdcDiv, money(sdc)]);
-      list.push([T.coTotal, money(cit + sdc)]);
-      list.push([T.seTax, money(incomeTax(profit))]);
+      list.push([T.coGesy, money(gesyDiv)]);
+      list.push([T.coSi, money(0)]);
+      list.push([T.coTotal, "<strong>" + money(cit + sdc + gesyDiv) + "</strong>"]);
+      list.push([T.seIns, money(weekly)]);
+      list.push([T.seSi, money(siSe)]);
+      list.push([T.seHrda, money(hrdaSe)]);
+      list.push([T.seGesy, money(gesySe)]);
+      list.push([T.seTax, money(seTax)]);
+      list.push([T.seTotal, "<strong>" + money(seTax + siSe + hrdaSe + gesySe) + "</strong>"]);
       list.push(["", T.notSi]);
     } else if (kind === "purchase") {
       var priceP = Math.max(0, num("price"));
@@ -1083,7 +1170,8 @@
       }
     }
     var consult = root.getAttribute("data-consult");
-    var line = consult && kind !== "schengen" ? '<p class="consult"><a href="' + consult + '">' + T.consult + "</a></p>" : "";
+    var consultLabel = root.getAttribute("data-consult-label") === "work" ? T.consultWork : T.consult;
+    var line = consult && kind !== "schengen" ? '<p class="consult"><a href="' + consult + '">' + consultLabel + "</a></p>" : "";
     box.innerHTML = "<h2>" + T.result + "</h2>" + rows(list) + '<p class="fine">' + T.note + "</p>" + line;
   }
 

@@ -80,6 +80,7 @@ button.go:hover,button.send:hover{background:var(--copper)}
 table.out{width:100%;border-collapse:collapse;margin-top:8px}
 table.out th{text-align:left;font-weight:600;padding:8px 8px 8px 0;vertical-align:top}
 table.out td{text-align:right;font-variant-numeric:tabular-nums;padding:8px 0;white-space:nowrap}
+table.out td.note{white-space:normal;text-align:left;font-weight:400}
 table.out tr{border-bottom:1px solid var(--line)}
 .result{margin-top:16px;background:#fff;border-radius:16px;padding:8px 16px 16px;border:1px solid var(--line);max-width:720px}
 .fine{color:var(--muted);font-size:13px}
