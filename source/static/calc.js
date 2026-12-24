@@ -425,10 +425,10 @@
     en: {
       gross: "Gross monthly salary (EUR)", pays: "Salaries per year", pay12: "12 salaries", pay13: "13 salaries (13th salary)",
       ex50: "50% exemption, Article 8(23A): employment income above €55,000 and first employment in Cyprus after being non-resident",
-      grossYear: "Gross pay a year", siEe: "Social Insurance 8.8% (cap €68,904)", gesyEe: "GeSY 2.65%", deduct: "Contributions deducted (max 1/5)",
+      grossYear: "Gross pay a year", siEe: "Social Insurance 8.8% ({year} cap {cap})", salYearLine: "Year used", gesyEe: "GeSY 2.65%", deduct: "Contributions deducted (max 1/5)",
       exempt50: "50% exemption", taxable: "Taxable income", itaxY: "Income tax a year", netY: "Net pay a year", netM: "Net pay a month (÷ 12)",
       netPer: "Net pay per salary", effRate: "Total deductions, share of gross", employer: "Employer's cost a year (SI 8.8%, GeSY 2.9%, cohesion 2%, redundancy 1.2%, HRDA 0.5%)",
-      salaryNote: "2026 bands from Law 244(I)/2025; the same bands apply to 2027 unless amended. Family deductions of 2026 and the holiday fund are not included.",
+      salaryNote: "{year}: income-tax bands from Law 244(I)/2025, which apply from tax year 2026. The Social Insurance ceiling is €68,904 a year in 2026 and €73,008 a year in 2027 (12 × the official monthly ceiling of €6,084). GeSY keeps its own cap of €180,000 a year. No official 2027 change to the income-tax bands or the GeSY rates and cap was published when this page was checked on 24 December 2026, so the 2026 figures are used for 2027. Family deductions and the holiday fund are not included.",
       year: "Tax year", trips: "Trips abroad (left Cyprus → came back)", left: "Left Cyprus", back: "Came back",
       addTrip: "Add a trip", remove: "Remove", emptyHint: "Leave “Left Cyprus” empty if you were abroad on 1 January, and “Came back” empty if you are still abroad on 31 December.",
       c60a: "(a) I did not stay in any other single country for more than 183 days in total this year",
@@ -443,10 +443,10 @@
     ru: {
       gross: "Зарплата брутто в месяц (EUR)", pays: "Зарплат в году", pay12: "12 зарплат", pay13: "13 зарплат (13-я зарплата)",
       ex50: "Освобождение 50%, статья 8(23A): доход от работы свыше €55 000 и первая работа на Кипре после периода нерезидентства",
-      grossYear: "Брутто за год", siEe: "Соцстрахование 8,8% (потолок €68 904)", gesyEe: "ГЕСИ 2,65%", deduct: "Вычет взносов (не больше 1/5)",
+      grossYear: "Брутто за год", siEe: "Соцстрахование 8,8% (потолок {year} года {cap})", salYearLine: "Год расчёта", gesyEe: "ГЕСИ 2,65%", deduct: "Вычет взносов (не больше 1/5)",
       exempt50: "Освобождение 50%", taxable: "Налогооблагаемый доход", itaxY: "Подоходный налог за год", netY: "На руки за год", netM: "На руки в месяц (÷ 12)",
       netPer: "На руки с одной зарплаты", effRate: "Все удержания, доля от брутто", employer: "Расходы работодателя за год (соцстрах 8,8%, ГЕСИ 2,9%, фонд сплочённости 2%, фонд сокращений 1,2%, HRDA 0,5%)",
-      salaryNote: "Шкала 2026 года по закону 244(I)/2025; в 2027 году та же, если закон не изменят. Семейные вычеты 2026 года и фонд отпусков не учтены.",
+      salaryNote: "{year}: шкала подоходного налога по закону 244(I)/2025, действующая с 2026 налогового года. Потолок соцстрахования — €68 904 в год в 2026 году и €73 008 в год в 2027 году (12 × официальный месячный потолок €6 084). У ГЕСИ свой потолок — €180 000 в год. На 24 декабря 2026 года, когда проверялась страница, официальных изменений на 2027 год в шкале подоходного налога и в ставках и потолке ГЕСИ опубликовано не было, поэтому для 2027 года используются значения 2026 года. Семейные вычеты и фонд отпусков не учтены.",
       year: "Налоговый год", trips: "Поездки за границу (выезд с Кипра → возвращение)", left: "Выезд с Кипра", back: "Возвращение",
       addTrip: "Добавить поездку", remove: "Удалить", emptyHint: "Оставьте «Выезд» пустым, если 1 января вы были за границей, и «Возвращение» пустым, если 31 декабря вы ещё за границей.",
       c60a: "(a) Я не находился(ась) ни в одной другой стране больше 183 дней в сумме за этот год",
@@ -461,10 +461,10 @@
     el: {
       gross: "Μικτός μηνιαίος μισθός (EUR)", pays: "Μισθοί τον χρόνο", pay12: "12 μισθοί", pay13: "13 μισθοί (13ος μισθός)",
       ex50: "Απαλλαγή 50%, άρθρο 8(23A): εισόδημα από εργασία πάνω από €55.000 και πρώτη εργασία στην Κύπρο μετά από περίοδο μη κατοικίας",
-      grossYear: "Μικτά τον χρόνο", siEe: "Κοινωνικές Ασφαλίσεις 8,8% (όριο €68.904)", gesyEe: "ΓεΣΥ 2,65%", deduct: "Έκπτωση εισφορών (έως 1/5)",
+      grossYear: "Μικτά τον χρόνο", siEe: "Κοινωνικές Ασφαλίσεις 8,8% (όριο {year} {cap})", salYearLine: "Έτος υπολογισμού", gesyEe: "ΓεΣΥ 2,65%", deduct: "Έκπτωση εισφορών (έως 1/5)",
       exempt50: "Απαλλαγή 50%", taxable: "Φορολογητέο εισόδημα", itaxY: "Φόρος εισοδήματος τον χρόνο", netY: "Καθαρά τον χρόνο", netM: "Καθαρά τον μήνα (÷ 12)",
       netPer: "Καθαρά ανά μισθό", effRate: "Συνολικές κρατήσεις, ποσοστό του μικτού", employer: "Κόστος εργοδότη τον χρόνο (ΚΑ 8,8%, ΓεΣΥ 2,9%, Συνοχή 2%, Πλεονάζον 1,2%, ΑνΑΔ 0,5%)",
-      salaryNote: "Κλίμακα 2026 από τον Νόμο 244(I)/2025· ίδια και το 2027 αν δεν τροποποιηθεί. Οι οικογενειακές εκπτώσεις του 2026 και το Ταμείο Αδειών δεν περιλαμβάνονται.",
+      salaryNote: "{year}: κλίμακα φόρου εισοδήματος από τον Νόμο 244(I)/2025, που ισχύει από το φορολογικό έτος 2026. Το όριο Κοινωνικών Ασφαλίσεων είναι €68.904 τον χρόνο το 2026 και €73.008 τον χρόνο το 2027 (12 × το επίσημο μηνιαίο όριο των €6.084). Το ΓεΣΥ έχει δικό του όριο €180.000 τον χρόνο. Στις 24 Δεκεμβρίου 2026, όταν ελέγχθηκε η σελίδα, δεν είχε δημοσιευθεί επίσημη αλλαγή για το 2027 στην κλίμακα φόρου εισοδήματος ή στους συντελεστές και το όριο του ΓεΣΥ, γι' αυτό για το 2027 χρησιμοποιούνται τα ποσά του 2026. Οι οικογενειακές εκπτώσεις και το Ταμείο Αδειών δεν περιλαμβάνονται.",
       year: "Φορολογικό έτος", trips: "Ταξίδια στο εξωτερικό (αναχώρηση → επιστροφή)", left: "Αναχώρηση από Κύπρο", back: "Επιστροφή",
       addTrip: "Προσθήκη ταξιδιού", remove: "Αφαίρεση", emptyHint: "Αφήστε κενή την «Αναχώρηση» αν την 1η Ιανουαρίου ήσασταν στο εξωτερικό, και την «Επιστροφή» αν στις 31 Δεκεμβρίου είστε ακόμη έξω.",
       c60a: "(α) Δεν έμεινα σε κανένα άλλο κράτος πάνω από 183 ημέρες συνολικά φέτος",
@@ -653,6 +653,20 @@
     if (!el) return "2026";
     return el.checked ? "2027" : "2026";
   }
+  // Employee Social Insurance ceiling a year: 2026 €68,904 (12 × €5,742); 2027 €73,008 (12 × €6,084,
+  // the monthly ceiling in the Social Insurance Services notice to employers for 2027).
+  var SAL_CAP = {"2026": 68904, "2027": 73008};
+  function salYear() {
+    var el = document.getElementById("salyr2027");
+    if (!el) return "2026";
+    return el.checked ? "2027" : "2026";
+  }
+  function salYearSelect() {
+    var y = cyprusDefaultYear();
+    return '<fieldset class="choices salyear"><legend>' + T.seYear + '</legend>' +
+      radio("salyear", "salyr2026", T.seYear2026, y === "2026") + radio("salyear", "salyr2027", T.seYear2027, y === "2027") +
+      '</fieldset>';
+  }
   function seSelect() {
     var y = cyprusDefaultYear();
     return '<fieldset class="choices seyear"><legend>' + T.seYear + '</legend>' +
@@ -839,7 +853,7 @@
         '<fieldset class="choices"><legend>' + T.sgStays + '</legend><div id="stays"></div><button type="button" class="go" id="addstay">' + T.sgAdd + '</button><p class="fine">' + T.sgHint + "</p></fieldset>";
     },
     salary: function () {
-      return field("gross", T.gross, qnum(["gross", "salary"]) || "3000") +
+      return salYearSelect() + field("gross", T.gross, qnum(["gross", "salary"]) || "3000") +
         '<label class="fld" for="pays"><span>' + T.pays + '</span><select id="pays"><option value="12">' + T.pay12 + '</option><option value="13">' + T.pay13 + "</option></select></label>" +
         check("ex50", T.ex50, false);
     },
@@ -1085,7 +1099,9 @@
     } else if (kind === "salary") {
       var paysN = parseInt(document.getElementById("pays").value, 10) || 12;
       var grossY = Math.max(0, num("gross")) * paysN;
-      var siY = Math.min(grossY, 68904) * 0.088;
+      var salY = salYear();
+      var salCap = SAL_CAP[salY];
+      var siY = Math.min(grossY, salCap) * 0.088;
       var gesyY = Math.min(grossY, 180000) * 0.0265;
       var base = grossY;
       var ex = 0;
@@ -1094,9 +1110,10 @@
       var taxableS = Math.max(0, base - ded);
       var itY = incomeTax(taxableS);
       var netYv = grossY - siY - gesyY - itY;
-      var emp = Math.min(grossY, 68904) * (0.088 + 0.012 + 0.005) + Math.min(grossY, 180000) * 0.029 + grossY * 0.02;
+      var emp = Math.min(grossY, salCap) * (0.088 + 0.012 + 0.005) + Math.min(grossY, 180000) * 0.029 + grossY * 0.02;
       list.push([T.grossYear, money(grossY)]);
-      list.push([T.siEe, money(siY)]);
+      list.push([T.salYearLine, salY]);
+      list.push([T.siEe.replace("{year}", salY).replace("{cap}", money(salCap).replace(/[.,]00$/, "")), money(siY)]);
       list.push([T.gesyEe, money(gesyY)]);
       if (ex > 0) list.push([T.exempt50, money(ex)]);
       list.push([T.deduct, money(ded)]);
@@ -1107,7 +1124,7 @@
       if (paysN !== 12) list.push([T.netPer, money(netYv / paysN)]);
       list.push([T.effRate, grossY > 0 ? ((grossY - netYv) / grossY * 100).toFixed(1).replace(".", lang === "en" ? "." : ",") + "%" : "—"]);
       list.push([T.employer, money(grossY + emp)]);
-      list.push(["", T.salaryNote]);
+      list.push(["", T.salaryNote.replace("{year}", salY)]);
     } else if (kind === "residency") {
       var yr = parseInt(document.getElementById("ryear").value, 10);
       var start = Date.UTC(yr, 0, 1), DAY = 86400000;
@@ -1234,6 +1251,11 @@
   if (kind === "company") {
     document.getElementById("calcform").addEventListener("change", function (e) {
       if (e.target && e.target.name === "seyear") { seRefreshCategories(); run(); }
+    });
+  }
+  if (kind === "salary") {
+    document.getElementById("calcform").addEventListener("change", function (e) {
+      if (e.target && e.target.name === "salyear") run();
     });
   }
   document.getElementById("calcform").addEventListener("submit", function (e) {
