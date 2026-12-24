@@ -149,9 +149,10 @@
       seSi: "Self-employed Social Insurance at 16.6%",
       seHrda: "Self-employed Human Resource Development levy at 0.5%",
       seGesy: "Self-employed GESY at 4%",
-      seTax: "Self-employed income tax on the profit, with no deduction for contributions",
+      seDed: "Social Insurance and GESY deducted before income tax (up to 1/5 of the profit)",
+      seTax: "Self-employed income tax after that deduction",
       seTotal: "Self-employed route: income tax, Social Insurance, HRDA and GESY",
-      notSi: "The company line assumes the whole after-tax profit is paid as a dividend and that no salary is drawn. A salary would add employee and employer contributions. Income tax is not reduced by Social Insurance or GESY here, because a 2026 individual-return guide was not published when this page was checked. Expenses are not included.",
+      notSi: "The company line assumes the whole after-tax profit is paid as a dividend and that no salary is drawn. A salary would add employee and employer contributions. Income tax on the self-employed profit is reduced by Social Insurance and GESY, together up to one fifth of the profit, as the Income Tax Law allows. The 0.5% HRDA levy is not deducted, because the official pages checked do not say a self-employed person can deduct it. Expenses are not included.",
       resale: "Resale: no VAT, transfer fees apply",
       newbuild: "New build: VAT is charged, so transfer fees are nil",
       vatPart: "VAT",
@@ -262,9 +263,10 @@
       seSi: "Κοινωνικές ασφαλίσεις αυτοτελώς εργαζομένου 16,6%",
       seHrda: "Τέλος Αρχής Ανάπτυξης Ανθρώπινου Δυναμικού αυτοτελώς εργαζομένου 0,5%",
       seGesy: "ΓεΣΥ αυτοτελώς εργαζομένου 4%",
-      seTax: "Φόρος εισοδήματος αυτοτελώς εργαζομένου στο κέρδος, χωρίς έκπτωση εισφορών",
+      seDed: "Κοινωνικές Ασφαλίσεις και ΓεΣΥ που εκπίπτουν πριν από τον φόρο εισοδήματος (έως 1/5 του κέρδους)",
+      seTax: "Φόρος εισοδήματος αυτοτελώς εργαζομένου μετά από αυτή την έκπτωση",
       seTotal: "Οδός αυτοτελώς εργαζομένου: φόρος εισοδήματος, κοινωνικές ασφαλίσεις, ΑνΑΔ και ΓεΣΥ",
-      notSi: "Η γραμμή της εταιρείας υποθέτει ότι όλο το κέρδος μετά τον φόρο πληρώνεται ως μέρισμα και ότι δεν λαμβάνεται μισθός. Μισθός θα πρόσθετε εισφορές εργοδοτουμένου και εργοδότη. Ο φόρος εισοδήματος εδώ δεν μειώνεται με κοινωνικές ασφαλίσεις ή ΓεΣΥ, γιατί οδηγός συμπλήρωσης δήλωσης για το 2026 δεν είχε δημοσιευθεί όταν ελέγχθηκε η σελίδα. Έξοδα δεν περιλαμβάνονται.",
+      notSi: "Η γραμμή της εταιρείας υποθέτει ότι όλο το κέρδος μετά τον φόρο πληρώνεται ως μέρισμα και ότι δεν λαμβάνεται μισθός. Μισθός θα πρόσθετε εισφορές εργοδοτουμένου και εργοδότη. Ο φόρος εισοδήματος στο κέρδος του αυτοτελώς εργαζομένου μειώνεται με τις Κοινωνικές Ασφαλίσεις και το ΓεΣΥ, μαζί έως το ένα πέμπτο του κέρδους, όπως επιτρέπει ο περί Φορολογίας του Εισοδήματος Νόμος. Το τέλος ΑνΑΔ 0,5% δεν εκπίπτει, γιατί οι επίσημες σελίδες που ελέγχθηκαν δεν αναφέρουν ότι ο αυτοτελώς εργαζόμενος μπορεί να το εκπέσει. Έξοδα δεν περιλαμβάνονται.",
       resale: "Μεταπώληση: χωρίς ΦΠΑ, ισχύουν τέλη μεταβίβασης",
       newbuild: "Νέα οικοδομή: επιβάλλεται ΦΠΑ, οπότε τα τέλη μεταβίβασης είναι μηδέν",
       vatPart: "ΦΠΑ",
@@ -375,9 +377,10 @@
       seSi: "Социальное страхование самозанятого 16,6%",
       seHrda: "Сбор Управления развития человеческих ресурсов самозанятого 0,5%",
       seGesy: "ГЕСИ самозанятого 4%",
-      seTax: "Подоходный налог самозанятого с прибыли, без вычета взносов",
+      seDed: "Соцстрахование и ГЕСИ, вычитаемые до подоходного налога (не больше 1/5 прибыли)",
+      seTax: "Подоходный налог самозанятого после этого вычета",
       seTotal: "Путь самозанятого: подоходный налог, соцстрахование, HRDA и ГЕСИ",
-      notSi: "Строка компании предполагает, что вся прибыль после налога выплачена дивидендом и зарплата не снимается. Зарплата добавила бы взносы работника и работодателя. Подоходный налог здесь не уменьшается на соцстрахование и ГЕСИ, потому что руководство по декларации за 2026 год на момент проверки страницы не было опубликовано. Расходы не включены.",
+      notSi: "Строка компании предполагает, что вся прибыль после налога выплачена дивидендом и зарплата не снимается. Зарплата добавила бы взносы работника и работодателя. Подоходный налог с прибыли самозанятого уменьшается на соцстрахование и ГЕСИ, вместе не больше одной пятой прибыли, как разрешает закон о подоходном налоге. Сбор HRDA 0,5% не вычитается, потому что на проверенных официальных страницах не сказано, что самозанятый может его вычесть. Расходы не включены.",
       resale: "Вторичная продажа: без НДС, сборы за переход есть",
       newbuild: "Новостройка: НДС взимается, поэтому сборы за переход равны нулю",
       vatPart: "НДС",
@@ -976,7 +979,8 @@
       var siSe = Math.round(annualIns * 0.166 * 100) / 100;
       var hrdaSe = Math.round(annualIns * 0.005 * 100) / 100;
       var gesySe = Math.round(Math.min(180000, Math.max(profit, annualIns)) * 0.04 * 100) / 100;
-      var seTax = incomeTax(profit);
+      var seDed = Math.round(Math.min(siSe + gesySe, profit / 5) * 100) / 100;
+      var seTax = Math.round(incomeTax(Math.max(0, profit - seDed)) * 100 + 1e-6) / 100;
       var gesyDivRounded = Math.round(gesyDiv * 100) / 100;
       gesyDiv = gesyDivRounded;
       list.push([T.cit, money(cit)]);
@@ -989,8 +993,9 @@
       list.push([T.seSi, money(siSe)]);
       list.push([T.seHrda, money(hrdaSe)]);
       list.push([T.seGesy, money(gesySe)]);
+      list.push([T.seDed, money(seDed)]);
       list.push([T.seTax, money(seTax)]);
-      list.push([T.seTotal, "<strong>" + money(seTax + siSe + hrdaSe + gesySe) + "</strong>"]);
+      list.push([T.seTotal, "<strong>" + money(Math.round((seTax + siSe + hrdaSe + gesySe) * 100 + 1e-6) / 100) + "</strong>"]);
       list.push(["", T.notSi]);
     } else if (kind === "purchase") {
       var priceP = Math.max(0, num("price"));
