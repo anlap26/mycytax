@@ -121,6 +121,34 @@ CATEGORIES = (
 
 CAT_WEEKLY = {key: weekly for key, weekly, _labels in CATEGORIES}
 
+# Official SIS Table I, contribution year 4.1.2027-2.1.2028.
+# Weekly minimum = basic EUR 233.92 x coefficient, as printed on the 2027 table.
+CATEGORIES_2027 = {
+    "1a": Decimal("514.62"), "1b": Decimal("1040.94"),
+    "2a": Decimal("514.62"), "2b": Decimal("1040.94"),
+    "3": Decimal("1040.94"),
+    "4a": Decimal("502.93"), "4b": Decimal("1005.86"),
+    "5": Decimal("631.58"),
+    "6": Decimal("350.88"),
+    "7": Decimal("502.93"), "8": Decimal("502.93"), "9": Decimal("502.93"), "10": Decimal("502.93"),
+    "11": Decimal("479.54"),
+    "12": Decimal("385.97"),
+    "13": Decimal("350.88"),
+    "14": Decimal("479.54"),
+    "15": Decimal("514.62"), "16": Decimal("514.62"),
+}
+
+# Rates that apply in both years. The 2027 Social Insurance tables keep 16.6%,
+# GESY 4% and the 0.5% HRDA levy; the Tax Department's reform applies "from the
+# tax year 2026", and no official 2027 change to the bands, 15% corporate tax,
+# 5% dividend defence contribution or GESY rates was published when checked.
+YEARS = {
+    2026: {"cats": CAT_WEEKLY, "cap": WEEKLY_CAP},
+    2027: {"cats": CATEGORIES_2027, "cap": Decimal("1404")},
+}
+
+
+
 
 def money(value):
     return Decimal(value).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
@@ -141,22 +169,23 @@ def income_tax(income):
     return money(tax)
 
 
-def weekly_insurable(category, typed_weekly=None, accept_lower=False):
-    minimum = CAT_WEEKLY[category]
+def weekly_insurable(category, typed_weekly=None, accept_lower=False, year=2026):
+    minimum = YEARS[year]["cats"][category]
+    cap = YEARS[year]["cap"]
     if typed_weekly is None or Decimal(typed_weekly) <= 0:
         weekly = minimum
     else:
         weekly = Decimal(typed_weekly)
         if weekly < minimum and not accept_lower:
             weekly = minimum
-    if weekly > WEEKLY_CAP:
-        weekly = WEEKLY_CAP
+    if weekly > cap:
+        weekly = cap
     return weekly
 
 
-def compare(profit, category="16", domiciled=False, typed_weekly=None, accept_lower=False):
+def compare(profit, category="16", domiciled=False, typed_weekly=None, accept_lower=False, year=2026):
     profit = Decimal(str(profit))
-    weekly = weekly_insurable(category, typed_weekly, accept_lower)
+    weekly = weekly_insurable(category, typed_weekly, accept_lower, year)
     annual_ins = weekly * WEEKS
     si = money(annual_ins * SI_RATE)
     hrda = money(annual_ins * HRDA_RATE)
@@ -187,3 +216,14 @@ def compare(profit, category="16", domiciled=False, typed_weekly=None, accept_lo
         "gesy_div": gesy_div,
         "co_total": co_total,
     }
+
+
+def default_year(when):
+    """2026 until 3 January 2027, 2027 from 4 January 2027, by the Cyprus date.
+
+    `when` is an aware datetime. Cyprus is UTC+2 in winter, so 4 January
+    2027 starts at 22:00 UTC on 3 January.
+    """
+    from datetime import timezone, timedelta
+    local = when.astimezone(timezone(timedelta(hours=2)))
+    return 2027 if (local.year, local.month, local.day) >= (2027, 1, 4) else 2026

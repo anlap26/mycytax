@@ -1,11 +1,11 @@
 {
 "/": {
 "d": "2026-12-24",
-"h": "769b2bf474bde3f4"
+"h": "4832d183ce59aeb5"
 },
 "/calculators/": {
 "d": "2026-12-24",
-"h": "4150d3b40fd03c93"
+"h": "57860390f71b0114"
 },
 "/calculators/capital-gains/": {
 "d": "2026-12-06",
@@ -13,15 +13,15 @@
 },
 "/calculators/citizenship-eligibility/": {
 "d": "2026-12-24",
-"h": "10c86bb92db0772d"
+"h": "e80879ae109179cd"
 },
 "/calculators/company-or-self-employed/": {
 "d": "2026-12-24",
-"h": "1390657d2336be64"
+"h": "f53914e93d3879bd"
 },
 "/calculators/compare-countries/": {
 "d": "2026-12-24",
-"h": "7082bf134220aa22"
+"h": "e92319b2074295d7"
 },
 "/calculators/mortgage/": {
 "d": "2026-12-06",
@@ -29,11 +29,11 @@
 },
 "/calculators/net-salary/": {
 "d": "2026-12-24",
-"h": "62ba79ce0e2b1b4d"
+"h": "46b763f0209b6dfd"
 },
 "/calculators/non-dom/": {
 "d": "2026-12-24",
-"h": "23d074234ce1f5f6"
+"h": "1a128bb159579ad8"
 },
 "/calculators/purchase-costs/": {
 "d": "2026-12-06",
@@ -41,7 +41,7 @@
 },
 "/calculators/rental-yield/": {
 "d": "2026-12-24",
-"h": "5218c7afc4657e1c"
+"h": "dbe57e7c75254973"
 },
 "/calculators/schengen-90-180/": {
 "d": "2026-12-06",
@@ -73,15 +73,15 @@
 },
 "/el/": {
 "d": "2026-12-24",
-"h": "a1b8a4326be07b7c"
+"h": "5e2195ebdd38ed0a"
 },
 "/el/calculators/": {
 "d": "2026-12-24",
-"h": "65020942aaf77568"
+"h": "f12d88b8278ed84a"
 },
 "/el/calculators/capital-gains/": {
 "d": "2026-12-24",
-"h": "447a1f658fbbb96a"
+"h": "50cd240b5419000b"
 },
 "/el/calculators/citizenship-eligibility/": {
 "d": "2026-12-06",
@@ -89,11 +89,11 @@
 },
 "/el/calculators/company-or-self-employed/": {
 "d": "2026-12-24",
-"h": "26e97be1d52c48f0"
+"h": "93577266179c6e47"
 },
 "/el/calculators/compare-countries/": {
 "d": "2026-12-24",
-"h": "e0e872a70474c327"
+"h": "42c5e2e7fbe99cc2"
 },
 "/el/calculators/mortgage/": {
 "d": "2026-12-06",
@@ -101,11 +101,11 @@
 },
 "/el/calculators/net-salary/": {
 "d": "2026-12-24",
-"h": "236f27a86397c5cd"
+"h": "9e18c95421b3f45c"
 },
 "/el/calculators/non-dom/": {
 "d": "2026-12-24",
-"h": "21340f188f38e797"
+"h": "16862e6ad63621af"
 },
 "/el/calculators/purchase-costs/": {
 "d": "2026-12-06",
@@ -113,7 +113,7 @@
 },
 "/el/calculators/rental-yield/": {
 "d": "2026-12-24",
-"h": "dfa89ef51251bbec"
+"h": "06c1420c7ed3097f"
 },
 "/el/calculators/schengen-90-180/": {
 "d": "2026-12-06",
@@ -145,7 +145,7 @@
 },
 "/el/embed/": {
 "d": "2026-12-24",
-"h": "c0bf5d4da3715e73"
+"h": "d2afcd26cdb3a6ab"
 },
 "/el/faq/": {
 "d": "2026-12-07",
@@ -161,7 +161,7 @@
 },
 "/el/real-estate/": {
 "d": "2026-12-24",
-"h": "9cb7c5423744bf44"
+"h": "c1ee2707dc01578d"
 },
 "/el/services/": {
 "d": "2026-12-06",
@@ -169,7 +169,7 @@
 },
 "/embed/": {
 "d": "2026-12-24",
-"h": "16980c3d24b6bda1"
+"h": "0ddaae36b320425a"
 },
 "/faq/": {
 "d": "2026-12-07",
@@ -185,15 +185,15 @@
 },
 "/real-estate/": {
 "d": "2026-12-24",
-"h": "6520791c6d16ad28"
+"h": "90d2c14c84873409"
 },
 "/ru/": {
 "d": "2026-12-24",
-"h": "2c230f1cbf580063"
+"h": "059eeb9455577db6"
 },
 "/ru/calculators/": {
 "d": "2026-12-24",
-"h": "2b8c2361e5202f4c"
+"h": "b7e6fdec8323dbbe"
 },
 "/ru/calculators/capital-gains/": {
 "d": "2026-12-06",
@@ -201,11 +201,11 @@
 },
 "/ru/calculators/citizenship-eligibility/": {
 "d": "2026-12-24",
-"h": "acee1e9ab30e3574"
+"h": "16d404e39ec0db8c"
 },
 "/ru/calculators/company-or-self-employed/": {
 "d": "2026-12-24",
-"h": "82c243313a7cd817"
+"h": "70e14e2ad3c4635f"
 },
 "/ru/calculators/compare-countries/": {
 "d": "2026-12-06",
@@ -217,11 +217,11 @@
 },
 "/ru/calculators/net-salary/": {
 "d": "2026-12-24",
-"h": "2ffb5b406e46fe66"
+"h": "198e27cc490a477a"
 },
 "/ru/calculators/non-dom/": {
 "d": "2026-12-24",
-"h": "41ed5ebec13bcea7"
+"h": "1816c1bbfa4a8da0"
 },
 "/ru/calculators/purchase-costs/": {
 "d": "2026-12-06",
@@ -229,7 +229,7 @@
 },
 "/ru/calculators/rental-yield/": {
 "d": "2026-12-24",
-"h": "273e002f2ebc0184"
+"h": "75d56f344cb85361"
 },
 "/ru/calculators/schengen-90-180/": {
 "d": "2026-12-06",
@@ -261,7 +261,7 @@
 },
 "/ru/embed/": {
 "d": "2026-12-24",
-"h": "6fa11fa435856fc7"
+"h": "69600737c17e4ac6"
 },
 "/ru/faq/": {
 "d": "2026-12-07",
@@ -277,7 +277,7 @@
 },
 "/ru/real-estate/": {
 "d": "2026-12-24",
-"h": "800cf6c4ad16f5c9"
+"h": "64f315453bf91d96"
 },
 "/ru/services/": {
 "d": "2026-12-06",

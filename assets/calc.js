@@ -136,8 +136,13 @@
       sameBands: "The income-tax bands do not change with domicile.",
       profit: "Profit before this comparison (EUR)",
       shNon: "The shareholder is not domiciled",
-      shDom: "The shareholder is domiciled, and the dividend is out of 2026 profits",
-      seCat: "Self-employed occupational category (Social Insurance Services, 2026)",
+      shDom: "The shareholder is domiciled, and the dividend is out of profits from 2026 onwards",
+      seYear: "Year",
+      seYear2026: "2026 (contribution year 5 January 2026 to 3 January 2027)",
+      seYear2027: "2027 (contribution year 4 January 2027 to 2 January 2028)",
+      seCat: "Self-employed occupational category (Social Insurance Services, {year})",
+      seYearLine: "Year used",
+      y2027: " For 2027 the Social Insurance Services tables give new weekly amounts (category 16 minimum €514.62, ceiling €1,404) and keep 16.6%, GESY 4% and the 0.5% HRDA levy. No official 2027 change to the income-tax bands, the 15% corporate tax, the 5% defence contribution on dividends or the GESY rates was published when this page was checked, so the 2026 figures are used for 2027.",
       seWeekly: "Weekly insurable earnings accepted by Social Insurance Services (EUR). Leave blank to use the category minimum.",
       seLower: "Social Insurance Services accepted actual earnings below the category minimum",
       cit: "Corporate tax at 15%",
@@ -152,7 +157,7 @@
       seDed: "Social Insurance and GESY deducted before income tax (up to 1/5 of the profit)",
       seTax: "Self-employed income tax after that deduction",
       seTotal: "Self-employed route: income tax, Social Insurance, HRDA and GESY",
-      notSi: "The company line assumes the whole after-tax profit is paid as a dividend and that no salary is drawn. A salary would add employee and employer contributions. Income tax on the self-employed profit is reduced by Social Insurance and GESY, together up to one fifth of the profit, as the Income Tax Law allows. The 0.5% HRDA levy is not deducted, because the official pages checked do not say a self-employed person can deduct it. Expenses are not included.",
+      notSi: "{year}: the company line assumes the whole after-tax profit is paid as a dividend and that no salary is drawn. A salary would add employee and employer contributions. Income tax on the self-employed profit is reduced by Social Insurance and GESY, together up to one fifth of the profit, as the Income Tax Law allows. The 0.5% HRDA levy is not deducted, because the official pages checked do not say a self-employed person can deduct it. Expenses are not included.{y2027}",
       resale: "Resale: no VAT, transfer fees apply",
       newbuild: "New build: VAT is charged, so transfer fees are nil",
       vatPart: "VAT",
@@ -250,8 +255,13 @@
       sameBands: "Οι κλίμακες φόρου εισοδήματος δεν αλλάζουν με την κατοικία.",
       profit: "Κέρδος πριν από αυτή τη σύγκριση (EUR)",
       shNon: "Ο μέτοχος δεν έχει κατοικία",
-      shDom: "Ο μέτοχος έχει κατοικία, και το μέρισμα είναι από κέρδη του 2026",
-      seCat: "Επαγγελματική κατηγορία αυτοτελώς εργαζομένου (Υπηρεσίες Κοινωνικών Ασφαλίσεων, 2026)",
+      shDom: "Ο μέτοχος έχει κατοικία, και το μέρισμα είναι από κέρδη του 2026 ή μεταγενέστερα",
+      seYear: "Έτος",
+      seYear2026: "2026 (έτος εισφορών 5 Ιανουαρίου 2026 έως 3 Ιανουαρίου 2027)",
+      seYear2027: "2027 (έτος εισφορών 4 Ιανουαρίου 2027 έως 2 Ιανουαρίου 2028)",
+      seCat: "Επαγγελματική κατηγορία αυτοτελώς εργαζομένου (Υπηρεσίες Κοινωνικών Ασφαλίσεων, {year})",
+      seYearLine: "Έτος που χρησιμοποιήθηκε",
+      y2027: " Για το 2027 οι πίνακες των Υπηρεσιών Κοινωνικών Ασφαλίσεων δίνουν νέα εβδομαδιαία ποσά (ελάχιστο κατηγορίας 16 €514,62, ανώτατο €1.404) και διατηρούν 16,6%, ΓεΣΥ 4% και τέλος ΑνΑΔ 0,5%. Όταν ελέγχθηκε η σελίδα, δεν είχε δημοσιευθεί επίσημη αλλαγή για το 2027 στις κλίμακες φόρου εισοδήματος, στον εταιρικό φόρο 15%, στην έκτακτη εισφορά 5% στα μερίσματα ή στους συντελεστές ΓεΣΥ, γι' αυτό για το 2027 χρησιμοποιούνται τα ποσά του 2026.",
       seWeekly: "Εβδομαδιαίες ασφαλιστέες αποδοχές που δέχθηκαν οι Υπηρεσίες Κοινωνικών Ασφαλίσεων (EUR). Αφήστε κενό για το ελάχιστο της κατηγορίας.",
       seLower: "Οι Υπηρεσίες Κοινωνικών Ασφαλίσεων δέχθηκαν πραγματικές αποδοχές κάτω από το ελάχιστο της κατηγορίας",
       cit: "Εταιρικός φόρος 15%",
@@ -266,7 +276,7 @@
       seDed: "Κοινωνικές Ασφαλίσεις και ΓεΣΥ που εκπίπτουν πριν από τον φόρο εισοδήματος (έως 1/5 του κέρδους)",
       seTax: "Φόρος εισοδήματος αυτοτελώς εργαζομένου μετά από αυτή την έκπτωση",
       seTotal: "Οδός αυτοτελώς εργαζομένου: φόρος εισοδήματος, κοινωνικές ασφαλίσεις, ΑνΑΔ και ΓεΣΥ",
-      notSi: "Η γραμμή της εταιρείας υποθέτει ότι όλο το κέρδος μετά τον φόρο πληρώνεται ως μέρισμα και ότι δεν λαμβάνεται μισθός. Μισθός θα πρόσθετε εισφορές εργοδοτουμένου και εργοδότη. Ο φόρος εισοδήματος στο κέρδος του αυτοτελώς εργαζομένου μειώνεται με τις Κοινωνικές Ασφαλίσεις και το ΓεΣΥ, μαζί έως το ένα πέμπτο του κέρδους, όπως επιτρέπει ο περί Φορολογίας του Εισοδήματος Νόμος. Το τέλος ΑνΑΔ 0,5% δεν εκπίπτει, γιατί οι επίσημες σελίδες που ελέγχθηκαν δεν αναφέρουν ότι ο αυτοτελώς εργαζόμενος μπορεί να το εκπέσει. Έξοδα δεν περιλαμβάνονται.",
+      notSi: "{year}: η γραμμή της εταιρείας υποθέτει ότι όλο το κέρδος μετά τον φόρο πληρώνεται ως μέρισμα και ότι δεν λαμβάνεται μισθός. Μισθός θα πρόσθετε εισφορές εργοδοτουμένου και εργοδότη. Ο φόρος εισοδήματος στο κέρδος του αυτοτελώς εργαζομένου μειώνεται με τις Κοινωνικές Ασφαλίσεις και το ΓεΣΥ, μαζί έως το ένα πέμπτο του κέρδους, όπως επιτρέπει ο περί Φορολογίας του Εισοδήματος Νόμος. Το τέλος ΑνΑΔ 0,5% δεν εκπίπτει, γιατί οι επίσημες σελίδες που ελέγχθηκαν δεν αναφέρουν ότι ο αυτοτελώς εργαζόμενος μπορεί να το εκπέσει. Έξοδα δεν περιλαμβάνονται.{y2027}",
       resale: "Μεταπώληση: χωρίς ΦΠΑ, ισχύουν τέλη μεταβίβασης",
       newbuild: "Νέα οικοδομή: επιβάλλεται ΦΠΑ, οπότε τα τέλη μεταβίβασης είναι μηδέν",
       vatPart: "ΦΠΑ",
@@ -364,8 +374,13 @@
       sameBands: "Шкалы подоходного налога от домициля не меняются.",
       profit: "Прибыль до этого сравнения (EUR)",
       shNon: "У акционера нет домициля",
-      shDom: "У акционера есть домициль, и дивиденд из прибыли 2026 года",
-      seCat: "Профессиональная категория самозанятого (Службы социального страхования, 2026)",
+      shDom: "У акционера есть домициль, и дивиденд из прибыли 2026 года или позже",
+      seYear: "Год",
+      seYear2026: "2026 (год взносов с 5 января 2026 по 3 января 2027)",
+      seYear2027: "2027 (год взносов с 4 января 2027 по 2 января 2028)",
+      seCat: "Профессиональная категория самозанятого (Службы социального страхования, {year})",
+      seYearLine: "Использованный год",
+      y2027: " На 2027 год таблицы Служб социального страхования дают новые недельные суммы (минимум категории 16 — €514,62, потолок — €1 404) и сохраняют 16,6%, ГЕСИ 4% и сбор HRDA 0,5%. На момент проверки страницы официальных изменений на 2027 год в шкалах подоходного налога, корпоративном налоге 15%, взносе на оборону 5% с дивидендов и ставках ГЕСИ опубликовано не было, поэтому для 2027 года используются значения 2026 года.",
       seWeekly: "Недельный страхуемый доход, принятый Службами социального страхования (EUR). Оставьте пустым, чтобы взять минимум категории.",
       seLower: "Службы социального страхования приняли фактический доход ниже минимума категории",
       cit: "Корпоративный налог 15%",
@@ -380,7 +395,7 @@
       seDed: "Соцстрахование и ГЕСИ, вычитаемые до подоходного налога (не больше 1/5 прибыли)",
       seTax: "Подоходный налог самозанятого после этого вычета",
       seTotal: "Путь самозанятого: подоходный налог, соцстрахование, HRDA и ГЕСИ",
-      notSi: "Строка компании предполагает, что вся прибыль после налога выплачена дивидендом и зарплата не снимается. Зарплата добавила бы взносы работника и работодателя. Подоходный налог с прибыли самозанятого уменьшается на соцстрахование и ГЕСИ, вместе не больше одной пятой прибыли, как разрешает закон о подоходном налоге. Сбор HRDA 0,5% не вычитается, потому что на проверенных официальных страницах не сказано, что самозанятый может его вычесть. Расходы не включены.",
+      notSi: "{year}: строка компании предполагает, что вся прибыль после налога выплачена дивидендом и зарплата не снимается. Зарплата добавила бы взносы работника и работодателя. Подоходный налог с прибыли самозанятого уменьшается на соцстрахование и ГЕСИ, вместе не больше одной пятой прибыли, как разрешает закон о подоходном налоге. Сбор HRDA 0,5% не вычитается, потому что на проверенных официальных страницах не сказано, что самозанятый может его вычесть. Расходы не включены.{y2027}",
       resale: "Вторичная продажа: без НДС, сборы за переход есть",
       newbuild: "Новостройка: НДС взимается, поэтому сборы за переход равны нулю",
       vatPart: "НДС",
@@ -623,15 +638,46 @@
     ["15", 485.67, {en:"15. Draughtspersons, computer operators, agents, musicians and related", ru:"15. Чертёжники, операторы компьютеров, агенты, музыканты и близкие занятия", el:"15. Σχεδιαστές, χειριστές υπολογιστών, πράκτορες, μουσικοί και συναφή"}],
     ["16", 485.67, {en:"16. Persons not classified in any other occupational category", ru:"16. Лица, не отнесённые ни к одной другой категории", el:"16. Πρόσωπα που δεν κατατάσσονται σε άλλη επαγγελματική κατηγορία"}]
   ];
+  // Social Insurance Services Table I: 2027 contribution year 4.1.2027-2.1.2028.
+  var SE_MIN_2027 = {"1a": 514.62, "1b": 1040.94, "2a": 514.62, "2b": 1040.94, "3": 1040.94, "4a": 502.93, "4b": 1005.86, "5": 631.58, "6": 350.88, "7": 502.93, "8": 502.93, "9": 502.93, "10": 502.93, "11": 479.54, "12": 385.97, "13": 350.88, "14": 479.54, "15": 514.62, "16": 514.62};
+  var SE_CAP = {"2026": 1325, "2027": 1404};
+  // Default year by the Cyprus date: 2026 until 3 January 2027, 2027 from 4 January 2027.
+  // Cyprus is UTC+2 in January, so the switch is 22:00 UTC on 3 January 2027.
+  function cyprusDefaultYear(now) {
+    var d = new Date((now === undefined ? Date.now() : now) + 2 * 3600000);
+    var key = d.getUTCFullYear() * 10000 + (d.getUTCMonth() + 1) * 100 + d.getUTCDate();
+    return key >= 20270104 ? "2027" : "2026";
+  }
+  function seYear() {
+    var el = document.getElementById("yr2027");
+    if (!el) return "2026";
+    return el.checked ? "2027" : "2026";
+  }
   function seSelect() {
-    return '<label class="fld" for="seCat"><span>' + T.seCat + '</span><select id="seCat">' +
+    var y = cyprusDefaultYear();
+    return '<fieldset class="choices seyear"><legend>' + T.seYear + '</legend>' +
+      radio("seyear", "yr2026", T.seYear2026, y === "2026") + radio("seyear", "yr2027", T.seYear2027, y === "2027") +
+      '</fieldset>' +
+      '<label class="fld" for="seCat"><span id="seCatLabel">' + T.seCat.replace("{year}", y) + '</span><select id="seCat">' +
       SE_CATS.map(function (c) {
-        return '<option value="' + c[0] + '"' + (c[0] === "16" ? " selected" : "") + ">" + c[2][lang] + " — €" + c[1].toFixed(2) + "</option>";
+        return '<option value="' + c[0] + '"' + (c[0] === "16" ? " selected" : "") + ">" + c[2][lang] + " — €" + seWeeklyMin(c[0], y).toFixed(2) + "</option>";
       }).join("") + "</select></label>";
   }
-  function seWeeklyMin(key) {
+  function seWeeklyMin(key, year) {
+    if (year === "2027") return SE_MIN_2027[key] || 514.62;
     for (var i = 0; i < SE_CATS.length; i++) if (SE_CATS[i][0] === key) return SE_CATS[i][1];
     return 485.67;
+  }
+  function seRefreshCategories() {
+    var sel = document.getElementById("seCat");
+    if (!sel) return;
+    var y = seYear();
+    for (var i = 0; i < sel.options.length; i++) {
+      var key = sel.options[i].value;
+      for (var j = 0; j < SE_CATS.length; j++) if (SE_CATS[j][0] === key) sel.options[i].text = SE_CATS[j][2][lang] + " — €" + seWeeklyMin(key, y).toFixed(2);
+    }
+    var lab = document.getElementById("seCatLabel");
+    if (lab) lab.textContent = T.seCat.replace("{year}", y);
   }
   function rows(list) {
     return '<table class="out"><tbody>' + list.map(function (r) {
@@ -970,11 +1016,12 @@
       var sdc = document.getElementById("shDom").checked ? left * 0.05 : 0;
       var gesyDiv = Math.min(left, 180000) * 0.0265;
       var cat = document.getElementById("seCat").value;
-      var minW = seWeeklyMin(cat);
+      var year = seYear();
+      var minW = seWeeklyMin(cat, year);
       var typedW = num("seWeekly");
       var weekly = typedW > 0 ? typedW : minW;
       if (typedW > 0 && typedW < minW && !document.getElementById("seLower").checked) weekly = minW;
-      if (weekly > 1325) weekly = 1325;
+      if (weekly > SE_CAP[year]) weekly = SE_CAP[year];
       var annualIns = weekly * 52;
       var siSe = Math.round(annualIns * 0.166 * 100) / 100;
       var hrdaSe = Math.round(annualIns * 0.005 * 100) / 100;
@@ -989,6 +1036,7 @@
       list.push([T.coGesy, money(gesyDiv)]);
       list.push([T.coSi, money(0)]);
       list.push([T.coTotal, "<strong>" + money(cit + sdc + gesyDiv) + "</strong>"]);
+      list.push([T.seYearLine, year === "2027" ? T.seYear2027 : T.seYear2026]);
       list.push([T.seIns, money(weekly)]);
       list.push([T.seSi, money(siSe)]);
       list.push([T.seHrda, money(hrdaSe)]);
@@ -996,7 +1044,8 @@
       list.push([T.seDed, money(seDed)]);
       list.push([T.seTax, money(seTax)]);
       list.push([T.seTotal, "<strong>" + money(Math.round((seTax + siSe + hrdaSe + gesySe) * 100 + 1e-6) / 100) + "</strong>"]);
-      list.push(["", T.notSi]);
+      var noteYear = kind === "company" ? seYear() : "";
+      list.push(["", T.notSi.replace("{year}", noteYear).replace("{y2027}", noteYear === "2027" ? (T.y2027 || "") : "")]);
     } else if (kind === "purchase") {
       var priceP = Math.max(0, num("price"));
       var buyersP = Math.max(1, Math.round(num("buyers")));
@@ -1182,6 +1231,11 @@
 
   root.innerHTML = '<form class="calcform" id="calcform">' + forms[kind]() +
     '<button class="go" type="submit">' + T.calc + "</button></form><div id=\"result\" class=\"result\" aria-live=\"polite\"></div>";
+  if (kind === "company") {
+    document.getElementById("calcform").addEventListener("change", function (e) {
+      if (e.target && e.target.name === "seyear") { seRefreshCategories(); run(); }
+    });
+  }
   document.getElementById("calcform").addEventListener("submit", function (e) {
     e.preventDefault();
     run();
