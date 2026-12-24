@@ -227,9 +227,9 @@ CALCS = {
     "el": ("Non-dom και συνήθης φόρος", "Οι κλίμακες φόρου εισοδήματος του 2026 είναι οι ίδιες. Η διαφορά είναι η έκτακτη εισφορά για την άμυνα σε μερίσματα και τόκους."),
  },
  "company-or-self-employed": {
-    "en": ("Company or self-employed", "Corporate tax at 15% and defence contribution on a dividend, set beside income tax on the same profit. Social insurance is not included."),
-    "ru": ("Компания или самозанятость", "Корпоративный налог 15% и взнос на оборону с дивиденда рядом с подоходным налогом с той же прибыли. Социальное страхование не включено."),
-    "el": ("Εταιρεία ή αυτοαπασχόληση", "Εταιρικός φόρος 15% και έκτακτη εισφορά σε μέρισμα, δίπλα στον φόρο εισοδήματος επί του ίδιου κέρδους. Οι κοινωνικές ασφαλίσεις δεν περιλαμβάνονται."),
+    "en": ("Company or self-employed", "Corporate tax at 15% and defence contribution on a dividend, plus GESY on that dividend, set beside income tax, Social Insurance, the 2026 HRDA levy and GESY on the same profit."),
+    "ru": ("Компания или самозанятость", "Корпоративный налог 15% и взнос на оборону с дивиденда плюс ГЕСИ с этого дивиденда рядом с подоходным налогом, соцстрахованием, сбором HRDA 2026 года и ГЕСИ с той же прибыли."),
+    "el": ("Εταιρεία ή αυτοαπασχόληση", "Εταιρικός φόρος 15% και έκτακτη εισφορά σε μέρισμα, μαζί με ΓεΣΥ στο μέρισμα, δίπλα στον φόρο εισοδήματος, τις κοινωνικές ασφαλίσεις, το τέλος ΑνΑΔ του 2026 και το ΓεΣΥ στο ίδιο κέρδος."),
  },
  "purchase-costs": {
     "en": ("Purchase costs", "Transfer fees or VAT, plus stamp duty, on one Cyprus purchase. Lawyer’s fees and agent’s commission are not included."),
@@ -1005,6 +1005,7 @@ button.go:hover,button.send:hover{background:var(--copper)}
 table.out{width:100%;border-collapse:collapse;margin-top:8px}
 table.out th{text-align:left;font-weight:600;padding:8px 8px 8px 0;vertical-align:top}
 table.out td{text-align:right;font-variant-numeric:tabular-nums;padding:8px 0;white-space:nowrap}
+table.out td.note{white-space:normal;text-align:left;font-weight:400}
 table.out tr{border-bottom:1px solid var(--line)}
 .result{margin-top:16px;background:#fff;border-radius:16px;padding:8px 16px 16px;border:1px solid var(--line);max-width:720px}
 .fine{color:var(--muted);font-size:13px}
@@ -1301,6 +1302,7 @@ def footer(lang):
         (loc(lang, "/terms/"), u["terms"]),
         (loc(lang, "/editorial-policy/"), PAGES["editorial-policy"]["text"][lang][0]),
         (loc(lang, "/property-consultation/"), u["consult"]),
+        (loc(lang, "/consultation/"), WORK_CONSULT[lang]["title"]),
         (loc(lang, "/affiliate-disclosure/"), u["affiliates"]),
     ]
     nav = "".join(f'<a href="{href(path)}">{e(name)}</a>' for path, name in links)
@@ -1576,6 +1578,7 @@ def _crumb_name(lang, parts, current_title):
         "about": u["about"], "contact": u["contact"], "privacy": u["privacy"],
         "cookies": u["cookies"], "terms": u["terms"],
         "affiliate-disclosure": u["affiliates"], "property-consultation": u["consult"],
+        "consultation": WORK_CONSULT[lang]["title"],
         "editorial-policy": PAGES["editorial-policy"]["text"][lang][0],
         "services": u["services"], "calculators": u["calcs"], "guides": u["guides"],
         "real-estate": u["real_estate"], "buying-checklist": CHECKLIST[lang]["gate_h"],
@@ -1600,6 +1603,8 @@ def _crumb_name(lang, parts, current_title):
         return u["thanks_t"]
     if parts == ["property-consultation", "thanks"]:
         return CONSULT[lang]["thanks_t"]
+    if parts == ["consultation", "thanks"]:
+        return WORK_CONSULT[lang]["thanks_t"]
     return _crumb_title(current_title) or parts[-1]
 
 def breadcrumbs(lang, path, current_title):
@@ -1807,6 +1812,136 @@ def consultation_thanks(lang):
     path = loc(lang, "/property-consultation/thanks/")
     def alt(l):
         return loc(l, "/property-consultation/thanks/")
+    body = f'<main id="main" class="wrap page"><h1>{e(a["thanks_t"])}</h1><p>{e(a["thanks_i"])}</p></main>'
+    return page_shell(lang, f'{a["thanks_t"]} | {SITE}', a["thanks_d"], path, alt, body, robots="noindex,follow")
+
+# Self-employed, company and relocation requests. Same FormSubmit path as the property form.
+WORK_CONSULT = {
+ "en": dict(
+    h="Self-employed, company or relocation in Cyprus? Send a short request",
+    p="Say whether this is self-employment, a company, or a move. This is not a tax assessment.",
+    go="Send a request",
+    d="A short form for self-employed people, companies and relocation.",
+    title="Work and relocation",
+    interest="What you need",
+    area="Area or city",
+    msg="Message",
+    consent="I agree that these details are used to reply to this request.",
+    partner="I agree that these details may be shared with a partner who can help with this request.",
+    send="Send",
+    thanks_t="Thank you",
+    thanks_d="Your request has been sent.",
+    thanks_i="Thank you. If this address is already confirmed with FormSubmit, we will reply about self-employment, a company or relocation.",
+    options=[
+        ("Self-employed", "Self-employed"),
+        ("Company", "Company"),
+        ("Relocation", "Relocation"),
+        ("Other", "Other"),
+    ],
+ ),
+ "ru": dict(
+    h="Самозанятость, компания или переезд на Кипр? Короткий запрос",
+    p="Напишите, идёт ли речь о самозанятости, компании или переезде. Это не расчёт налога.",
+    go="Отправить запрос",
+    d="Короткая форма для самозанятых, компаний и переезда.",
+    title="Работа и переезд",
+    interest="Что нужно",
+    area="Район или город",
+    msg="Сообщение",
+    consent="Я согласен, что эти сведения используются, чтобы ответить на этот запрос.",
+    partner="Я согласен, что эти сведения могут быть переданы партнёру, который может помочь с этим запросом.",
+    send="Отправить",
+    thanks_t="Спасибо",
+    thanks_d="Запрос отправлен.",
+    thanks_i="Спасибо. Если адрес уже подтверждён в FormSubmit, ответим по самозанятости, компании или переезду.",
+    options=[
+        ("Self-employed", "Самозанятость"),
+        ("Company", "Компания"),
+        ("Relocation", "Переезд"),
+        ("Other", "Другое"),
+    ],
+ ),
+ "el": dict(
+    h="Αυτοεργοδότηση, εταιρεία ή μετεγκατάσταση στην Κύπρο; Στείλτε σύντομο αίτημα",
+    p="Γράψτε αν πρόκειται για αυτοεργοδότηση, εταιρεία ή μετακίνηση. Δεν είναι φορολογικός υπολογισμός.",
+    go="Στείλτε αίτημα",
+    d="Σύντομη φόρμα για αυτοτελώς εργαζομένους, εταιρείες και μετεγκατάσταση.",
+    title="Εργασία και μετεγκατάσταση",
+    interest="Τι χρειάζεστε",
+    area="Περιοχή ή πόλη",
+    msg="Μήνυμα",
+    consent="Συμφωνώ ότι αυτά τα στοιχεία χρησιμοποιούνται για απάντηση σε αυτό το αίτημα.",
+    partner="Συμφωνώ ότι αυτά τα στοιχεία μπορούν να κοινοποιηθούν σε συνεργάτη που μπορεί να βοηθήσει με αυτό το αίτημα.",
+    send="Αποστολή",
+    thanks_t="Ευχαριστούμε",
+    thanks_d="Το αίτημα στάλθηκε.",
+    thanks_i="Ευχαριστούμε. Αν η διεύθυνση έχει ήδη επιβεβαιωθεί στο FormSubmit, θα απαντήσουμε για αυτοεργοδότηση, εταιρεία ή μετεγκατάσταση.",
+    options=[
+        ("Self-employed", "Αυτοεργοδότηση"),
+        ("Company", "Εταιρεία"),
+        ("Relocation", "Μετεγκατάσταση"),
+        ("Other", "Άλλο"),
+    ],
+ ),
+}
+WORK_CONSULT_CALCS = {
+    "company-or-self-employed": "Company",
+    "net-salary": "Self-employed",
+    "non-dom": "Company",
+    "tax-residency": "Relocation",
+    "compare-countries": "Relocation",
+}
+def work_consult_href(lang, interest=""):
+    from urllib.parse import quote
+    path = href(loc(lang, "/consultation/"))
+    return path + "?interest=" + quote(interest) if interest else path
+def work_consult_card(lang, interest=""):
+    a = WORK_CONSULT[lang]
+    return (f'<aside class="cta consult-cta"><h2>{e(a["h"])}</h2><p>{e(a["p"])}</p>'
+            f'<div class="cta-btns"><a class="go" href="{work_consult_href(lang, interest)}">{e(a["go"])}</a></div></aside>')
+def work_consult_form(lang, next_path):
+    a = WORK_CONSULT[lang]
+    base = LEAD[lang]
+    options = "".join(f'<option value="{e(value)}">{e(label)}</option>' for value, label in a["options"])
+    privacy = href(loc(lang, "/privacy/"))
+    return f'''<form class="lead" id="workconsultform" action="https://formsubmit.co/{LEADS_EMAIL}" method="POST">
+<input type="hidden" name="_subject" value="mycytax work lead">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="true">
+<input type="hidden" name="_next" value="{e(absu(next_path))}">
+<p class="hp"><label>{e(base["honey"])}<input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+<label class="fld"><span>{e(base["name"])}</span><input name="name" required autocomplete="name"></label>
+<label class="fld"><span>{e(base["email"])}</span><input type="email" name="email" required autocomplete="email"></label>
+<label class="fld"><span>{e(base["phone"])}</span><input name="phone" required autocomplete="tel"></label>
+<label class="fld"><span>{e(a["interest"])}</span><select name="interest" required>{options}</select></label>
+<label class="fld"><span>{e(a["area"])}</span><input name="area" required></label>
+<label class="fld"><span>{e(a["msg"])}</span><textarea name="message" required></textarea></label>
+<label class="chk"><input type="checkbox" name="consent" value="yes" required><span>{e(a["consent"])} <a href="{privacy}">{e(UI[lang]["privacy"])}</a>.</span></label>
+<label class="chk"><input type="checkbox" name="partner_share" value="yes"><span>{e(a["partner"])}</span></label>
+<button class="send" type="submit">{e(a["send"])}</button></form>
+<script>
+(function(){{
+  var q=new URLSearchParams(location.search).get("interest")||"";
+  var sel=document.querySelector("#workconsultform select[name=interest]");
+  if(!sel||!q) return;
+  Array.prototype.forEach.call(sel.options, function(opt){{ if(opt.value===q) sel.value=q; }});
+}})();
+</script>'''
+def work_consultation_page(lang):
+    a = WORK_CONSULT[lang]
+    path = loc(lang, "/consultation/")
+    def alt(l):
+        return loc(l, "/consultation/")
+    body = (f'<main id="main" class="wrap page"><h1>{e(a["h"])}</h1><p class="lede">{e(a["d"])}</p>'
+            f'<p class="banner">{e(DISCLAIMER[lang])}</p>'
+            f'{work_consult_form(lang, loc(lang, "/consultation/thanks/"))}'
+            f'{site_related_block(lang)}</main>')
+    return page_shell(lang, f'{a["title"]} | {SITE}', a["d"], path, alt, body)
+def work_consultation_thanks(lang):
+    a = WORK_CONSULT[lang]
+    path = loc(lang, "/consultation/thanks/")
+    def alt(l):
+        return loc(l, "/consultation/thanks/")
     body = f'<main id="main" class="wrap page"><h1>{e(a["thanks_t"])}</h1><p>{e(a["thanks_i"])}</p></main>'
     return page_shell(lang, f'{a["thanks_t"]} | {SITE}', a["thanks_d"], path, alt, body, robots="noindex,follow")
 
@@ -2632,7 +2767,7 @@ def calc_intent(lang, slug):
     return html_block, after, block
 
 APP_CATEGORY = {"schengen-90-180": "TravelApplication"}
-NO_PROPERTY_CARDS = {"schengen-90-180"}
+NO_PROPERTY_CARDS = {"schengen-90-180", "company-or-self-employed", "net-salary", "non-dom", "tax-residency", "compare-countries"}
 
 def calc_page(lang, slug):
     u = UI[lang]
@@ -2677,9 +2812,9 @@ def calc_page(lang, slug):
         "el": "Ο φόρος εισοδήματος από το φορολογικό έτος 2026, όπως τον δημοσιεύει το Business in Cyprus, κυβερνητικός ιστότοπος, είναι μηδέν στα πρώτα €22.000, 20% από €22.001 έως €32.000, 25% έως €42.000, 30% έως €72.000 και 35% πάνω από αυτό. Το καθεστώς non-dom δεν αλλάζει αυτές τις κλίμακες. Η σελίδα του Τμήματος Φορολογίας για την έκτακτη εισφορά, όπως διαβάστηκε στις 26 Νοεμβρίου 2026, επιβάλλει σε κάτοικο με κατοικία 5% στα μερίσματα από το 2026, και 17% σε μερίσματα που εισπράττονται από κυπριακή εταιρεία έως τις 31 Δεκεμβρίου 2031 από κέρδη έως το φορολογικό έτος 2025. Η ίδια σελίδα επιβάλλει σε φυσικά πρόσωπα 17% στους τόκους, και 3% όταν το συνολικό εισόδημα είναι κάτω από €12.000. Πρόσωπο χωρίς κατοικία βρίσκεται έξω από την εισφορά σε μερίσματα και τόκους, στη σελίδα κατοικίας του Τμήματος. Το ενοίκιο δεν είναι σε αυτόν τον υπολογιστή: η εισφορά στο ενοίκιο καταργήθηκε για το 2026. Κοινωνικές ασφαλίσεις και ΓεΣΥ δεν περιλαμβάνονται.",
      },
      "company-or-self-employed": {
-        "en": "The company line uses the 15% corporate rate the Tax Department publishes for 2026 on its company-return page, then defence contribution on the whole after-tax profit if it is paid out as a dividend. A non-domiciled shareholder is at nil on that dividend. A domiciled shareholder is at 5% where the dividend is out of 2026 profits. The 17% grandfathering for older profits is not applied here. The self-employed line puts the same profit through the 2026 income-tax bands and nothing else. Social insurance, GHS, expenses, the employment exemptions and any salary you also draw are not in the arithmetic. The result is not a choice of structure.",
-        "ru": "Строка компании берёт ставку 15%, которую Налоговый департамент публикует на 2026 год на странице декларации компании, и затем взнос на оборону со всей прибыли после налога, если она выплачена дивидендом. Акционер без домициля платит с этого дивиденда ноль. Акционер с домицилем платит 5%, если дивиденд из прибыли 2026 года. Дедушкина ставка 17% для более ранней прибыли здесь не применяется. Строка самозанятого проводит ту же прибыль только по шкалам подоходного налога 2026 года. Социальное страхование, ГЕСИ, расходы, льготы по найму и зарплата, которую вы ещё снимаете, в расчёт не входят. Результат — не выбор структуры.",
-        "el": "Η γραμμή της εταιρείας χρησιμοποιεί τον συντελεστή 15% που δημοσιεύει το Τμήμα Φορολογίας για το 2026 στη σελίδα της δήλωσης εταιρείας, και έπειτα έκτακτη εισφορά σε όλο το κέρδος μετά τον φόρο αν πληρωθεί ως μέρισμα. Μέτοχος χωρίς κατοικία είναι στο μηδέν σε αυτό το μέρισμα. Μέτοχος με κατοικία είναι στο 5% όταν το μέρισμα προέρχεται από κέρδη του 2026. Ο μεταβατικός συντελεστής 17% για παλαιότερα κέρδη δεν εφαρμόζεται εδώ. Η γραμμή του αυτοαπασχολούμενου περνά το ίδιο κέρδος μόνο από τις κλίμακες φόρου εισοδήματος του 2026. Κοινωνικές ασφαλίσεις, ΓεΣΥ, έξοδα, απαλλαγές μισθωτών και μισθός που εισπράττετε επιπλέον δεν είναι στον λογαριασμό. Το αποτέλεσμα δεν είναι επιλογή δομής.",
+        "en": "The company line uses the 15% corporate rate in the Tax Department’s 2026 reform note on Law 244(I)/2025, then defence contribution on the whole after-tax profit if it is paid out as a dividend. A non-domiciled shareholder is at nil on that dividend. A domiciled shareholder is at 5% where the dividend is out of 2026 profits, as the Tax Department’s defence-contribution page states. The 17% grandfathering for older profits is not applied here. GESY on that dividend is 2.65% as an income earner, up to €180,000, on the Health Insurance Organisation financing page. Dividends are not Social Insurance earnings, so Social Insurance on the dividend is nil. A salary drawn from the company is not modelled. The self-employed line puts the same profit through the 2026 income-tax bands. Social Insurance is 16.6% of weekly insurable earnings for the contribution year 5 January 2026 to 3 January 2027 (EURES Cyprus; Social Insurance Services Table II). The default weekly amount is the category minimum in the Services’ 2026 Table I, from €331.14 to €982.38, and the weekly ceiling is €1,325. From 5 January 2026 the same table charges self-employed persons 0.5% to the Human Resource Development Authority. GESY for a self-employed person is 4% (Health Insurance Organisation; Tax Department GHS guidance). Social Insurance Services collect 4% on the weekly insurable amount, and GESY also applies to profit above that amount, up to €180,000. Before income tax, the self-employed profit is reduced by the Social Insurance contributions and the GESY contributions, together up to one fifth of the profit. Article 14 of the Income Tax Law allows this deduction, the Tax Department’s 2026 declaration for claiming deductions (TD59) lists Social Insurance and GESY contributions within that one-fifth limit, and the Department’s 2025 guide to the individual return fills in the Social Insurance Fund automatically for self-employed people and allows the GESY contribution as a deduction. The 0.5% HRDA levy is not deducted here, because those pages do not say a self-employed person can deduct it. Expenses and the employment exemptions are not included. The result is not a choice of structure.",
+        "ru": "Строка компании берёт ставку 15% из пояснения Налогового департамента к реформе 2026 года и закону 244(I)/2025, затем взнос на оборону со всей прибыли после налога, если она выплачена дивидендом. Акционер без домициля платит с этого дивиденда ноль. Акционер с домицилем платит 5%, если дивиденд из прибыли 2026 года, как сказано на странице департамента о взносе на оборону. Ставка 17% для более ранней прибыли здесь не применяется. ГЕСИ с этого дивиденда — 2,65% как с дохода, до €180 000, по странице финансирования Организации медицинского страхования. Дивиденд не является заработком для социального страхования, поэтому соцстрахование с дивиденда равно нулю. Зарплата из компании не моделируется. Строка самозанятого проводит ту же прибыль по шкалам подоходного налога 2026 года. Социальное страхование — 16,6% недельных страхуемых доходов за год взносов с 5 января 2026 по 3 января 2027 (EURES Cyprus; таблица II Служб социального страхования). По умолчанию берётся минимум категории из таблицы I Служб на 2026 год, от €331,14 до €982,38, потолок — €1 325 в неделю. С 5 января 2026 года та же таблица берёт с самозанятых 0,5% в Фонд развития человеческих ресурсов. ГЕСИ самозанятого — 4% (Организация медицинского страхования; разъяснение Налогового департамента о ГЕСИ). Службы собирают 4% с недельной страхуемой суммы, и ГЕСИ также берётся с прибыли сверх этой суммы, до €180 000. Перед подоходным налогом прибыль самозанятого уменьшается на взносы в социальное страхование и взносы ГЕСИ, вместе не больше одной пятой прибыли. Такой вычет разрешает статья 14 закона о подоходном налоге, декларация Налогового департамента для вычетов на 2026 год (TD59) включает взносы в соцстрахование и ГЕСИ в этот предел одной пятой, а руководство департамента по декларации за 2025 год автоматически заполняет Фонд социального страхования для самозанятых и даёт вычет взноса ГЕСИ. Сбор HRDA 0,5% здесь не вычитается, потому что на этих страницах не сказано, что самозанятый может его вычесть. Расходы и льготы по найму не включены. Результат — не выбор структуры.",
+        "el": "Η γραμμή της εταιρείας χρησιμοποιεί τον συντελεστή 15% στο σημείωμα του Τμήματος Φορολογίας για τη μεταρρύθμιση του 2026 και τον Νόμο 244(I)/2025, και έπειτα έκτακτη εισφορά σε όλο το κέρδος μετά τον φόρο αν πληρωθεί ως μέρισμα. Μέτοχος χωρίς κατοικία είναι στο μηδέν σε αυτό το μέρισμα. Μέτοχος με κατοικία είναι στο 5% όταν το μέρισμα προέρχεται από κέρδη του 2026, όπως λέει η σελίδα του Τμήματος για την έκτακτη εισφορά. Ο μεταβατικός συντελεστής 17% για παλαιότερα κέρδη δεν εφαρμόζεται εδώ. Το ΓεΣΥ σε αυτό το μέρισμα είναι 2,65% ως εισόδημα, έως €180.000, στη σελίδα χρηματοδότησης του Οργανισμού Ασφάλισης Υγείας. Το μέρισμα δεν είναι αποδοχές Κοινωνικών Ασφαλίσεων, άρα οι Κοινωνικές Ασφαλίσεις στο μέρισμα είναι μηδέν. Μισθός από την εταιρεία δεν μοντελοποιείται. Η γραμμή του αυτοτελώς εργαζομένου περνά το ίδιο κέρδος από τις κλίμακες φόρου εισοδήματος του 2026. Οι Κοινωνικές Ασφαλίσεις είναι 16,6% των εβδομαδιαίων ασφαλιστέων αποδοχών για το έτος εισφορών 5 Ιανουαρίου 2026 έως 3 Ιανουαρίου 2027 (EURES Cyprus· Πίνακας II των Υπηρεσιών Κοινωνικών Ασφαλίσεων). Προεπιλογή είναι το ελάχιστο της κατηγορίας στον Πίνακα I των Υπηρεσιών για το 2026, από €331,14 έως €982,38, και το εβδομαδιαίο ανώτατο είναι €1.325. Από τις 5 Ιανουαρίου 2026 ο ίδιος πίνακας επιβάλλει στους αυτοτελώς εργαζομένους 0,5% στην Αρχή Ανάπτυξης Ανθρώπινου Δυναμικού. Το ΓεΣΥ αυτοτελώς εργαζομένου είναι 4% (Οργανισμός Ασφάλισης Υγείας· οδηγία του Τμήματος Φορολογίας για το ΓεΣΥ). Οι Υπηρεσίες εισπράττουν 4% στο εβδομαδιαίο ασφαλιστέο ποσό, και το ΓεΣΥ ισχύει και στο κέρδος πάνω από αυτό το ποσό, έως €180.000. Πριν από τον φόρο εισοδήματος, το κέρδος του αυτοτελώς εργαζομένου μειώνεται με τις εισφορές Κοινωνικών Ασφαλίσεων και τις εισφορές ΓεΣΥ, μαζί έως το ένα πέμπτο του κέρδους. Την έκπτωση αυτή επιτρέπει το άρθρο 14 του περί Φορολογίας του Εισοδήματος Νόμου, η δήλωση του Τμήματος Φορολογίας για διεκδίκηση εκπτώσεων για το 2026 (TD59) περιλαμβάνει τις εισφορές Κοινωνικών Ασφαλίσεων και ΓεΣΥ σε αυτό το όριο του ενός πέμπτου, και ο οδηγός του Τμήματος για τη δήλωση του 2025 συμπληρώνει αυτόματα το Ταμείο Κοινωνικών Ασφαλίσεων για τους αυτοτελώς εργαζομένους και δίνει έκπτωση για την εισφορά ΓεΣΥ. Το τέλος ΑνΑΔ 0,5% δεν εκπίπτει εδώ, γιατί αυτές οι σελίδες δεν αναφέρουν ότι ο αυτοτελώς εργαζόμενος μπορεί να το εκπέσει. Έξοδα και απαλλαγές μισθωτών δεν περιλαμβάνονται. Το αποτέλεσμα δεν είναι επιλογή δομής.",
      },
      "purchase-costs": {
         "en": "On a resale, transfer fees follow the Department of Lands and Surveys scale, 3% to €85,000, 5% to €170,000 and 8% above, then the 50% reduction unless the seller took the property in a forced sale under Parts VI and VIA of Law 9/1965. A contract not deposited within six months can add 10%, on the Department’s leaflet. Gov.cy says transfer fees are not charged when the transfer is a VAT transaction, so the new-build choice sets them to zero and charges VAT instead: 19%, or 5% on the qualifying portion of a primary residence within the area and value limits used on the VAT calculator. Stamp duty is €0 when at least one party signs on or after 1 January 2026, under Law 239(I)/2025. The old capped scale is used only if a party signed by 31 December 2025. Legal fees, the agent and local charges are not in the total.",
@@ -2715,14 +2850,14 @@ def calc_page(lang, slug):
         f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in faqs) + "</section>"
     body = f'''<main id="main" class="wrap page">{crumb_nav(lang, path, page_title)}
 <h1>{e(t)}</h1><p class="lede">{e(d)}</p>{answer_html}<p class="banner">{e(DISCLAIMER[lang])}</p>{ad("calc-top")}
-<div id="calc" data-consult="{contact_href(lang,"buy")}" data-calc="{e(CALC_IDS[slug])}"></div>
+<div id="calc" data-consult="{work_consult_href(lang, WORK_CONSULT_CALCS[slug]) if slug in WORK_CONSULT_CALCS else contact_href(lang,"buy")}" data-consult-label="{"work" if slug in WORK_CONSULT_CALCS else "property"}" data-calc="{e(CALC_IDS[slug])}"></div>
 {after_html}
 {deep_html}
 {embed_box(lang, slug)}
 {embed_script()}
 {offer}
 {"" if slug in NO_PROPERTY_CARDS else lead_card(lang)}
-{"" if slug in NO_PROPERTY_CARDS else consult_card(lang, {"capital-gains":"Capital gains tax","rental-yield":"Rental income tax"}.get(slug, ""))}
+{work_consult_card(lang, WORK_CONSULT_CALCS[slug]) if slug in WORK_CONSULT_CALCS else ("" if slug in NO_PROPERTY_CARDS else consult_card(lang, {"capital-gains":"Capital gains tax","rental-yield":"Rental income tax"}.get(slug, "")))}
 <div class="body"><h2>{e(u["sources"])}</h2><p>{note}</p>{compare_country_links(lang) if slug == "compare-countries" else ""}</div>
 {related_calculations(lang, slug)}
 {related_pages_html(lang, "calc", slug)}
@@ -3737,7 +3872,7 @@ def listing_detail(lang, item):
 
 def sitemap():
     paths = ["/"]
-    for slug in ("about", "contact", "privacy", "cookies", "terms", "affiliate-disclosure", "editorial-policy", "property-consultation", "services", "buying-checklist", "calculators", "guides", "faq", "embed"):
+    for slug in ("about", "contact", "privacy", "cookies", "terms", "affiliate-disclosure", "editorial-policy", "property-consultation", "consultation", "services", "buying-checklist", "calculators", "guides", "faq", "embed"):
         paths.append(f"/{slug}/")
     for slug in CALC_ORDER:
         paths.append(f"/calculators/{slug}/")
@@ -4116,6 +4251,8 @@ def main():
         w(loc(lang, "/contact/thanks/") + "index.html", thanks(lang))
         w(loc(lang, "/property-consultation/") + "index.html", consultation_page(lang))
         w(loc(lang, "/property-consultation/thanks/") + "index.html", consultation_thanks(lang))
+        w(loc(lang, "/consultation/") + "index.html", work_consultation_page(lang))
+        w(loc(lang, "/consultation/thanks/") + "index.html", work_consultation_thanks(lang))
         w(loc(lang, "/services/") + "index.html", services_page(lang))
         w(loc(lang, "/buying-checklist/") + "index.html", checklist_gate_page(lang))
         w(loc(lang, "/buying-checklist/2026/") + "index.html", checklist_page(lang))
