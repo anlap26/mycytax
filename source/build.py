@@ -1839,11 +1839,12 @@ WORK_CONSULT = {
     d="A short form for self-employed people, companies and relocation.",
     title="Work and relocation",
     interest="What you need",
+    choose="Choose a service",
     country="Country of the company (optional)",
     country_none="Not specified",
     countries=[("Cyprus", "Cyprus"), ("Netherlands", "Netherlands"), ("Estonia", "Estonia"), ("Other country", "Other country")],
     area="Area or city",
-    msg="Message",
+    msg="Describe your situation in your own words",
     consent="I agree that these details are used to reply to this request.",
     partner="I agree that these details may be shared with a partner who can help with this request.",
     send="Send",
@@ -1851,9 +1852,13 @@ WORK_CONSULT = {
     thanks_d="Your request has been sent.",
     thanks_i="Thank you. If this address is already confirmed with FormSubmit, we will reply about self-employment, a company or relocation.",
     options=[
-        ("Self-employed", "Self-employed"),
-        ("Company", "Company"),
-        ("Relocation", "Relocation"),
+        ("Register as self-employed", "Register as self-employed"),
+        ("Open a company", "Open a company"),
+        ("Bookkeeping and accounting", "Bookkeeping and accounting"),
+        ("Tax return", "Tax return"),
+        ("Tax advice (residency, non-dom)", "Tax advice (residency, non-dom)"),
+        ("VAT", "VAT"),
+        ("Relocation and residence permit", "Relocation and residence permit"),
         ("Other", "Other"),
     ],
  ),
@@ -1864,11 +1869,12 @@ WORK_CONSULT = {
     d="Короткая форма для самозанятых, компаний и переезда.",
     title="Работа и переезд",
     interest="Что нужно",
+    choose="Выберите услугу",
     country="Страна компании (необязательно)",
     country_none="Не указана",
     countries=[("Cyprus", "Кипр"), ("Netherlands", "Нидерланды"), ("Estonia", "Эстония"), ("Other country", "Другая страна")],
     area="Район или город",
-    msg="Сообщение",
+    msg="Опишите свою ситуацию своими словами",
     consent="Я согласен, что эти сведения используются, чтобы ответить на этот запрос.",
     partner="Я согласен, что эти сведения могут быть переданы партнёру, который может помочь с этим запросом.",
     send="Отправить",
@@ -1876,9 +1882,13 @@ WORK_CONSULT = {
     thanks_d="Запрос отправлен.",
     thanks_i="Спасибо. Если адрес уже подтверждён в FormSubmit, ответим по самозанятости, компании или переезду.",
     options=[
-        ("Self-employed", "Самозанятость"),
-        ("Company", "Компания"),
-        ("Relocation", "Переезд"),
+        ("Register as self-employed", "Регистрация самозанятым"),
+        ("Open a company", "Открытие компании"),
+        ("Bookkeeping and accounting", "Бухгалтерия и отчётность"),
+        ("Tax return", "Налоговая декларация"),
+        ("Tax advice (residency, non-dom)", "Налоговая консультация (резидентство, non-dom)"),
+        ("VAT", "НДС (VAT)"),
+        ("Relocation and residence permit", "Переезд и ВНЖ"),
         ("Other", "Другое"),
     ],
  ),
@@ -1889,11 +1899,12 @@ WORK_CONSULT = {
     d="Σύντομη φόρμα για αυτοτελώς εργαζομένους, εταιρείες και μετεγκατάσταση.",
     title="Εργασία και μετεγκατάσταση",
     interest="Τι χρειάζεστε",
+    choose="Επιλέξτε υπηρεσία",
     country="Χώρα της εταιρείας (προαιρετικό)",
     country_none="Δεν αναφέρεται",
     countries=[("Cyprus", "Κύπρος"), ("Netherlands", "Ολλανδία"), ("Estonia", "Εσθονία"), ("Other country", "Άλλη χώρα")],
     area="Περιοχή ή πόλη",
-    msg="Μήνυμα",
+    msg="Περιγράψτε την περίπτωσή σας με δικά σας λόγια",
     consent="Συμφωνώ ότι αυτά τα στοιχεία χρησιμοποιούνται για απάντηση σε αυτό το αίτημα.",
     partner="Συμφωνώ ότι αυτά τα στοιχεία μπορούν να κοινοποιηθούν σε συνεργάτη που μπορεί να βοηθήσει με αυτό το αίτημα.",
     send="Αποστολή",
@@ -1901,9 +1912,13 @@ WORK_CONSULT = {
     thanks_d="Το αίτημα στάλθηκε.",
     thanks_i="Ευχαριστούμε. Αν η διεύθυνση έχει ήδη επιβεβαιωθεί στο FormSubmit, θα απαντήσουμε για αυτοεργοδότηση, εταιρεία ή μετεγκατάσταση.",
     options=[
-        ("Self-employed", "Αυτοεργοδότηση"),
-        ("Company", "Εταιρεία"),
-        ("Relocation", "Μετεγκατάσταση"),
+        ("Register as self-employed", "Εγγραφή ως αυτοεργοδοτούμενος"),
+        ("Open a company", "Σύσταση εταιρείας"),
+        ("Bookkeeping and accounting", "Λογιστική και τήρηση βιβλίων"),
+        ("Tax return", "Φορολογική δήλωση"),
+        ("Tax advice (residency, non-dom)", "Φορολογική συμβουλή (φορολογική κατοικία, non-dom)"),
+        ("VAT", "ΦΠΑ"),
+        ("Relocation and residence permit", "Μετεγκατάσταση και άδεια διαμονής"),
         ("Other", "Άλλο"),
     ],
  ),
@@ -1926,7 +1941,7 @@ def work_consult_card(lang, interest=""):
 def work_consult_form(lang, next_path):
     a = WORK_CONSULT[lang]
     base = LEAD[lang]
-    options = "".join(f'<option value="{e(value)}">{e(label)}</option>' for value, label in a["options"])
+    options = f'<option value="" selected>{e(a["choose"])}</option>' + "".join(f'<option value="{e(value)}">{e(label)}</option>' for value, label in a["options"])
     privacy = href(loc(lang, "/privacy/"))
     return f'''<form class="lead" id="workconsultform" action="https://formsubmit.co/{LEADS_EMAIL}" method="POST">
 <input type="hidden" name="_subject" value="mycytax work lead">
@@ -1949,6 +1964,9 @@ def work_consult_form(lang, next_path):
   var q=new URLSearchParams(location.search).get("interest")||"";
   var sel=document.querySelector("#workconsultform select[name=interest]");
   if(!sel||!q) return;
+  // Older links from calculators and guides use the previous option values.
+  var old={{"Self-employed":"Register as self-employed","Company":"Open a company","Relocation":"Relocation and residence permit","Other":"Other"}};
+  if(old[q]) q=old[q];
   Array.prototype.forEach.call(sel.options, function(opt){{ if(opt.value===q) sel.value=q; }});
 }})();
 </script>'''
