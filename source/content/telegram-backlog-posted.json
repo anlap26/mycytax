@@ -23,7 +23,8 @@
       },
       "ru": {
         "at": "2026-12-25T08:28:18Z",
-        "status": "sending"
+        "message_id": "56",
+        "status": "sent"
       },
       "slot": "2026-12-25T10",
       "slug": "tax-residency"
