@@ -38,7 +38,8 @@
       },
       "ru": {
         "at": "2026-12-25T12:56:06Z",
-        "status": "sending"
+        "message_id": "57",
+        "status": "sent"
       },
       "slot": "2026-12-25T14",
       "slug": "non-dom"
