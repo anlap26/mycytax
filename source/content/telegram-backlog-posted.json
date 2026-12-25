@@ -8,7 +8,8 @@
       },
       "ru": {
         "at": "2026-12-25T06:58:01Z",
-        "status": "sending"
+        "message_id": "55",
+        "status": "sent"
       },
       "slot": "manual-2026-12-25T06:58:01Z",
       "slug": "resident-handbook/income-tax-return"
