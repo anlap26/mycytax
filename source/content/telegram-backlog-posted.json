@@ -45,6 +45,18 @@
       },
       "slot": "2026-12-25T14",
       "slug": "non-dom"
+    },
+    {
+      "at": "2026-12-25T16:41:24Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-25T16:41:24Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-25T18",
+      "slug": "for-foreigners/tax-residency-certificate"
     }
   ]
 }
