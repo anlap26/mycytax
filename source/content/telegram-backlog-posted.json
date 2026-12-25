@@ -1,0 +1,17 @@
+{
+  "note": "Old MyCyTax guides repeated in Telegram by telegram_backlog.py: @mycytax Russian, @mycytaxen English. Per guide and language: 'sending' is written before the channel is sent, 'sent' after. Either means do not send again.",
+  "repeat": [
+    {
+      "at": "2026-12-25T06:58:01Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-25T06:58:01Z",
+        "status": "sending"
+      },
+      "slot": "manual-2026-12-25T06:58:01Z",
+      "slug": "resident-handbook/income-tax-return"
+    }
+  ]
+}
