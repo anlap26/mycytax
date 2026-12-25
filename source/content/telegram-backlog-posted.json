@@ -30,6 +30,18 @@
       },
       "slot": "2026-12-25T10",
       "slug": "tax-residency"
+    },
+    {
+      "at": "2026-12-25T12:56:06Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-25T12:56:06Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-25T14",
+      "slug": "non-dom"
     }
   ]
 }
