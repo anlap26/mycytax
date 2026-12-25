@@ -1,0 +1,201 @@
+{
+  "note": "Old MyCyTax guides repeated in Telegram (25 Dec 2026, Kelli): @mycytax Russian (/ru/guides/<slug>/), @mycytaxen English (/guides/<slug>/), the same guide in both channels, silently. Real guides only, live and indexable in both languages; the guides most useful around New Year and January first. 3 a day from the start, one in each Cyprus-time slot from 10:00, 14:00 and 18:00, no end date; each slot takes the guide shown longest ago, never the same guide within 14 days, counting the normal one-time post of a new guide. Guides with valid_until depend on 2026 figures or dates and are not repeated after that day. State lives in telegram-backlog-posted.json.",
+  "queue": [
+    {
+      "slug": "resident-handbook/income-tax-return"
+    },
+    {
+      "slug": "tax-residency"
+    },
+    {
+      "slug": "non-dom"
+    },
+    {
+      "slug": "for-foreigners/tax-residency-certificate"
+    },
+    {
+      "slug": "resident-handbook/tic"
+    },
+    {
+      "slug": "for-foreigners/relocating"
+    },
+    {
+      "slug": "relocation/first-90-days"
+    },
+    {
+      "slug": "relocation/cost-and-tax"
+    },
+    {
+      "slug": "relocation/residence-options"
+    },
+    {
+      "slug": "resident-handbook/residence-registration"
+    },
+    {
+      "slug": "for-foreigners/digital-nomad"
+    },
+    {
+      "slug": "residence-permit"
+    },
+    {
+      "slug": "for-foreigners/cyprus-citizenship-naturalisation"
+    },
+    {
+      "slug": "resident-handbook/bank-account"
+    },
+    {
+      "slug": "resident-handbook/gesy"
+    },
+    {
+      "slug": "resident-handbook/social-insurance"
+    },
+    {
+      "slug": "resident-handbook/driving-licence"
+    },
+    {
+      "slug": "resident-handbook/register-a-car"
+    },
+    {
+      "slug": "resident-handbook/utilities"
+    },
+    {
+      "slug": "taxes-overview"
+    },
+    {
+      "slug": "stamp-duty"
+    },
+    {
+      "slug": "immovable-property-tax"
+    },
+    {
+      "slug": "inheritance-tax"
+    },
+    {
+      "slug": "for-foreigners/companies"
+    },
+    {
+      "slug": "for-foreigners/company-cyprus-netherlands-estonia"
+    },
+    {
+      "slug": "for-foreigners/open-bv-netherlands-non-resident"
+    },
+    {
+      "slug": "ip-box"
+    },
+    {
+      "slug": "for-foreigners/crypto"
+    },
+    {
+      "slug": "for-foreigners/tax-treaties"
+    },
+    {
+      "slug": "buying-as-a-foreigner"
+    },
+    {
+      "slug": "for-foreigners/buying-property"
+    },
+    {
+      "slug": "total-cost"
+    },
+    {
+      "slug": "off-plan"
+    },
+    {
+      "slug": "title-deeds"
+    },
+    {
+      "slug": "selling-and-taxes"
+    },
+    {
+      "slug": "renting-out"
+    },
+    {
+      "slug": "mortgage-comparison"
+    },
+    {
+      "slug": "import-parcels-customs-vat"
+    },
+    {
+      "slug": "for-foreigners/compare",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-uk",
+      "valid_until": "2027-04-05"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-germany",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-greece",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-france",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-netherlands",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-poland",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-portugal",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-italy",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-ireland",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-sweden",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-malta",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-uae",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-ukraine",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-india",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "for-foreigners/cyprus-vs-united-states",
+      "valid_until": "2026-12-31"
+    },
+    {
+      "slug": "international-brokers"
+    },
+    {
+      "slug": "store-savings-and-crypto"
+    },
+    {
+      "slug": "vpn-abroad"
+    }
+  ],
+  "excluded": {
+    "for-foreigners": "Section page (a map of the guides for foreigners), not a guide.",
+    "relocation": "Section page (a list of the relocation pages), not a guide.",
+    "resident-handbook": "Section page (the handbook index), not a guide.",
+    "water-tariff-proposal": "Dated news piece about a proposal that was before the cabinet on 17 November 2026; out of date.",
+    "for-foreigners/cyprus-vs-israel": "Live page is noindex in both languages.",
+    "for-foreigners/cyprus-vs-russia": "Live page is noindex in both languages.",
+    "for-foreigners/cyprus-vs-south-africa": "Live page is noindex in both languages."
+  }
+}

@@ -1,0 +1,81 @@
+# Repeats one old MyCyTax guide per run in Telegram: @mycytax (Russian,
+# /ru/guides/<slug>/) and @mycytaxen (English, /guides/<slug>/), the same guide
+# in both channels, silently (disable_notification). Since 25 Dec 2026 (Kelli asked).
+#
+# The ordered queue is source/content/telegram-backlog.json, the state is
+# source/content/telegram-backlog-posted.json (separate from the normal
+# telegram-posted.json, which is only read). 3 guides a day from the start, one
+# in each Cyprus-time slot from 10:00, 14:00 and 18:00, with no end date. Each
+# slot takes the guide shown longest ago, never the same guide within 14 days;
+# a guide just posted as new by "Post to Telegram" counts as shown then.
+#
+# The normal one-time posting of new guides is not changed.
+#
+# The concurrency group telegram-post is shared with "Post to Telegram", so the
+# two never run at the same time. State pushes rebase and retry, and carry
+# [skip ci]; build.yml ignores the state file.
+#
+# Repository secret: the existing TELEGRAM_BOT_TOKEN.
+name: Repeat old guides in Telegram
+
+on:
+  schedule:
+    # Every 10 minutes at :04, :14, :24, :34, :44 and :54 UTC. GitHub often starts
+    # scheduled runs late or drops them, so there are several attempts in each
+    # slot; each slot still gets at most one guide.
+    - cron: "4,14,24,34,44,54 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print the next guides and do not send them"
+        required: false
+        type: boolean
+        default: false
+      post_now:
+        description: "Manual first post outside the slots (only if nothing was repeated yet)"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-post
+  cancel-in-progress: false
+
+jobs:
+  backlog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Update main
+        run: git pull --ff-only origin main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Telegram backlog tests
+        working-directory: source
+        run: python3 -m unittest test_telegram_backlog.py
+
+      - name: Repeat one old guide
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: "@mycytax"
+          TELEGRAM_CHANNEL_EN: "@mycytaxen"
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true' }}
+          POST_NOW: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.post_now == 'true' }}
+          PUSH_STATE: "1"
+          BASE: https://mycytax.com
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            echo "Dry run: messages are printed below and nothing is sent."
+          fi
+          python3 source/telegram_backlog.py
