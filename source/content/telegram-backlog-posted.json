@@ -90,6 +90,18 @@
       },
       "slot": "2026-12-26T14",
       "slug": "for-foreigners/relocating"
+    },
+    {
+      "at": "2026-12-26T16:06:26Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-26T16:06:26Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-26T18",
+      "slug": "relocation/first-90-days"
     }
   ]
 }
