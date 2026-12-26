@@ -68,7 +68,8 @@
       },
       "ru": {
         "at": "2026-12-26T08:36:35Z",
-        "status": "sending"
+        "message_id": "59",
+        "status": "sent"
       },
       "slot": "2026-12-26T10",
       "slug": "resident-handbook/tic"
