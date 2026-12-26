@@ -98,7 +98,8 @@
       },
       "ru": {
         "at": "2026-12-26T16:06:26Z",
-        "status": "sending"
+        "message_id": "61",
+        "status": "sent"
       },
       "slot": "2026-12-26T18",
       "slug": "relocation/first-90-days"
