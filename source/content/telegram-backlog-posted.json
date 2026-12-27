@@ -128,7 +128,8 @@
       },
       "ru": {
         "at": "2026-12-27T12:42:52Z",
-        "status": "sending"
+        "message_id": "63",
+        "status": "sent"
       },
       "slot": "2026-12-27T14",
       "slug": "relocation/residence-options"
