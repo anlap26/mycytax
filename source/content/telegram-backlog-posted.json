@@ -135,6 +135,18 @@
       },
       "slot": "2026-12-27T14",
       "slug": "relocation/residence-options"
+    },
+    {
+      "at": "2026-12-27T16:27:55Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-27T16:27:55Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-27T18",
+      "slug": "resident-handbook/residence-registration"
     }
   ]
 }
