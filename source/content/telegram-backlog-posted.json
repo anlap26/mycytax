@@ -105,6 +105,18 @@
       },
       "slot": "2026-12-26T18",
       "slug": "relocation/first-90-days"
+    },
+    {
+      "at": "2026-12-27T08:01:59Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-27T08:01:59Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-27T10",
+      "slug": "relocation/cost-and-tax"
     }
   ]
 }
