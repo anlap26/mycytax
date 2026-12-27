@@ -120,6 +120,18 @@
       },
       "slot": "2026-12-27T10",
       "slug": "relocation/cost-and-tax"
+    },
+    {
+      "at": "2026-12-27T12:42:52Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-27T12:42:52Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-27T14",
+      "slug": "relocation/residence-options"
     }
   ]
 }
