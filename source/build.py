@@ -791,8 +791,15 @@ def partners_block(lang, kind, slug, data=None):
 
 def inline(text):
     text = e(text)
+    def _link(m):
+        label, url = m.group(1), m.group(2)
+        # EasyStaff partner link (27 Dec 2026): marked as sponsored.
+        if url.startswith("https://easystaff.io/?ref="):
+            return f'<a href="{url}" rel="sponsored noopener noreferrer" target="_blank">{label}</a>'
+        return f'<a href="{url}">{label}</a>'
+
     text = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+|/[^\s)]+)\)",
-                  lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', text)
+                  _link, text)
     return text
 
 def parse(md):
