@@ -113,7 +113,8 @@
       },
       "ru": {
         "at": "2026-12-27T08:01:59Z",
-        "status": "sending"
+        "message_id": "62",
+        "status": "sent"
       },
       "slot": "2026-12-27T10",
       "slug": "relocation/cost-and-tax"
