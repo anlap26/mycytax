@@ -312,6 +312,10 @@
       }
     },
     "freelancer-invoice-foreign-clients": {
+      "en": {
+        "at": "2026-12-27T14:26:41Z",
+        "status": "sent"
+      },
       "ru": {
         "at": "2026-12-27T14:26:41Z",
         "status": "sent"
