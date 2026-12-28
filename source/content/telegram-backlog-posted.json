@@ -165,6 +165,18 @@
       },
       "slot": "2026-12-28T10",
       "slug": "for-foreigners/digital-nomad"
+    },
+    {
+      "at": "2026-12-28T12:09:00Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-28T12:09:00Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-28T14",
+      "slug": "residence-permit"
     }
   ]
 }
