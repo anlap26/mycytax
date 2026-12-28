@@ -158,7 +158,8 @@
       },
       "ru": {
         "at": "2026-12-28T08:24:11Z",
-        "status": "sending"
+        "message_id": "66",
+        "status": "sent"
       },
       "slot": "2026-12-28T10",
       "slug": "for-foreigners/digital-nomad"
