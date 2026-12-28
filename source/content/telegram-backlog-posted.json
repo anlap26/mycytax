@@ -180,6 +180,18 @@
       },
       "slot": "2026-12-28T14",
       "slug": "residence-permit"
+    },
+    {
+      "at": "2026-12-28T16:50:17Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-28T16:50:17Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-28T18",
+      "slug": "for-foreigners/cyprus-citizenship-naturalisation"
     }
   ]
 }
