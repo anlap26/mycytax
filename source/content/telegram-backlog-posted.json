@@ -150,6 +150,18 @@
       },
       "slot": "2026-12-27T18",
       "slug": "resident-handbook/residence-registration"
+    },
+    {
+      "at": "2026-12-28T08:24:11Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-28T08:24:11Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-28T10",
+      "slug": "for-foreigners/digital-nomad"
     }
   ]
 }
