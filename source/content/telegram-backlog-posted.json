@@ -188,7 +188,8 @@
       },
       "ru": {
         "at": "2026-12-28T16:50:17Z",
-        "status": "sending"
+        "message_id": "68",
+        "status": "sent"
       },
       "slot": "2026-12-28T18",
       "slug": "for-foreigners/cyprus-citizenship-naturalisation"
