@@ -173,7 +173,8 @@
       },
       "ru": {
         "at": "2026-12-28T12:09:00Z",
-        "status": "sending"
+        "message_id": "67",
+        "status": "sent"
       },
       "slot": "2026-12-28T14",
       "slug": "residence-permit"
