@@ -195,6 +195,18 @@
       },
       "slot": "2026-12-28T18",
       "slug": "for-foreigners/cyprus-citizenship-naturalisation"
+    },
+    {
+      "at": "2026-12-29T08:46:30Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-29T08:46:30Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-29T10",
+      "slug": "resident-handbook/bank-account"
     }
   ]
 }
