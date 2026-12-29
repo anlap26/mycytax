@@ -225,6 +225,18 @@
       },
       "slot": "2026-12-29T14",
       "slug": "resident-handbook/gesy"
+    },
+    {
+      "at": "2026-12-29T16:35:01Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-29T16:35:01Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-29T18",
+      "slug": "resident-handbook/social-insurance"
     }
   ]
 }
