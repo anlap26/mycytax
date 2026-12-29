@@ -233,7 +233,8 @@
       },
       "ru": {
         "at": "2026-12-29T16:35:01Z",
-        "status": "sending"
+        "message_id": "71",
+        "status": "sent"
       },
       "slot": "2026-12-29T18",
       "slug": "resident-handbook/social-insurance"
