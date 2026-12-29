@@ -203,7 +203,8 @@
       },
       "ru": {
         "at": "2026-12-29T08:46:30Z",
-        "status": "sending"
+        "message_id": "69",
+        "status": "sent"
       },
       "slot": "2026-12-29T10",
       "slug": "resident-handbook/bank-account"
