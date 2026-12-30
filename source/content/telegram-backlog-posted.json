@@ -255,6 +255,18 @@
       },
       "slot": "2026-12-30T10",
       "slug": "resident-handbook/driving-licence"
+    },
+    {
+      "at": "2026-12-30T12:16:03Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-30T12:16:03Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-30T14",
+      "slug": "resident-handbook/register-a-car"
     }
   ]
 }
