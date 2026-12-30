@@ -240,6 +240,18 @@
       },
       "slot": "2026-12-29T18",
       "slug": "resident-handbook/social-insurance"
+    },
+    {
+      "at": "2026-12-30T08:30:55Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-30T08:30:55Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-30T10",
+      "slug": "resident-handbook/driving-licence"
     }
   ]
 }
