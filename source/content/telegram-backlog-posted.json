@@ -248,7 +248,8 @@
       },
       "ru": {
         "at": "2026-12-30T08:30:55Z",
-        "status": "sending"
+        "message_id": "72",
+        "status": "sent"
       },
       "slot": "2026-12-30T10",
       "slug": "resident-handbook/driving-licence"
