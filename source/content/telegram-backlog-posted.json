@@ -270,6 +270,18 @@
       },
       "slot": "2026-12-30T14",
       "slug": "resident-handbook/register-a-car"
+    },
+    {
+      "at": "2026-12-30T16:00:46Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-30T16:00:46Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-30T18",
+      "slug": "resident-handbook/utilities"
     }
   ]
 }
