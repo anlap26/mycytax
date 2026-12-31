@@ -285,6 +285,18 @@
       },
       "slot": "2026-12-30T18",
       "slug": "resident-handbook/utilities"
+    },
+    {
+      "at": "2026-12-31T08:52:47Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-31T08:52:47Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-31T10",
+      "slug": "taxes-overview"
     }
   ]
 }
