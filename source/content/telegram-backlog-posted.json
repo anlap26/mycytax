@@ -308,7 +308,8 @@
       },
       "ru": {
         "at": "2026-12-31T12:37:36Z",
-        "status": "sending"
+        "message_id": "76",
+        "status": "sent"
       },
       "slot": "2026-12-31T14",
       "slug": "stamp-duty"
