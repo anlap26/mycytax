@@ -315,6 +315,18 @@
       },
       "slot": "2026-12-31T14",
       "slug": "stamp-duty"
+    },
+    {
+      "at": "2026-12-31T16:22:30Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-31T16:22:30Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-31T18",
+      "slug": "immovable-property-tax"
     }
   ]
 }
