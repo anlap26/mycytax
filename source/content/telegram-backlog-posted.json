@@ -293,7 +293,8 @@
       },
       "ru": {
         "at": "2026-12-31T08:52:47Z",
-        "status": "sending"
+        "message_id": "75",
+        "status": "sent"
       },
       "slot": "2026-12-31T10",
       "slug": "taxes-overview"
