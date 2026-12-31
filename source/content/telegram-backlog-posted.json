@@ -323,7 +323,8 @@
       },
       "ru": {
         "at": "2026-12-31T16:22:30Z",
-        "status": "sending"
+        "message_id": "77",
+        "status": "sent"
       },
       "slot": "2026-12-31T18",
       "slug": "immovable-property-tax"
