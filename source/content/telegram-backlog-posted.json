@@ -300,6 +300,18 @@
       },
       "slot": "2026-12-31T10",
       "slug": "taxes-overview"
+    },
+    {
+      "at": "2026-12-31T12:37:36Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-31T12:37:36Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-31T14",
+      "slug": "stamp-duty"
     }
   ]
 }
