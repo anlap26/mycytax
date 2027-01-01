@@ -338,7 +338,8 @@
       },
       "ru": {
         "at": "2027-01-01T08:17:49Z",
-        "status": "sending"
+        "message_id": "78",
+        "status": "sent"
       },
       "slot": "2027-01-01T10",
       "slug": "inheritance-tax"
