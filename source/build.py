@@ -3150,6 +3150,7 @@ GUIDE_KEYWORDS = {
 STACK_TABLE_GUIDES = {
     "for-foreigners/company-cyprus-netherlands-estonia",
     "for-foreigners/open-bv-netherlands-non-resident",
+    "for-foreigners/open-nv-netherlands",
 }
 WORK_GUIDES = set(STACK_TABLE_GUIDES)
 

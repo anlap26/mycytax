@@ -1,0 +1,471 @@
+{
+  "slug": "for-foreigners/open-nv-netherlands",
+  "ru": {
+    "title": "Как открыть, зарегистрировать или купить NV в Нидерландах (2027)",
+    "description": "Нидерландское акционерное общество NV (naamloze vennootschap): капитал €45 000, регистрация через нотариуса и KVK, расходы, налоги и проверка компании перед покупкой.",
+    "answer": "NV (naamloze vennootschap) — нидерландское акционерное общество. Для его создания нужен стартовый капитал не менее €45 000. Компанию учреждают через гражданского нотариуса, который регистрирует её в KVK. Эта форма подходит для привлечения крупных инвестиций и выхода на биржу; небольшому бизнесу обычно достаточно BV.",
+    "body": "Проверено: 1 января 2027 года.\n\n## Короткий ответ\n\nОткрывать NV в Нидерландах имеет смысл, если вы планируете привлечь крупный капитал за счёт выпуска акций или готовитесь к выходу на биржу. Акционеры должны внести не менее €45 000, а учредительный акт оформляет гражданский нотариус [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/). NV не обязана размещать акции на бирже, и её единственным акционером может быть один человек [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/).\n\nДля фрилансера или небольшого бизнеса с несколькими партнёрами обычно проще частная компания с ограниченной ответственностью BV. Налога на прибыль выбор NV не снижает: для обеих форм действуют одинаковые ставки.\n\n## Чем NV отличается от BV\n\n| Особенность | NV | BV |\n|---|---|---|\n| Тип | Акционерное общество (публичная компания) | Частная компания с ограниченной ответственностью |\n| Стартовый капитал | Не менее €45 000 | Минимальный стартовый капитал не требуется |\n| Акции | Как правило, свободно покупаются и продаются, могут обращаться на бирже | Удобнее, если нужно ограничить круг покупателей акций |\n| Создание | Через гражданского нотариуса | Через гражданского нотариуса |\n| Налог на прибыль | 19% и 25,8% | 19% и 25,8% |\n| Для чего подходит | Крупные инвестиции, много инвесторов, возможный выход на биржу | Основатели и небольшой круг владельцев |\n\nИсточники: [KVK о NV](https://www.kvk.nl/en/starting/public-limited-company-nv/), [Business.gov.nl о BV](https://business.gov.nl/running-your-business/legal-forms-and-governance/private-limited-company-in-the-netherlands/), [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/tarieven_vennootschapsbelasting). О частной компании читайте в руководстве [как открыть BV в Нидерландах нерезиденту](/ru/guides/for-foreigners/open-bv-netherlands-non-resident/).\n\nПодумайте, кому будет принадлежать компания после следующего привлечения денег. Если это те же два-три человека, что и сейчас, NV потребует больше капитала и почти ничего не даст взамен. Если инвесторы будут часто входить в капитал и выходить из него или инвестор сам настаивает на NV, дополнительные расходы могут быть оправданы.\n\n## Капитал €45 000 и другие расходы на запуск\n\n€45 000 — это не пошлина, а капитал, который вносят акционеры. Компания может тратить эти деньги на свою деятельность. Зафиксируйте письменно, кто сколько вносит и сколько акций получает. Количество и виды акций указываются в учредительном акте [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). Если вы хотите внести имущество или оборудование вместо денег, обсудите это с нотариусом заранее, до подписания документов: такой вклад нужно отразить при учреждении.\n\n| Статья | Сумма в 2027 году |\n|---|---|\n| Стартовый капитал | Не менее €45 000 |\n| Гражданский нотариус для NV | Обычно от €400 до €2 200, в зависимости от нотариуса и сложности |\n| Регистрационный сбор KVK, единовременно | €87,55, учитывается для целей налогообложения |\n| Цифровая заверенная выписка KVK | €9,85 |\n| Бумажная заверенная выписка KVK | €19,70 |\n| Документ из реестра KVK, например устав или годовой отчёт | €4,00 |\n| Код LEI (идентификатор юридического лица) в KVK, нужен для торговли на бирже | €80 за первичную регистрацию, €49,20 в год за продление |\n\nИсточники: [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/), [тарифы KVK с января 2027 года](https://www.kvk.nl/producten-bestellen/tarievenoverzicht/), [регистрационный сбор KVK](https://www.kvk.nl/inschrijven/inschrijfvergoeding/).\n\nПри минимальном капитале на запуск понадобится примерно от €45 488 до €47 288, не считая адреса, бухгалтерии и банка. Если три основателя вносят по €15 000, расходы на учреждение им тоже придётся распределить между собой. Запросите письменные предложения у двух-трёх нотариусов и уточните, входят ли в цену переводы, регистрация в KVK и внесение сведений о бенефициарах.\n\n## Регистрация NV: пошаговый порядок\n\n1. **Определите владельцев и капитал.** Учредитель может быть один. Если их несколько, договоритесь о распределении акций, составе правления и порядке входа новых инвесторов.\n2. **Подготовьте адрес и проверьте условия для деятельности.** Начать бизнес в Нидерландах можно, живя за границей, но, по данным Business.gov.nl, нужна постоянная фактическая деятельность в стране и нидерландский деловой адрес. Абонентский ящик не подходит [Business.gov.nl](https://business.gov.nl/starting-your-business/starting-situations/starting-a-business-in-the-netherlands-from-abroad/).\n3. **Обратитесь к нотариусу.** Нотариус сообщит, какие документы нужны для подтверждения личности и владения и требуется ли легализация или перевод иностранных документов. По информации KVK, учредить NV можно и в цифровом формате [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/).\n4. **Согласуйте устав.** В нём указывают название, место нахождения, цели и виды деятельности, стоимость акций, порядок назначения директоров, право подписи и то, кто действует вместо директора, если тот не может выполнять свои функции [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/articles-of-association/).\n5. **Подпишите акт и внесите капитал.** Учредительный акт (oprichtingsakte) включает устав (statuten).\n6. **Дождитесь регистрации в KVK.** Обычно нотариус сам регистрирует NV, её директоров и конечных бенефициаров (UBO), поэтому идти в KVK не нужно [KVK](https://www.kvk.nl/inschrijven/inschrijven-naamloze-vennootschap/).\n7. **Получите письма.** KVK отправляет на почтовый адрес компании письмо с номером KVK и выставляет счёт за регистрацию. KVK передаёт данные налоговой службе, которая в течение двух недель присылает письмо и, если нужно, идентификационный номер НДС и налоговый номер для НДС [KVK](https://www.kvk.nl/inschrijven/inschrijven-naamloze-vennootschap/).\n8. **Оформите eHerkenning и откройте счёт.** Декларацию по налогу на прибыль можно подавать через Mijn Belastingdienst Zakelijk; для входа нужна платная электронная идентификация eHerkenning [KVK](https://www.kvk.nl/inschrijven/inschrijven-naamloze-vennootschap/). Заранее спросите банк, что он потребует от иностранных владельцев: некоторым банкам нужна выписка KVK [KVK](https://www.kvk.nl/inschrijven/inschrijfvergoeding/).\n\nКонечный бенефициар (UBO) — человек, который в конечном счёте владеет компанией или контролирует её, например владеет более чем 25% акций. Единственный учредитель сам является бенефициаром. NV, акции которой котируются на бирже, бенефициаров не регистрирует [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/).\n\n### Если нужно действовать до регистрации\n\nИногда помещение нужно арендовать или договор с поставщиком подписать ещё до завершения работы нотариуса. Тогда нотариус может зарегистрировать создаваемую NV (NV i.o.), которая получит номер KVK. Сообщите контрагенту, что компания ещё создаётся. По договорам, заключённым от имени NV i.o., вы отвечаете лично, а после учреждения нужно добиться, чтобы NV приняла эти договоры на себя [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). При переходе от NV i.o. к NV повторный регистрационный сбор не взимается [KVK](https://www.kvk.nl/inschrijven/inschrijven-besloten-vennootschap-of-naamloze-vennootschap-in-oprichting/). Ведите список всех договоров этого периода и оформите их принятие новой компанией письменно.\n\n## Покупка готовой NV\n\nПродавцы предлагают и готовые NV, иногда называя их компаниями без долгов. Покупка акций не стирает историю компании: юридическое лицо остаётся прежним, и при смене владельца акций номер KVK не меняется [KVK](https://www.kvk.nl/en/about-the-business-register/new-owner-new-kvk-number/). Вместе с акциями вы получаете все активы и обязательства этого юридического лица.\n\nСначала определите, что именно вы покупаете:\n- **Акции NV.** Вы становитесь акционером существующей компании, номер KVK сохраняется.\n- **Бизнес или его активы.** Другой бизнес получает отдельные активы и направления деятельности. При передаче всего бизнеса другому владельцу он обычно получает новый номер KVK [KVK](https://www.kvk.nl/en/about-the-business-register/new-owner-new-kvk-number/). В этом случае можно точно перечислить, какие помещения, оборудование, интеллектуальная собственность, разрешения и договоры переходят к покупателю [KVK](https://www.kvk.nl/verkopen-en-overnemen/stappenplan-bedrijf-overnemen/).\n\nЕщё до внесения аванса недорогая проверка в KVK даст много полезной информации. В 2027 году онлайн-просмотр истории компании в реестре стоит €3,00, а документ из реестра, например устав или годовой отчёт, — €4,00 [KVK](https://www.kvk.nl/producten-bestellen/tarievenoverzicht/). Посмотрите прежние названия и состав директоров, за все ли годы сдана отчётность и кто имеет право подписи.\n\nПо словам KVK, покупатель обязан проверить компанию, и KVK рекомендует проводить проверку (due diligence) с бухгалтером или налоговым консультантом. Обычно сначала подписывают письмо о намерениях: как правило, оно не связывает стороны полностью, но условия о конфиденциальности в нём часто обязательны [KVK](https://www.kvk.nl/verkopen-en-overnemen/stappenplan-bedrijf-overnemen/). Запросите как минимум:\n- годовую отчётность за последние три года, если компания существует столько времени, а также свежие управленческие отчёты и банковские выписки;\n- список акционеров и подтверждение, что продавцу принадлежат акции и они не заложены;\n- налоговые декларации и подтверждения уплаты налогов, сведения о кредитах, гарантиях и незавершённых спорах;\n- договоры с клиентами, поставщиками и арендодателями, особенно условия, которые меняются при смене владельца;\n- список сотрудников, поскольку вместе с бизнесом обычно переходят и работники [KVK](https://www.kvk.nl/verkopen-en-overnemen/stappenplan-bedrijf-overnemen/).\n\nЕсли в цене учтены неиспользованные налоговые убытки, проверьте их отдельно. Business.gov.nl отмечает, что в некоторых случаях, в том числе при изменении состава участия в компании, зачесть убытки нельзя [Business.gov.nl](https://business.gov.nl/regulations/corporate-income-tax/).\n\nВ договоре купли-продажи укажите цену, гарантии продавца и порядок действий, если обнаружится скрытый долг. До оплаты остатка спросите нидерландского нотариуса или юриста, в какой форме передаются конкретные акции. После сделки обновите в KVK данные о директорах и адресе и измените сведения о бенефициарах [KVK](https://www.kvk.nl/en/help-and-contact/ubo-register/). Для изменения устава или официального названия нужен нотариальный акт [KVK](https://www.kvk.nl/en/report-a-change/changing-the-details-of-a-partnership-or-legal-entity/).\n\nДеньги за акции получает продавец, в капитал самой компании они не поступают. Отдельно предусмотрите средства, которые понадобятся NV после покупки.\n\n## Как управляется NV\n\nВысшая власть принадлежит акционерам. Общее собрание проводится не реже одного раза в год; акционеры могут назначать и отстранять членов правления [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). Текущей работой руководит правление. В зависимости от устава директор подписывает договоры самостоятельно или только совместно с другим директором [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/).\n\nУ многих NV есть наблюдательный совет (raad van commissarissen): отдельный орган или наблюдатели в составе одного совета с директорами. По данным KVK, наблюдательный совет обязателен для так называемой Structuur-NV. KVK указывает этот режим для компаний, где более 100 сотрудников и подписанный капитал превышает €16 млн более трёх лет [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). Если вы хотите создать наблюдательный совет, предусмотрите его в уставе [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/articles-of-association/).\n\nПри нескольких акционерах можно также заключить акционерное соглашение по вопросам, которые подробно не описаны в уставе. Попросите нотариуса проверить, не противоречат ли документы друг другу, и обновляйте оба при входе нового инвестора.\n\nОбычно NV сама отвечает по своим долгам, а акционер рискует потерять вложенные в акции деньги. Но директор может нести личную ответственность за ненадлежащее управление, например если он вовремя не сообщил налоговой о проблемах с платежами или подписал договор, зная, что компания не сможет его выполнить. Кроме того, банки часто требуют от директоров личного поручительства по кредиту [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). Читайте договор поручительства отдельно от кредитного договора: он лишает вас части защиты, которую даёт NV.\n\n## Налоги нидерландской NV\n\n### Налог на прибыль\n\n[Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/belastingplicht_en_aangifte/belastingplicht_en_aangifte) требует подавать декларацию по налогу на прибыль от всех NV и BV.\n\nBelastingdienst публикует следующие ставки на 2026 год, и те же ставки указаны на действующей нидерландской странице KVK о NV: 19% на налогооблагаемую прибыль до €200 000 и 25,8% на часть свыше €200 000 [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/tarieven_vennootschapsbelasting), [KVK](https://www.kvk.nl/starten/de-naamloze-vennootschap-nv/). По повышенной ставке облагается только превышение. Перед подачей декларации проверьте ставки на сайте Belastingdienst за нужный год: 1 января 2027 года последним годом в таблице налоговой службы был указан 2026-й.\n\n| Налогооблагаемая прибыль | Налог по ставкам 19% / 25,8% | Прибыль после налога на прибыль |\n|---|---|---|\n| €100 000 | €19 000 | €81 000 |\n| €200 000 | €38 000 | €162 000 |\n| €300 000 | €38 000 + €25 800 = €63 800 | €236 200 |\n\nЕсли финансовый год совпадает с календарным, декларацию нужно подать до 1 июня следующего года. При другом финансовом годе срок составляет пять месяцев после его окончания. Если компания начала работу в течение года и завершила короткий первый финансовый год не 31 декабря, декларацию подают до 1 апреля следующего календарного года [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/aangifte-vennootschapsbelasting-doen/aangifte-vennootschapsbelasting-doen). Если вы не успеваете, можно запросить продление срока.\n\n### Дивиденды и акционеры\n\nПри выплате дивидендов NV обычно удерживает 15% налога на дивиденды [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/dividendbelasting/als_u_dividend_uitkeert/als_u_dividend_uitkeert) и должна подать декларацию по этому налогу в течение месяца после выплаты [Business.gov.nl](https://business.gov.nl/regulations/dividend-tax/). Есть исключения: например, многие дивиденды нидерландской компании-акционеру с долей не менее 5% освобождаются от удержания. Акционер, который живёт или зарегистрирован за рубежом, может получить освобождение или возврат налога, в том числе по соглашению об избежании двойного налогообложения [Business.gov.nl](https://business.gov.nl/regulations/dividend-tax/).\n\nДопустим, налогооблагаемая прибыль NV составила €100 000, налог на прибыль — €19 000, а оставшиеся €81 000 распределены между акционерами — физическими лицами. После удержания 15% (€12 150) им выплатят €68 850. Затем акционеры рассчитывают личный налог, в счёт которого может быть зачтён налог, удержанный в Нидерландах.\n\nВ Нидерландах у человека есть существенное участие (aanmerkelijk belang), если он сам или вместе с налоговым партнёром прямо или косвенно владеет не менее чем 5% акций или аналогичных прав [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/vermogen_en_aanmerkelijk_belang/aanmerkelijk_belang/wanneer_hebt_u_een_aanmerkelijk_belang/wanneer_hebt_u_een_aanmerkelijk_belang). Дивиденды и доход от продажи таких акций облагаются по правилам для существенного участия. Если вы живёте за пределами Нидерландов, проверьте и правила своей страны. Подробнее — в руководствах о [налоговых соглашениях](/ru/guides/for-foreigners/tax-treaties/) и [сравнении налогов Кипра и Нидерландов](/ru/guides/for-foreigners/cyprus-vs-netherlands/). Если вы получаете дивиденды как нон-дом на Кипре, [калькулятор для нон-домов Кипра](/ru/calculators/non-dom/) покажет кипрскую часть; нидерландский налог он не рассчитывает.\n\n### Где управляют компанией\n\nПо нидерландскому закону о налоге на прибыль компания, созданная по праву Нидерландов, считается находящейся в Нидерландах. Belastingdienst также учитывает, где находится руководство и головной офис и где проходят собрания акционеров [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/belastingplicht_en_aangifte/belastingplicht_en_aangifte). Если вы полностью управляете NV из другой страны, эта страна тоже может претендовать на налогообложение компании. Фиксируйте в протоколах правления, где решения принимаются на самом деле, и получите консультацию в обеих странах, прежде чем создавать компанию для удалённого управления. Для владельцев, живущих на Кипре, есть [калькулятор налогового резидентства Кипра](/ru/calculators/tax-residency/) и [калькулятор сравнения стран](/ru/calculators/compare-countries/).\n\n### Зарплата директора и НДС\n\nЕсли вы владеете существенной долей и работаете в компании, вы должны получать обычную для такой работы зарплату. В 2027 году ориентир составляет €60 000 в год против €58 000 в 2026 году. Берётся наибольшая из трёх сумм: этот ориентир, зарплата на наиболее сопоставимой должности и зарплата самого высокооплачиваемого сотрудника компании или связанной с ней компании. Меньшая зарплата возможна, если доказать, что аналогичная работа оплачивается ниже [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/vermogen_en_aanmerkelijk_belang/aanmerkelijk_belang/loon_en_aanmerkelijk_belang/).\n\nСтандартная ставка НДС в Нидерландах — 21%. Для некоторых товаров и услуг действуют ставки 9% или 0%, другие освобождены от НДС [ставки НДС](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/tarieven_en_vrijstellingen/). При найме первого сотрудника NV должна зарегистрироваться как работодатель в налоговой службе и сообщить об этом в KVK [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/).\n\n## Годовая отчётность\n\nNV должна вести учёт, составлять годовую финансовую отчётность и сдавать её в KVK, где отчётность доступна публике. Объём сведений зависит от размера компании. KVK указывает, что в любом случае отчётность нужно сдать в течение 12 месяцев после окончания финансового года, а точный срок зависит от вида юридического лица [KVK](https://www.kvk.nl/en/filing/filing-financial-statements/). Не откладывайте отчётность до этого предельного срока: она нужна и для декларации по налогу на прибыль, которую компания с календарным финансовым годом подаёт до 1 июня.\n\n## Выход на биржу, преобразование и закрытие NV\n\nСоздание NV и выход на биржу — разные этапы. Для первичного размещения акций (IPO) на Euronext Amsterdam Business.gov.nl называет такие условия: бизнес существует более пяти лет, собственный капитал составляет не менее €5 млн, стоимость выпускаемых акций превышает €5 млн, а прибыль была как минимум в трёх из последних пяти лет [Business.gov.nl](https://business.gov.nl/finance-and-taxes/arrange-financing/stock-exchange/). Для малого и среднего бизнеса есть площадка NPEX: не менее трёх лет существования, хотя бы один прибыльный год и привлечение финансирования не менее €500 000 [Business.gov.nl](https://business.gov.nl/finance-and-taxes/arrange-financing/stock-exchange/). Если NV котируется на бирже и у неё есть наблюдательный совет, не менее трети его членов должны составлять женщины [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/).\n\nЕсли существующей NV эта форма больше не нужна, её можно преобразовать в BV через гражданского нотариуса. KVK подтверждает, что при преобразовании NV в BV номер KVK не меняется [KVK](https://www.kvk.nl/en/about-the-business-register/new-owner-new-kvk-number/).\n\nЧтобы закрыть NV, общее собрание акционеров должно принять решение о её ликвидации. Отменить это решение нельзя. Компания ещё некоторое время существует, чтобы погасить долги и продать активы, а о решении нужно сообщить в KVK [Business.gov.nl](https://business.gov.nl/ending-or-transferring-your-business/ending-your-business/dissolution-of-a-legal-entity/). Не стоит продавать компанию или просто снимать её с учёта, чтобы избежать расчётов с налоговой службой.\n\n## Какой вариант выбрать\n\n- **Вы начинаете крупный проект с несколькими инвесторами:** создайте новую NV и тщательно проработайте устав до первой инвестиции.\n- **Вам нужен действующий бизнес с клиентами, сотрудниками или разрешениями:** рассмотрите покупку существующей NV и определяйте окончательную цену только после проверки.\n- **У вас небольшая команда и главное — ограничить ответственность:** начните с [BV](/ru/guides/for-foreigners/open-bv-netherlands-non-resident/).\n- **Вы ещё выбираете страну:** сравните [Кипр, Нидерланды и Эстонию для открытия компании](/ru/guides/for-foreigners/company-cyprus-netherlands-estonia/).\n",
+    "faq": [
+      {
+        "q": "Какой капитал нужен для NV в Нидерландах?",
+        "a": "Не менее €45 000. Это капитал, который вносят акционеры; отдельно оплачиваются услуги нотариуса и регистрационный сбор KVK, который в 2027 году составляет €87,55."
+      },
+      {
+        "q": "Может ли один человек открыть NV в Нидерландах?",
+        "a": "Да. NV может создать один учредитель, который станет её единственным акционером и конечным бенефициаром."
+      },
+      {
+        "q": "Обязана ли нидерландская NV выходить на биржу?",
+        "a": "Нет. NV может существовать без биржевого листинга. Выход на биржу — отдельная процедура со своими условиями, например требованиями к сроку работы, собственному капиталу и прибыли для IPO на Euronext Amsterdam."
+      },
+      {
+        "q": "Сохраняется ли номер KVK при продаже NV?",
+        "a": "Да, если новому владельцу передаются акции. Если же другому владельцу передаётся весь бизнес, он обычно получает новый номер KVK."
+      },
+      {
+        "q": "Платит ли NV меньше налогов, чем BV?",
+        "a": "Нет. Обе компании платят нидерландский налог на прибыль: 19% с налогооблагаемой прибыли до €200 000 и 25,8% с суммы превышения по ставкам на 2026 год, опубликованным Belastingdienst."
+      }
+    ],
+    "howto": [
+      {
+        "name": "Определите владельцев и капитал",
+        "text": "Договоритесь о составе акционеров, вкладах на общую сумму не менее €45 000, распределении акций и директорах."
+      },
+      {
+        "name": "Подготовьте деловой адрес в Нидерландах",
+        "text": "Нужен реальный деловой адрес в Нидерландах; абонентский ящик не подходит."
+      },
+      {
+        "name": "Подпишите акт у гражданского нотариуса",
+        "text": "Нотариус оформляет учредительный акт с уставом лично или в цифровом формате."
+      },
+      {
+        "name": "Зарегистрируйте компанию в KVK и реестре бенефициаров",
+        "text": "Обычно нотариус регистрирует NV, её директоров и бенефициаров. Регистрационный сбор KVK в 2027 году — €87,55."
+      },
+      {
+        "name": "Настройте подачу налогов и откройте счёт",
+        "text": "Получите письма KVK и налоговой службы, оформите eHerkenning и откройте банковский счёт для бизнеса."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Public limited company (NV), Business.gov.nl",
+        "url": "https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/"
+      },
+      {
+        "name": "Public limited company (NV), KVK",
+        "url": "https://www.kvk.nl/en/starting/public-limited-company-nv/"
+      },
+      {
+        "name": "De naamloze vennootschap, KVK",
+        "url": "https://www.kvk.nl/starten/de-naamloze-vennootschap-nv/"
+      },
+      {
+        "name": "Inschrijven naamloze vennootschap, KVK",
+        "url": "https://www.kvk.nl/inschrijven/inschrijven-naamloze-vennootschap/"
+      },
+      {
+        "name": "BV or NV in the process of incorporation, KVK",
+        "url": "https://www.kvk.nl/inschrijven/inschrijven-besloten-vennootschap-of-naamloze-vennootschap-in-oprichting/"
+      },
+      {
+        "name": "Private limited company (BV), Business.gov.nl",
+        "url": "https://business.gov.nl/running-your-business/legal-forms-and-governance/private-limited-company-in-the-netherlands/"
+      },
+      {
+        "name": "KVK tariffs 2027",
+        "url": "https://www.kvk.nl/producten-bestellen/tarievenoverzicht/"
+      },
+      {
+        "name": "KVK registration fee",
+        "url": "https://www.kvk.nl/inschrijven/inschrijfvergoeding/"
+      },
+      {
+        "name": "Articles of association, Business.gov.nl",
+        "url": "https://business.gov.nl/running-your-business/legal-forms-and-governance/articles-of-association/"
+      },
+      {
+        "name": "Starting a business in the Netherlands from abroad, Business.gov.nl",
+        "url": "https://business.gov.nl/starting-your-business/starting-situations/starting-a-business-in-the-netherlands-from-abroad/"
+      },
+      {
+        "name": "Buying a business, KVK",
+        "url": "https://www.kvk.nl/verkopen-en-overnemen/stappenplan-bedrijf-overnemen/"
+      },
+      {
+        "name": "New owner and the KVK number, KVK",
+        "url": "https://www.kvk.nl/en/about-the-business-register/new-owner-new-kvk-number/"
+      },
+      {
+        "name": "UBO register, KVK",
+        "url": "https://www.kvk.nl/en/help-and-contact/ubo-register/"
+      },
+      {
+        "name": "Corporate income tax rates, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/tarieven_vennootschapsbelasting"
+      },
+      {
+        "name": "Corporate tax liability, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/belastingplicht_en_aangifte/belastingplicht_en_aangifte"
+      },
+      {
+        "name": "Filing a corporate tax return, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/aangifte-vennootschapsbelasting-doen/aangifte-vennootschapsbelasting-doen"
+      },
+      {
+        "name": "Dividend tax when paying dividends, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/dividendbelasting/als_u_dividend_uitkeert/als_u_dividend_uitkeert"
+      },
+      {
+        "name": "Dividend tax, Business.gov.nl",
+        "url": "https://business.gov.nl/regulations/dividend-tax/"
+      },
+      {
+        "name": "Substantial interest, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/vermogen_en_aanmerkelijk_belang/aanmerkelijk_belang/wanneer_hebt_u_een_aanmerkelijk_belang/wanneer_hebt_u_een_aanmerkelijk_belang"
+      },
+      {
+        "name": "Customary salary, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/vermogen_en_aanmerkelijk_belang/aanmerkelijk_belang/loon_en_aanmerkelijk_belang/"
+      },
+      {
+        "name": "VAT rates and exemptions, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/tarieven_en_vrijstellingen/"
+      },
+      {
+        "name": "Offsetting losses, Business.gov.nl",
+        "url": "https://business.gov.nl/regulations/corporate-income-tax/"
+      },
+      {
+        "name": "Filing financial statements, KVK",
+        "url": "https://www.kvk.nl/en/filing/filing-financial-statements/"
+      },
+      {
+        "name": "Stock exchange financing, Business.gov.nl",
+        "url": "https://business.gov.nl/finance-and-taxes/arrange-financing/stock-exchange/"
+      },
+      {
+        "name": "Changing the details of a legal entity, KVK",
+        "url": "https://www.kvk.nl/en/report-a-change/changing-the-details-of-a-partnership-or-legal-entity/"
+      },
+      {
+        "name": "Dissolution of a legal entity, Business.gov.nl",
+        "url": "https://business.gov.nl/ending-or-transferring-your-business/ending-your-business/dissolution-of-a-legal-entity/"
+      }
+    ]
+  },
+  "en": {
+    "title": "How to open, register or buy an NV in the Netherlands (2027)",
+    "description": "Dutch public limited company (NV): €45,000 starting capital, registration through a notary and KVK, costs, taxes, governance, and what to check before buying an existing NV.",
+    "answer": "An NV (naamloze vennootschap) is the Dutch public limited company. It needs at least €45,000 in starting capital and is set up by a civil-law notary, who registers it with KVK. It suits businesses raising large investments or planning a stock exchange listing; for a smaller business, a BV is usually enough.",
+    "body": "Last checked: 1 January 2027.\n\n## Short answer\n\nOpen a Dutch NV if you need to bring in a lot of outside money by issuing shares, or if you are working towards a listing on a stock exchange. The shareholders must put in at least €45,000, and a civil-law notary must draw up the deed of incorporation [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/). An NV does not have to be listed, and one person can be its only shareholder [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/).\n\nIf you are a freelancer or run a small business with a few partners, the private limited company (BV) is normally the simpler choice. You don't save on corporate tax by choosing an NV: the same rates apply to both forms.\n\n## NV or BV: the differences that matter\n\n| Feature | NV | BV |\n|---|---|---|\n| Type | Public limited company | Private limited company |\n| Starting capital | At least €45,000 | No minimum start-up capital required |\n| Shares | Can generally be freely bought and sold, and can be traded on a stock exchange | More suitable if you want to limit who can buy the shares |\n| Formation | Civil-law notary | Civil-law notary |\n| Corporate tax | 19% and 25.8% | 19% and 25.8% |\n| Typical use | Large investments, many investors, possible listing | Founders and smaller groups of owners |\n\nSources: [KVK on NVs](https://www.kvk.nl/en/starting/public-limited-company-nv/), [Business.gov.nl on BVs](https://business.gov.nl/running-your-business/legal-forms-and-governance/private-limited-company-in-the-netherlands/), [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/tarieven_vennootschapsbelasting). For the private form, see [how to open a BV in the Netherlands as a non-resident](/guides/for-foreigners/open-bv-netherlands-non-resident/).\n\nAsk yourself who will own the company after the next round of funding. If the answer is the same two or three people who own it now, an NV adds capital requirements without much benefit. If you expect investors to enter and leave, or an investor specifically asks for an NV, it is worth the extra cost.\n\n## The €45,000 capital and other start-up costs\n\nThe €45,000 is not a fee. It is capital invested by the shareholders, and the company can use it for its business. Agree in writing who contributes how much and how many shares each person receives. The number and types of shares go into the deed of incorporation [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). If you plan to contribute property or equipment instead of cash, raise this with the notary before signing anything, because it needs to be reflected in the formation documents.\n\n| Item | Amount in 2027 |\n|---|---|\n| Starting capital | At least €45,000 |\n| Civil-law notary for an NV | Usually €400 to €2,200, depending on the notary and complexity |\n| KVK registration fee, one-off | €87.55, tax-deductible |\n| Digital certified KVK extract | €9.85 |\n| Paper certified KVK extract | €19.70 |\n| Filed document, such as articles of association or annual accounts | €4.00 |\n| Legal Entity Identifier (LEI) from KVK, relevant for stock exchange trading | €80 for first registration, €49.20 a year to renew |\n\nSources: [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/), [KVK tariffs from January 2027](https://www.kvk.nl/producten-bestellen/tarievenoverzicht/), [KVK registration fee](https://www.kvk.nl/inschrijven/inschrijfvergoeding/). \n\nWith the minimum capital, a founder should therefore have roughly €45,488 to €47,288 available before paying for an address, accounting or a bank. For example, three founders contributing €15,000 each would still each need to cover their share of the formation costs. Ask two or three notaries for a written quote and check whether it includes translations, KVK registration and UBO registration.\n\n## How to register an NV step by step\n\n1. **Decide on the owners and the capital.** One founder is allowed. If there are several, agree on the share split, who will sit on the board and how new investors can join.\n2. **Arrange a business address and check the activity.** You can start a Dutch business while living abroad, but Business.gov.nl says you need structural physical business activities in the Netherlands and a Dutch business address. A P.O. box is not accepted [Business.gov.nl](https://business.gov.nl/starting-your-business/starting-situations/starting-a-business-in-the-netherlands-from-abroad/).\n3. **Send the notary your plan.** The notary will tell you which identity and ownership documents it needs and whether documents from abroad must be legalised or translated. KVK says setting up an NV can also be done digitally [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/).\n4. **Settle the articles of association.** They must cover the name, registered office, purpose and activities, the value of the shares, how directors are appointed, who may sign for the company, and who acts if a director is unable to [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/articles-of-association/).\n5. **Sign the deed and contribute the capital.** The deed of incorporation (oprichtingsakte) contains the articles of association (statuten).\n6. **Have the company registered with KVK.** The notary usually registers the NV, its managing directors and its ultimate beneficial owners (UBOs), so you don't need to visit KVK yourself [KVK](https://www.kvk.nl/inschrijven/inschrijven-naamloze-vennootschap/).\n7. **Collect the post.** KVK sends a letter with the KVK number to the company's postal address and sends the invoice for the registration fee. KVK informs the Tax Administration, which writes within two weeks and, if needed, sends a VAT identification number and a VAT tax number [KVK](https://www.kvk.nl/inschrijven/inschrijven-naamloze-vennootschap/).\n8. **Arrange eHerkenning and a bank account.** Corporate tax returns can be filed through Mijn Belastingdienst Zakelijk, which requires a paid eHerkenning login [KVK](https://www.kvk.nl/inschrijven/inschrijven-naamloze-vennootschap/). Ask your bank early what it needs from foreign owners; some banks want a KVK extract [KVK](https://www.kvk.nl/inschrijven/inschrijfvergoeding/).\n\nA UBO is a person who ultimately owns or controls the company, for example someone holding more than 25% of the shares. A sole founder is the UBO. A listed NV does not have to register UBOs [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/).\n\n### If you need to act before incorporation\n\nYou may need to rent premises or sign a supplier contract before the notary finishes. The notary can then register the company as an NV in formation (NV i.o.) and it receives a KVK number. Tell the other party that the company is still being formed. You are personally liable for the agreements you make for an NV i.o., and once the NV exists you must make sure it takes over those contracts [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). The registration fee is not charged a second time when the NV i.o. becomes an NV [KVK](https://www.kvk.nl/inschrijven/inschrijven-besloten-vennootschap-of-naamloze-vennootschap-in-oprichting/). Keep a list of every contract signed during this period and have the new company adopt them in writing.\n\n## Buying an existing NV\n\nSome sellers offer ready-made NV companies, often described as having no debts. A share purchase doesn't remove the company's history: the same legal entity continues, and its KVK number stays the same when shares change owners [KVK](https://www.kvk.nl/en/about-the-business-register/new-owner-new-kvk-number/). You are buying whatever assets and liabilities that entity has.\n\nFirst decide what you are actually buying:\n- **Shares in the NV.** You become a shareholder of the existing company. The KVK number remains the same.\n- **The business or its assets.** Another business takes over selected assets and activities. When an entire business is transferred to another owner, it usually gets a new KVK number [KVK](https://www.kvk.nl/en/about-the-business-register/new-owner-new-kvk-number/). This route lets you specify which premises, equipment, intellectual property, permits and contracts are included [KVK](https://www.kvk.nl/verkopen-en-overnemen/stappenplan-bedrijf-overnemen/).\n\nBefore paying a deposit on an existing NV, a cheap check at KVK tells you a lot. In 2027, viewing the register history online costs €3.00, and a filed document such as the articles of association or annual accounts costs €4.00 [KVK](https://www.kvk.nl/producten-bestellen/tarievenoverzicht/). Look at previous names and directors, whether annual accounts were filed for each year, and who is authorised to sign.\n\nKVK says the buyer has a duty to investigate and recommends due diligence with an accountant or tax adviser. A letter of intent usually comes first; it is generally not fully binding, but confidentiality terms in it often are [KVK](https://www.kvk.nl/verkopen-en-overnemen/stappenplan-bedrijf-overnemen/). Request at least:\n- annual accounts for the last three years, if the company has existed that long, plus recent management figures and bank statements;\n- the list of shareholders and evidence that the seller owns the shares and that they aren't pledged;\n- tax returns and confirmation of paid taxes, loans, guarantees and pending disputes;\n- customer, supplier and lease contracts, especially terms that change when ownership changes;\n- the employee list, since employees usually transfer with the business [KVK](https://www.kvk.nl/verkopen-en-overnemen/stappenplan-bedrijf-overnemen/).\n\nIf the price reflects unused tax losses, check them separately. Business.gov.nl notes that losses cannot be offset in certain cases, including a change of interest in the company [Business.gov.nl](https://business.gov.nl/regulations/corporate-income-tax/).\n\nIn the purchase contract, record the price, the seller's warranties and what happens if an undisclosed debt appears. Ask a Dutch notary or lawyer which form of transfer applies to the particular shares before you pay the balance. After completion, update the directors, address and other details with KVK and change the UBO registration [KVK](https://www.kvk.nl/en/help-and-contact/ubo-register/). Changing the articles or the statutory name requires a notarial deed [KVK](https://www.kvk.nl/en/report-a-change/changing-the-details-of-a-partnership-or-legal-entity/).\n\nThe money paid for shares to a seller goes to that seller. It does not add new capital to the company. Budget separately for the cash the NV will need after the purchase.\n\n## How an NV is managed\n\nThe shareholders have the ultimate power. They meet at a general meeting at least once a year and can appoint and dismiss the board [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). The board runs the company day to day. Depending on the articles, a director signs contracts alone or only together with another director [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/).\n\nMany NVs have a supervisory board (raad van commissarissen), either as a separate body or with supervisors sitting on the same board. According to KVK, a supervisory board is mandatory for a so-called Structuur-NV, which applies when the company has more than 100 employees and subscribed capital of more than €16 million for more than three years [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). If you want a supervisory board, include it in the articles [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/articles-of-association/).\n\nWith several shareholders, you can also sign a shareholders' agreement covering matters the articles don't detail. Check with the notary that the two documents agree, and update both when an investor joins.\n\nNormally the NV pays its own debts, and a shareholder can lose what was invested in the shares. Directors can still be personally liable for mismanagement, for example if they fail to report payment problems to the Tax Administration on time or sign contracts knowing the company can't fulfil them. Banks also often ask directors for a personal guarantee on a loan [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). Read any guarantee separately from the loan agreement: it takes away part of the protection the NV gives you.\n\n## Taxes of a Dutch NV\n\n### Corporate income tax\n\n[Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/belastingplicht_en_aangifte/belastingplicht_en_aangifte) requires both NVs and BVs to file a corporate income tax return.\n\nBelastingdienst gives these rates for 2026, and KVK's current Dutch page on NVs lists the same ones: 19% on taxable profit up to €200,000 and 25.8% on the part above €200,000 [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/tarieven_vennootschapsbelasting), [KVK](https://www.kvk.nl/starten/de-naamloze-vennootschap-nv/). Only the excess is taxed at the higher rate. Check the Belastingdienst page for the year you are filing, because on 1 January 2027 its rate table still named 2026 as the latest year.\n\n| Taxable profit | Corporate tax at 19% / 25.8% | Profit after corporate tax |\n|---|---|---|\n| €100,000 | €19,000 | €81,000 |\n| €200,000 | €38,000 | €162,000 |\n| €300,000 | €38,000 + €25,800 = €63,800 | €236,200 |\n\nFor a financial year matching the calendar year, the return is due before 1 June of the following year. For a different financial year it is due within five months after the year ends. A company that starts during the year and closes a short first financial year on a date other than 31 December must file before 1 April of the following calendar year [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/aangifte-vennootschapsbelasting-doen/aangifte-vennootschapsbelasting-doen). You can request an extension if you can't meet the deadline.\n\n### Dividends and shareholders\n\nWhen an NV pays a dividend, it usually withholds 15% dividend tax [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/dividendbelasting/als_u_dividend_uitkeert/als_u_dividend_uitkeert) and must file the dividend tax return within one month of issuing the dividend [Business.gov.nl](https://business.gov.nl/regulations/dividend-tax/). Exemptions exist, for example for many dividends paid to a Dutch corporate shareholder holding at least 5%. A shareholder living or established abroad may qualify for an exemption or a refund, including under a tax treaty [Business.gov.nl](https://business.gov.nl/regulations/dividend-tax/).\n\nSuppose the NV has €100,000 of taxable profit, pays €19,000 corporate tax and distributes the remaining €81,000 to individual shareholders. Withholding 15% (€12,150) leaves €68,850 paid out. The shareholders then deal with their personal tax, and Dutch withholding may be credited against it.\n\nIn the Netherlands, a person has a substantial interest (aanmerkelijk belang) when they, alone or with their tax partner, directly or indirectly hold at least 5% of the shares or similar rights [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/vermogen_en_aanmerkelijk_belang/aanmerkelijk_belang/wanneer_hebt_u_een_aanmerkelijk_belang/wanneer_hebt_u_een_aanmerkelijk_belang). Dividends and gains from selling such shares are then taxed under the substantial-interest rules. If you live outside the Netherlands, check the rules of your own country as well. See our guides to [tax treaties](/guides/for-foreigners/tax-treaties/) and [Cyprus and Dutch taxes compared](/guides/for-foreigners/cyprus-vs-netherlands/). If you are a Cyprus non-dom receiving dividends, the [Cyprus non-dom calculator](/calculators/non-dom/) shows the Cyprus side; it does not calculate Dutch tax.\n\n### Where the company is managed\n\nUnder Dutch corporate tax law, a company formed under Dutch law is established in the Netherlands. Belastingdienst also considers where management is based, where the head office is and where shareholder meetings take place [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/belastingplicht_en_aangifte/belastingplicht_en_aangifte). If you run the NV entirely from another country, that country may also claim the right to tax it. Keep board minutes where the decisions are actually made and get advice in both countries before setting up a company you will manage remotely. For owners living in Cyprus, use the [Cyprus tax residency calculator](/calculators/tax-residency/) and the [country comparison calculator](/calculators/compare-countries/).\n\n### Director's salary and VAT\n\nIf you hold a substantial interest and work in the company, you must receive a customary salary. In 2027 the benchmark is €60,000 a year, up from €58,000 in 2026. The benchmark salary is the highest of that amount, the salary for the most comparable job, and the salary of the highest-paid employee of the company or a related company. A lower salary is possible if you can show that comparable work is paid less [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/vermogen_en_aanmerkelijk_belang/aanmerkelijk_belang/loon_en_aanmerkelijk_belang/).\n\nThe standard Dutch VAT rate is 21%. Some goods and services are charged at 9% or 0%, and some are exempt [VAT rates](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/tarieven_en_vrijstellingen/). If the NV hires staff, register as an employer with the Tax Administration when hiring the first employee and inform KVK [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/).\n\n## Annual accounts\n\nAn NV must keep records, prepare annual financial statements and file them with KVK, where they are public. The content depends on the size of the company. KVK says financial statements must in any case be filed within 12 months after the end of the financial year, and the exact deadline depends on the legal entity [KVK](https://www.kvk.nl/en/filing/filing-financial-statements/). Don't plan around that outer limit: the accounts are also needed for the corporate tax return, which for a calendar-year company is due before 1 June.\n\n## Listing, converting and closing an NV\n\nForming an NV and listing it are separate steps. For an initial public offering on Euronext Amsterdam, Business.gov.nl lists these conditions: the business must be older than five years, have at least €5 million in equity, issue shares worth more than €5 million, and have made a profit in at least three of the past five years [Business.gov.nl](https://business.gov.nl/finance-and-taxes/arrange-financing/stock-exchange/). A smaller route is NPEX, for small and medium-sized businesses: at least three years of existence, at least one profitable year, and financing of at least €500,000 [Business.gov.nl](https://business.gov.nl/finance-and-taxes/arrange-financing/stock-exchange/). For a listed NV with a supervisory board, at least one in three supervisory board members must be a woman [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/).\n\nIf an existing NV no longer needs this form, it can be converted into a BV through a civil-law notary. KVK confirms that converting an NV into a BV does not change its KVK number [KVK](https://www.kvk.nl/en/about-the-business-register/new-owner-new-kvk-number/).\n\nTo close an NV, the general meeting of shareholders must decide to dissolve it. Dissolution is irreversible. The company continues for a while to pay debts and sell assets, and the dissolution must be reported to KVK [Business.gov.nl](https://business.gov.nl/ending-or-transferring-your-business/ending-your-business/dissolution-of-a-legal-entity/). Don't simply sell or deregister a company to avoid settling its accounts with the Tax Administration.\n\n## Which route to choose\n\n- **You're starting a large project with several investors:** form a new NV and spend time on the articles before the first investment.\n- **You need an operating business with customers, staff or permits:** consider buying an existing NV, and price the deal only after due diligence.\n- **You're a small team that mainly wants limited liability:** start with a [BV](/guides/for-foreigners/open-bv-netherlands-non-resident/).\n- **You're still choosing a country:** compare [Cyprus, the Netherlands and Estonia for opening a company](/guides/for-foreigners/company-cyprus-netherlands-estonia/).\n",
+    "faq": [
+      {
+        "q": "How much capital does a Dutch NV need?",
+        "a": "At least €45,000. This is capital invested by shareholders, separate from the notary's fee and the KVK registration fee of €87.55 in 2027."
+      },
+      {
+        "q": "Can one person open an NV in the Netherlands?",
+        "a": "Yes. A single founder can set up an NV, and that person is then its only shareholder and its ultimate beneficial owner."
+      },
+      {
+        "q": "Does a Dutch NV have to be listed on the stock exchange?",
+        "a": "No. An NV can exist without being listed. A listing is a separate process with its own conditions, such as the age, equity and profit requirements for an IPO on Euronext Amsterdam."
+      },
+      {
+        "q": "Does an NV keep its KVK number when it is sold?",
+        "a": "Yes, if the shares are transferred to a new owner. If an entire business is transferred to another owner instead, the business usually receives a new KVK number."
+      },
+      {
+        "q": "Does an NV pay less tax than a BV?",
+        "a": "No. Both pay Dutch corporate income tax at 19% on taxable profit up to €200,000 and 25.8% above that, according to the 2026 rates published by Belastingdienst."
+      }
+    ],
+    "howto": [
+      {
+        "name": "Decide on owners and capital",
+        "text": "Agree on the shareholders, their contributions of at least €45,000 in total, the share split and the directors."
+      },
+      {
+        "name": "Arrange a Dutch business address",
+        "text": "Arrange a real business address in the Netherlands; a P.O. box is not accepted."
+      },
+      {
+        "name": "Sign the deed with a civil-law notary",
+        "text": "The notary draws up the deed of incorporation with the articles of association, in person or digitally."
+      },
+      {
+        "name": "Register with KVK and the UBO register",
+        "text": "The notary usually registers the NV, its directors and its beneficial owners. The KVK registration fee is €87.55 in 2027."
+      },
+      {
+        "name": "Set up tax filing and banking",
+        "text": "Collect the KVK and Tax Administration letters, arrange eHerkenning and open a business bank account."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Public limited company (NV), Business.gov.nl",
+        "url": "https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/"
+      },
+      {
+        "name": "Public limited company (NV), KVK",
+        "url": "https://www.kvk.nl/en/starting/public-limited-company-nv/"
+      },
+      {
+        "name": "De naamloze vennootschap, KVK",
+        "url": "https://www.kvk.nl/starten/de-naamloze-vennootschap-nv/"
+      },
+      {
+        "name": "Inschrijven naamloze vennootschap, KVK",
+        "url": "https://www.kvk.nl/inschrijven/inschrijven-naamloze-vennootschap/"
+      },
+      {
+        "name": "BV or NV in the process of incorporation, KVK",
+        "url": "https://www.kvk.nl/inschrijven/inschrijven-besloten-vennootschap-of-naamloze-vennootschap-in-oprichting/"
+      },
+      {
+        "name": "Private limited company (BV), Business.gov.nl",
+        "url": "https://business.gov.nl/running-your-business/legal-forms-and-governance/private-limited-company-in-the-netherlands/"
+      },
+      {
+        "name": "KVK tariffs 2027",
+        "url": "https://www.kvk.nl/producten-bestellen/tarievenoverzicht/"
+      },
+      {
+        "name": "KVK registration fee",
+        "url": "https://www.kvk.nl/inschrijven/inschrijfvergoeding/"
+      },
+      {
+        "name": "Articles of association, Business.gov.nl",
+        "url": "https://business.gov.nl/running-your-business/legal-forms-and-governance/articles-of-association/"
+      },
+      {
+        "name": "Starting a business in the Netherlands from abroad, Business.gov.nl",
+        "url": "https://business.gov.nl/starting-your-business/starting-situations/starting-a-business-in-the-netherlands-from-abroad/"
+      },
+      {
+        "name": "Buying a business, KVK",
+        "url": "https://www.kvk.nl/verkopen-en-overnemen/stappenplan-bedrijf-overnemen/"
+      },
+      {
+        "name": "New owner and the KVK number, KVK",
+        "url": "https://www.kvk.nl/en/about-the-business-register/new-owner-new-kvk-number/"
+      },
+      {
+        "name": "UBO register, KVK",
+        "url": "https://www.kvk.nl/en/help-and-contact/ubo-register/"
+      },
+      {
+        "name": "Corporate income tax rates, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/tarieven_vennootschapsbelasting"
+      },
+      {
+        "name": "Corporate tax liability, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/belastingplicht_en_aangifte/belastingplicht_en_aangifte"
+      },
+      {
+        "name": "Filing a corporate tax return, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/aangifte-vennootschapsbelasting-doen/aangifte-vennootschapsbelasting-doen"
+      },
+      {
+        "name": "Dividend tax when paying dividends, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/dividendbelasting/als_u_dividend_uitkeert/als_u_dividend_uitkeert"
+      },
+      {
+        "name": "Dividend tax, Business.gov.nl",
+        "url": "https://business.gov.nl/regulations/dividend-tax/"
+      },
+      {
+        "name": "Substantial interest, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/vermogen_en_aanmerkelijk_belang/aanmerkelijk_belang/wanneer_hebt_u_een_aanmerkelijk_belang/wanneer_hebt_u_een_aanmerkelijk_belang"
+      },
+      {
+        "name": "Customary salary, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/vermogen_en_aanmerkelijk_belang/aanmerkelijk_belang/loon_en_aanmerkelijk_belang/"
+      },
+      {
+        "name": "VAT rates and exemptions, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/tarieven_en_vrijstellingen/"
+      },
+      {
+        "name": "Offsetting losses, Business.gov.nl",
+        "url": "https://business.gov.nl/regulations/corporate-income-tax/"
+      },
+      {
+        "name": "Filing financial statements, KVK",
+        "url": "https://www.kvk.nl/en/filing/filing-financial-statements/"
+      },
+      {
+        "name": "Stock exchange financing, Business.gov.nl",
+        "url": "https://business.gov.nl/finance-and-taxes/arrange-financing/stock-exchange/"
+      },
+      {
+        "name": "Changing the details of a legal entity, KVK",
+        "url": "https://www.kvk.nl/en/report-a-change/changing-the-details-of-a-partnership-or-legal-entity/"
+      },
+      {
+        "name": "Dissolution of a legal entity, Business.gov.nl",
+        "url": "https://business.gov.nl/ending-or-transferring-your-business/ending-your-business/dissolution-of-a-legal-entity/"
+      }
+    ]
+  },
+  "el": {
+    "title": "Πώς να ιδρύσετε, να εγγράψετε ή να αγοράσετε NV στην Ολλανδία (2027)",
+    "description": "Ολλανδική ανώνυμη εταιρεία (NV): αρχικό κεφάλαιο €45.000, εγγραφή μέσω συμβολαιογράφου και KVK, κόστος, φόροι, διοίκηση και έλεγχοι πριν από την αγορά υπάρχουσας NV.",
+    "answer": "Η NV (naamloze vennootschap) είναι η ολλανδική ανώνυμη εταιρεία. Χρειάζεται αρχικό κεφάλαιο τουλάχιστον €45.000 και ιδρύεται μέσω συμβολαιογράφου, ο οποίος την εγγράφει στο KVK. Ταιριάζει σε επιχειρήσεις που αντλούν μεγάλα κεφάλαια ή σχεδιάζουν εισαγωγή στο χρηματιστήριο· για μια μικρότερη επιχείρηση αρκεί συνήθως η BV.",
+    "body": "Τελευταίος έλεγχος: 1 Ιανουαρίου 2027.\n\n## Σύντομη απάντηση\n\nΙδρύστε μια ολλανδική NV αν χρειάζεστε πολλά εξωτερικά κεφάλαια μέσω έκδοσης μετοχών ή αν προετοιμάζετε εισαγωγή στο χρηματιστήριο. Οι μέτοχοι πρέπει να καταβάλουν τουλάχιστον €45.000 και συμβολαιογράφος πρέπει να συντάξει την ιδρυτική πράξη [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/). Μια NV δεν είναι υποχρεωτικό να εισαχθεί στο χρηματιστήριο και μπορεί να έχει έναν μόνο μέτοχο [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/).\n\nΑν είστε ελεύθερος επαγγελματίας ή έχετε μικρή επιχείρηση με λίγους συνεργάτες, η ιδιωτική εταιρεία περιορισμένης ευθύνης (BV) είναι συνήθως η απλούστερη επιλογή. Η NV δεν προσφέρει χαμηλότερο εταιρικό φόρο: οι ίδιοι συντελεστές ισχύουν και για τις δύο μορφές.\n\n## NV ή BV: οι διαφορές που έχουν σημασία\n\n| Χαρακτηριστικό | NV | BV |\n|---|---|---|\n| Τύπος | Ανώνυμη εταιρεία | Ιδιωτική εταιρεία περιορισμένης ευθύνης |\n| Αρχικό κεφάλαιο | Τουλάχιστον €45.000 | Δεν απαιτείται ελάχιστο αρχικό κεφάλαιο |\n| Μετοχές | Κατά κανόνα αγοράζονται και πωλούνται ελεύθερα και μπορούν να διαπραγματεύονται στο χρηματιστήριο | Καταλληλότερη αν θέλετε να περιορίσετε ποιος μπορεί να αγοράσει μετοχές |\n| Ίδρυση | Μέσω συμβολαιογράφου | Μέσω συμβολαιογράφου |\n| Εταιρικός φόρος | 19% και 25,8% | 19% και 25,8% |\n| Συνήθης χρήση | Μεγάλες επενδύσεις, πολλοί επενδυτές, πιθανή εισαγωγή στο χρηματιστήριο | Ιδρυτές και μικρότερες ομάδες ιδιοκτητών |\n\nΠηγές: [KVK για τις NV](https://www.kvk.nl/en/starting/public-limited-company-nv/), [Business.gov.nl για τις BV](https://business.gov.nl/running-your-business/legal-forms-and-governance/private-limited-company-in-the-netherlands/), [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/tarieven_vennootschapsbelasting). Για την ιδιωτική εταιρεία, δείτε [πώς να ανοίξετε BV στην Ολλανδία ως μη κάτοικος](/el/guides/for-foreigners/open-bv-netherlands-non-resident/).\n\nΣκεφτείτε ποιος θα κατέχει την εταιρεία μετά τον επόμενο γύρο χρηματοδότησης. Αν είναι τα ίδια δύο ή τρία άτομα που την κατέχουν σήμερα, η NV προσθέτει απαιτήσεις κεφαλαίου χωρίς μεγάλο όφελος. Αν αναμένετε να μπαίνουν και να αποχωρούν επενδυτές ή αν κάποιος επενδυτής ζητά συγκεκριμένα NV, το επιπλέον κόστος μπορεί να αξίζει.\n\n## Το κεφάλαιο των €45.000 και τα άλλα έξοδα έναρξης\n\nΤα €45.000 δεν είναι τέλος. Είναι κεφάλαιο που επενδύουν οι μέτοχοι και η εταιρεία μπορεί να το χρησιμοποιήσει για τη δραστηριότητά της. Συμφωνήστε γραπτώς ποιος συνεισφέρει πόσα και πόσες μετοχές λαμβάνει ο καθένας. Ο αριθμός και τα είδη των μετοχών αναφέρονται στην ιδρυτική πράξη [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). Αν σκοπεύετε να συνεισφέρετε ακίνητα ή εξοπλισμό αντί για χρήματα, συζητήστε το με τον συμβολαιογράφο πριν υπογράψετε οτιδήποτε, γιατί πρέπει να αποτυπωθεί στα έγγραφα ίδρυσης.\n\n| Δαπάνη | Ποσό το 2027 |\n|---|---|\n| Αρχικό κεφάλαιο | Τουλάχιστον €45.000 |\n| Συμβολαιογράφος για NV | Συνήθως €400 έως €2.200, ανάλογα με τον συμβολαιογράφο και την πολυπλοκότητα |\n| Τέλος εγγραφής KVK, εφάπαξ | €87,55, εκπίπτει φορολογικά |\n| Ψηφιακό επικυρωμένο πιστοποιητικό KVK | €9,85 |\n| Έντυπο επικυρωμένο πιστοποιητικό KVK | €19,70 |\n| Κατατεθειμένο έγγραφο, όπως καταστατικό ή ετήσιοι λογαριασμοί | €4,00 |\n| Κωδικός LEI (αναγνωριστικός κωδικός νομικής οντότητας) από το KVK, για διαπραγμάτευση στο χρηματιστήριο | €80 για την πρώτη εγγραφή, €49,20 ετησίως για ανανέωση |\n\nΠηγές: [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/), [τιμολόγιο KVK από τον Ιανουάριο 2027](https://www.kvk.nl/producten-bestellen/tarievenoverzicht/), [τέλος εγγραφής KVK](https://www.kvk.nl/inschrijven/inschrijfvergoeding/).\n\nΜε το ελάχιστο κεφάλαιο, ένας ιδρυτής χρειάζεται επομένως περίπου €45.488 έως €47.288, πριν πληρώσει διεύθυνση, λογιστή ή τράπεζα. Αν τρεις ιδρυτές συνεισφέρουν από €15.000 ο καθένας, θα πρέπει επίσης να μοιραστούν τα έξοδα ίδρυσης. Ζητήστε γραπτές προσφορές από δύο ή τρεις συμβολαιογράφους και ελέγξτε αν περιλαμβάνουν μεταφράσεις, την εγγραφή στο KVK και την εγγραφή των πραγματικών δικαιούχων.\n\n## Βήματα για την εγγραφή NV\n\n1. **Ορίστε τους ιδιοκτήτες και το κεφάλαιο.** Επιτρέπεται ένας μόνο ιδρυτής. Αν είναι περισσότεροι, συμφωνήστε για την κατανομή των μετοχών, τη σύνθεση του διοικητικού συμβουλίου και τον τρόπο εισόδου νέων επενδυτών.\n2. **Εξασφαλίστε επαγγελματική διεύθυνση και ελέγξτε τη δραστηριότητα.** Μπορείτε να ξεκινήσετε ολλανδική επιχείρηση ενώ ζείτε στο εξωτερικό, αλλά σύμφωνα με το Business.gov.nl χρειάζεστε σταθερή φυσική επιχειρηματική δραστηριότητα στην Ολλανδία και ολλανδική επαγγελματική διεύθυνση. Ταχυδρομική θυρίδα δεν γίνεται δεκτή [Business.gov.nl](https://business.gov.nl/starting-your-business/starting-situations/starting-a-business-in-the-netherlands-from-abroad/).\n3. **Στείλτε το σχέδιό σας στον συμβολαιογράφο.** Ο συμβολαιογράφος θα σας πει ποια έγγραφα ταυτοποίησης και ιδιοκτησίας χρειάζεται και αν έγγραφα από το εξωτερικό πρέπει να επικυρωθούν ή να μεταφραστούν. Το KVK αναφέρει ότι η ίδρυση NV μπορεί να γίνει και ψηφιακά [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/).\n4. **Συμφωνήστε το καταστατικό.** Πρέπει να καλύπτει την επωνυμία, την έδρα, τον σκοπό και τις δραστηριότητες, την αξία των μετοχών, τον τρόπο διορισμού των διευθυντών, το ποιος υπογράφει για την εταιρεία και ποιος ενεργεί αν ένας διευθυντής δεν μπορεί να ασκήσει τα καθήκοντά του [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/articles-of-association/).\n5. **Υπογράψτε την πράξη και καταβάλτε το κεφάλαιο.** Η ιδρυτική πράξη (oprichtingsakte) περιέχει το καταστατικό (statuten).\n6. **Εγγραφή στο KVK.** Ο συμβολαιογράφος συνήθως εγγράφει την NV, τους διευθυντές και τους πραγματικούς δικαιούχους (UBO), οπότε δεν χρειάζεται να επισκεφθείτε το KVK [KVK](https://www.kvk.nl/inschrijven/inschrijven-naamloze-vennootschap/).\n7. **Παραλάβετε την αλληλογραφία.** Το KVK στέλνει επιστολή με τον αριθμό KVK στην ταχυδρομική διεύθυνση της εταιρείας και τιμολόγιο για το τέλος εγγραφής. Το KVK ενημερώνει τη φορολογική διοίκηση, η οποία στέλνει επιστολή εντός δύο εβδομάδων και, αν χρειάζεται, αριθμό αναγνώρισης ΦΠΑ και φορολογικό αριθμό ΦΠΑ [KVK](https://www.kvk.nl/inschrijven/inschrijven-naamloze-vennootschap/).\n8. **Εξασφαλίστε eHerkenning και τραπεζικό λογαριασμό.** Οι δηλώσεις εταιρικού φόρου μπορούν να υποβληθούν μέσω του Mijn Belastingdienst Zakelijk, που απαιτεί επί πληρωμή λογαριασμό eHerkenning [KVK](https://www.kvk.nl/inschrijven/inschrijven-naamloze-vennootschap/). Ρωτήστε έγκαιρα την τράπεζα τι χρειάζεται από αλλοδαπούς ιδιοκτήτες· ορισμένες τράπεζες ζητούν πιστοποιητικό KVK [KVK](https://www.kvk.nl/inschrijven/inschrijfvergoeding/).\n\nΠραγματικός δικαιούχος (UBO) είναι το πρόσωπο που τελικά κατέχει ή ελέγχει την εταιρεία, για παράδειγμα κάποιος με πάνω από 25% των μετοχών. Ο μοναδικός ιδρυτής είναι ο πραγματικός δικαιούχος. Μια εισηγμένη NV δεν χρειάζεται να εγγράψει πραγματικούς δικαιούχους [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/).\n\n### Αν πρέπει να ενεργήσετε πριν από την ίδρυση\n\nΜπορεί να χρειαστεί να νοικιάσετε χώρο ή να υπογράψετε σύμβαση με προμηθευτή πριν ολοκληρώσει ο συμβολαιογράφος. Σε αυτή την περίπτωση, ο συμβολαιογράφος μπορεί να εγγράψει την εταιρεία ως NV υπό ίδρυση (NV i.o.) και η εταιρεία λαμβάνει αριθμό KVK. Ενημερώστε την άλλη πλευρά ότι η εταιρεία βρίσκεται ακόμη υπό ίδρυση. Ευθύνεστε προσωπικά για τις συμφωνίες που συνάπτετε για λογαριασμό της NV i.o. και, μόλις ιδρυθεί η NV, πρέπει να βεβαιωθείτε ότι αναλαμβάνει αυτές τις συμβάσεις [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). Το τέλος εγγραφής δεν χρεώνεται δεύτερη φορά όταν η NV i.o. γίνει NV [KVK](https://www.kvk.nl/inschrijven/inschrijven-besloten-vennootschap-of-naamloze-vennootschap-in-oprichting/). Κρατήστε κατάλογο με όλες τις συμβάσεις αυτής της περιόδου και ζητήστε από τη νέα εταιρεία να τις αναλάβει γραπτώς.\n\n## Αγορά υπάρχουσας NV\n\nΟρισμένοι πωλητές προσφέρουν έτοιμες εταιρείες NV, συχνά παρουσιάζοντάς τες ως εταιρείες χωρίς χρέη. Η αγορά μετοχών δεν διαγράφει το ιστορικό της εταιρείας: το ίδιο νομικό πρόσωπο συνεχίζει να υπάρχει και ο αριθμός KVK παραμένει ίδιος όταν οι μετοχές αλλάζουν ιδιοκτήτη [KVK](https://www.kvk.nl/en/about-the-business-register/new-owner-new-kvk-number/). Αγοράζετε όλα τα περιουσιακά στοιχεία και τις υποχρεώσεις αυτού του νομικού προσώπου.\n\nΠρώτα αποφασίστε τι αγοράζετε πραγματικά:\n- **Μετοχές της NV.** Γίνεστε μέτοχος της υπάρχουσας εταιρείας. Ο αριθμός KVK παραμένει ίδιος.\n- **Την επιχείρηση ή τα περιουσιακά της στοιχεία.** Μια άλλη επιχείρηση αναλαμβάνει επιλεγμένα περιουσιακά στοιχεία και δραστηριότητες. Όταν ολόκληρη η επιχείρηση μεταβιβάζεται σε άλλον ιδιοκτήτη, συνήθως λαμβάνει νέο αριθμό KVK [KVK](https://www.kvk.nl/en/about-the-business-register/new-owner-new-kvk-number/). Με αυτόν τον τρόπο μπορείτε να ορίσετε ποιοι χώροι, εξοπλισμός, δικαιώματα διανοητικής ιδιοκτησίας, άδειες και συμβάσεις περιλαμβάνονται [KVK](https://www.kvk.nl/verkopen-en-overnemen/stappenplan-bedrijf-overnemen/).\n\nΠριν πληρώσετε προκαταβολή για υπάρχουσα NV, ένας φθηνός έλεγχος στο KVK δείχνει πολλά. Το 2027, η ηλεκτρονική προβολή του ιστορικού στο μητρώο κοστίζει €3,00 και ένα κατατεθειμένο έγγραφο, όπως το καταστατικό ή οι ετήσιοι λογαριασμοί, κοστίζει €4,00 [KVK](https://www.kvk.nl/producten-bestellen/tarievenoverzicht/). Δείτε προηγούμενες επωνυμίες και διευθυντές, αν κατατέθηκαν ετήσιοι λογαριασμοί για κάθε έτος και ποιος έχει δικαίωμα υπογραφής.\n\nΤο KVK αναφέρει ότι ο αγοραστής έχει υποχρέωση να ερευνήσει και συνιστά δέουσα επιμέλεια (due diligence) με λογιστή ή φορολογικό σύμβουλο. Συνήθως προηγείται επιστολή προθέσεων· κατά κανόνα δεν είναι πλήρως δεσμευτική, αλλά οι όροι εμπιστευτικότητάς της είναι συχνά δεσμευτικοί [KVK](https://www.kvk.nl/verkopen-en-overnemen/stappenplan-bedrijf-overnemen/). Ζητήστε τουλάχιστον:\n- τους ετήσιους λογαριασμούς των τελευταίων τριών ετών, αν η εταιρεία υπάρχει τόσο καιρό, καθώς και πρόσφατα εσωτερικά οικονομικά στοιχεία και τραπεζικές κινήσεις·\n- τον κατάλογο μετόχων και απόδειξη ότι ο πωλητής κατέχει τις μετοχές και ότι αυτές δεν έχουν ενεχυριαστεί·\n- φορολογικές δηλώσεις και επιβεβαιώσεις πληρωμής φόρων, δάνεια, εγγυήσεις και εκκρεμείς διαφορές·\n- συμβάσεις με πελάτες και προμηθευτές και μισθωτήρια συμβόλαια, ιδίως όρους που αλλάζουν με την αλλαγή ιδιοκτησίας·\n- τον κατάλογο εργαζομένων, καθώς οι εργαζόμενοι συνήθως μεταφέρονται μαζί με την επιχείρηση [KVK](https://www.kvk.nl/verkopen-en-overnemen/stappenplan-bedrijf-overnemen/).\n\nΑν η τιμή λαμβάνει υπόψη αχρησιμοποίητες φορολογικές ζημίες, ελέγξτε τες ξεχωριστά. Το Business.gov.nl σημειώνει ότι οι ζημίες δεν μπορούν να συμψηφιστούν σε ορισμένες περιπτώσεις, μεταξύ άλλων όταν αλλάζει η συμμετοχή στην εταιρεία [Business.gov.nl](https://business.gov.nl/regulations/corporate-income-tax/).\n\nΣτη σύμβαση αγοράς καταγράψτε την τιμή, τις εγγυήσεις του πωλητή και τι θα συμβεί αν εμφανιστεί χρέος που δεν είχε γνωστοποιηθεί. Ρωτήστε Ολλανδό συμβολαιογράφο ή δικηγόρο ποια μορφή μεταβίβασης εφαρμόζεται στις συγκεκριμένες μετοχές πριν πληρώσετε το υπόλοιπο. Μετά την ολοκλήρωση, ενημερώστε στο KVK τους διευθυντές, τη διεύθυνση και τα άλλα στοιχεία και αλλάξτε την εγγραφή των πραγματικών δικαιούχων [KVK](https://www.kvk.nl/en/help-and-contact/ubo-register/). Η αλλαγή του καταστατικού ή της επίσημης επωνυμίας απαιτεί συμβολαιογραφική πράξη [KVK](https://www.kvk.nl/en/report-a-change/changing-the-details-of-a-partnership-or-legal-entity/).\n\nΤα χρήματα για τις μετοχές πηγαίνουν στον πωλητή. Δεν προσθέτουν νέο κεφάλαιο στην εταιρεία. Προϋπολογίστε ξεχωριστά τα μετρητά που θα χρειαστεί η NV μετά την αγορά.\n\n## Πώς διοικείται μια NV\n\nΗ ανώτατη εξουσία ανήκει στους μετόχους. Συνέρχονται σε γενική συνέλευση τουλάχιστον μία φορά τον χρόνο και μπορούν να διορίζουν και να παύουν το διοικητικό συμβούλιο [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). Το διοικητικό συμβούλιο διαχειρίζεται την εταιρεία καθημερινά. Ανάλογα με το καταστατικό, ένας διευθυντής υπογράφει συμβάσεις μόνος του ή μόνο μαζί με άλλον διευθυντή [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/).\n\nΠολλές NV έχουν εποπτικό συμβούλιο (raad van commissarissen), είτε ως ξεχωριστό όργανο είτε με επόπτες που συμμετέχουν στο ίδιο συμβούλιο. Σύμφωνα με το KVK, το εποπτικό συμβούλιο είναι υποχρεωτικό για τη λεγόμενη Structuur-NV, όταν η εταιρεία έχει περισσότερους από 100 εργαζομένους και καλυφθέν κεφάλαιο άνω των €16 εκατομμυρίων για περισσότερα από τρία χρόνια [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). Αν θέλετε εποπτικό συμβούλιο, προβλέψτε το στο καταστατικό [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/articles-of-association/).\n\nΌταν υπάρχουν περισσότεροι μέτοχοι, μπορείτε επίσης να υπογράψετε συμφωνία μετόχων για θέματα που δεν αναλύει το καταστατικό. Ελέγξτε με τον συμβολαιογράφο ότι τα δύο έγγραφα συμφωνούν και ενημερώστε και τα δύο όταν μπαίνει νέος επενδυτής.\n\nΚανονικά η NV πληρώνει τα δικά της χρέη και ο μέτοχος μπορεί να χάσει όσα επένδυσε στις μετοχές. Οι διευθυντές μπορούν ωστόσο να ευθύνονται προσωπικά για κακοδιαχείριση, για παράδειγμα αν δεν αναφέρουν έγκαιρα προβλήματα πληρωμών στη φορολογική διοίκηση ή υπογράφουν συμβάσεις γνωρίζοντας ότι η εταιρεία δεν μπορεί να τις εκπληρώσει. Οι τράπεζες επίσης ζητούν συχνά από τους διευθυντές προσωπική εγγύηση για δάνειο [KVK](https://www.kvk.nl/en/starting/public-limited-company-nv/). Διαβάστε κάθε εγγύηση ξεχωριστά από τη δανειακή σύμβαση: αφαιρεί μέρος της προστασίας που σας προσφέρει η NV.\n\n## Φόροι ολλανδικής NV\n\n### Εταιρικός φόρος\n\nΗ [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/belastingplicht_en_aangifte/belastingplicht_en_aangifte) απαιτεί από όλες τις NV και τις BV να υποβάλλουν δήλωση εταιρικού φόρου.\n\nΗ Belastingdienst δίνει τους εξής συντελεστές για το 2026 και η τρέχουσα ολλανδική σελίδα του KVK για τις NV αναφέρει τους ίδιους: 19% στα φορολογητέα κέρδη έως €200.000 και 25,8% στο τμήμα άνω των €200.000 [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/tarieven_vennootschapsbelasting), [KVK](https://www.kvk.nl/starten/de-naamloze-vennootschap-nv/). Μόνο το πλεονάζον ποσό φορολογείται με τον υψηλότερο συντελεστή. Ελέγξτε τη σελίδα της Belastingdienst για το έτος της δήλωσης, επειδή την 1η Ιανουαρίου 2027 ο πίνακας συντελεστών της ανέφερε ακόμη το 2026 ως το πιο πρόσφατο έτος.\n\n| Φορολογητέα κέρδη | Εταιρικός φόρος με 19% / 25,8% | Κέρδη μετά τον εταιρικό φόρο |\n|---|---|---|\n| €100.000 | €19.000 | €81.000 |\n| €200.000 | €38.000 | €162.000 |\n| €300.000 | €38.000 + €25.800 = €63.800 | €236.200 |\n\nΓια οικονομικό έτος που συμπίπτει με το ημερολογιακό, η δήλωση υποβάλλεται πριν από την 1η Ιουνίου του επόμενου έτους. Για διαφορετικό οικονομικό έτος υποβάλλεται εντός πέντε μηνών από τη λήξη του. Εταιρεία που ξεκινά μέσα στο έτος και κλείνει ένα σύντομο πρώτο οικονομικό έτος σε ημερομηνία άλλη από την 31η Δεκεμβρίου πρέπει να υποβάλει δήλωση πριν από την 1η Απριλίου του επόμενου ημερολογιακού έτους [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/aangifte-vennootschapsbelasting-doen/aangifte-vennootschapsbelasting-doen). Μπορείτε να ζητήσετε παράταση αν δεν προλαβαίνετε.\n\n### Μερίσματα και μέτοχοι\n\nΌταν μια NV καταβάλλει μέρισμα, συνήθως παρακρατεί 15% φόρο μερισμάτων [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/dividendbelasting/als_u_dividend_uitkeert/als_u_dividend_uitkeert) και πρέπει να υποβάλει τη δήλωση φόρου μερισμάτων εντός ενός μήνα από την καταβολή [Business.gov.nl](https://business.gov.nl/regulations/dividend-tax/). Υπάρχουν απαλλαγές, για παράδειγμα για πολλά μερίσματα που καταβάλλονται σε ολλανδική εταιρεία-μέτοχο με τουλάχιστον 5%. Μέτοχος που ζει ή είναι εγκατεστημένος στο εξωτερικό μπορεί να δικαιούται απαλλαγή ή επιστροφή φόρου, μεταξύ άλλων βάσει φορολογικής σύμβασης [Business.gov.nl](https://business.gov.nl/regulations/dividend-tax/).\n\nΑς υποθέσουμε ότι η NV έχει φορολογητέα κέρδη €100.000, πληρώνει €19.000 εταιρικό φόρο και διανέμει τα υπόλοιπα €81.000 σε μετόχους που είναι φυσικά πρόσωπα. Με παρακράτηση 15% (€12.150), καταβάλλονται €68.850. Στη συνέχεια οι μέτοχοι ασχολούνται με τον προσωπικό τους φόρο, έναντι του οποίου μπορεί να πιστωθεί ο ολλανδικός φόρος που παρακρατήθηκε.\n\nΣτην Ολλανδία, ένα πρόσωπο έχει ουσιώδη συμμετοχή (aanmerkelijk belang) όταν, μόνο του ή με τον φορολογικό του σύντροφο, κατέχει άμεσα ή έμμεσα τουλάχιστον 5% των μετοχών ή παρόμοιων δικαιωμάτων [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/vermogen_en_aanmerkelijk_belang/aanmerkelijk_belang/wanneer_hebt_u_een_aanmerkelijk_belang/wanneer_hebt_u_een_aanmerkelijk_belang). Τα μερίσματα και τα κέρδη από την πώληση τέτοιων μετοχών φορολογούνται τότε με τους κανόνες της ουσιώδους συμμετοχής. Αν ζείτε εκτός Ολλανδίας, ελέγξτε και τους κανόνες της χώρας σας. Δείτε τους οδηγούς μας για τις [φορολογικές συμβάσεις](/el/guides/for-foreigners/tax-treaties/) και τη [σύγκριση φόρων Κύπρου και Ολλανδίας](/el/guides/for-foreigners/cyprus-vs-netherlands/). Αν είστε μη κάτοικος με μόνιμη έδρα (non-dom) στην Κύπρο και λαμβάνετε μερίσματα, ο [υπολογιστής non-dom της Κύπρου](/el/calculators/non-dom/) δείχνει την κυπριακή πλευρά· δεν υπολογίζει τον ολλανδικό φόρο.\n\n### Πού διοικείται η εταιρεία\n\nΣύμφωνα με το ολλανδικό δίκαιο εταιρικού φόρου, μια εταιρεία που ιδρύθηκε βάσει του ολλανδικού δικαίου θεωρείται εγκατεστημένη στην Ολλανδία. Η Belastingdienst εξετάζει επίσης πού βρίσκεται η διοίκηση, πού είναι τα κεντρικά γραφεία και πού γίνονται οι συνελεύσεις των μετόχων [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/belastingplicht_en_aangifte/belastingplicht_en_aangifte). Αν διοικείτε την NV εξ ολοκλήρου από άλλη χώρα, αυτή η χώρα μπορεί επίσης να διεκδικήσει το δικαίωμα να τη φορολογήσει. Καταγράφετε στα πρακτικά πού λαμβάνονται πραγματικά οι αποφάσεις και ζητήστε συμβουλές και στις δύο χώρες πριν ιδρύσετε εταιρεία που θα διοικείτε από απόσταση. Για ιδιοκτήτες που ζουν στην Κύπρο, χρησιμοποιήστε τον [υπολογιστή φορολογικής κατοικίας Κύπρου](/el/calculators/tax-residency/) και τον [υπολογιστή σύγκρισης χωρών](/el/calculators/compare-countries/).\n\n### Μισθός διευθυντή και ΦΠΑ\n\nΑν έχετε ουσιώδη συμμετοχή και εργάζεστε στην εταιρεία, πρέπει να λαμβάνετε τον συνήθη μισθό. Το 2027 το ποσό αναφοράς είναι €60.000 τον χρόνο, από €58.000 το 2026. Ο συνήθης μισθός είναι το υψηλότερο ποσό μεταξύ αυτού, του μισθού για την πιο συγκρίσιμη θέση και του μισθού του υψηλότερα αμειβόμενου εργαζομένου της εταιρείας ή συνδεδεμένης εταιρείας. Χαμηλότερος μισθός είναι δυνατός αν αποδείξετε ότι η συγκρίσιμη εργασία αμείβεται λιγότερο [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/vermogen_en_aanmerkelijk_belang/aanmerkelijk_belang/loon_en_aanmerkelijk_belang/).\n\nΟ κανονικός συντελεστής ΦΠΑ στην Ολλανδία είναι 21%. Ορισμένα αγαθά και υπηρεσίες φορολογούνται με 9% ή 0% και κάποια απαλλάσσονται [συντελεστές ΦΠΑ](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/tarieven_en_vrijstellingen/). Αν η NV προσλάβει προσωπικό, πρέπει να εγγραφεί ως εργοδότης στη φορολογική διοίκηση όταν προσλάβει τον πρώτο εργαζόμενο και να ενημερώσει το KVK [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/).\n\n## Ετήσιοι λογαριασμοί\n\nΗ NV πρέπει να τηρεί λογιστικά αρχεία, να καταρτίζει ετήσιες οικονομικές καταστάσεις και να τις καταθέτει στο KVK, όπου είναι δημόσιες. Το περιεχόμενο εξαρτάται από το μέγεθος της εταιρείας. Το KVK αναφέρει ότι οι οικονομικές καταστάσεις πρέπει σε κάθε περίπτωση να κατατίθενται εντός 12 μηνών από τη λήξη του οικονομικού έτους και ότι η ακριβής προθεσμία εξαρτάται από το νομικό πρόσωπο [KVK](https://www.kvk.nl/en/filing/filing-financial-statements/). Μην περιμένετε αυτό το έσχατο όριο: οι λογαριασμοί χρειάζονται και για τη δήλωση εταιρικού φόρου, η οποία για εταιρεία με ημερολογιακό έτος υποβάλλεται πριν από την 1η Ιουνίου.\n\n## Εισαγωγή στο χρηματιστήριο, μετατροπή και κλείσιμο της NV\n\nΗ ίδρυση NV και η εισαγωγή στο χρηματιστήριο είναι ξεχωριστά βήματα. Για αρχική δημόσια προσφορά στο Euronext Amsterdam, το Business.gov.nl αναφέρει τους εξής όρους: η επιχείρηση πρέπει να υπάρχει πάνω από πέντε χρόνια, να έχει ίδια κεφάλαια τουλάχιστον €5 εκατομμυρίων, να εκδίδει μετοχές αξίας άνω των €5 εκατομμυρίων και να είχε κέρδη σε τουλάχιστον τρία από τα τελευταία πέντε χρόνια [Business.gov.nl](https://business.gov.nl/finance-and-taxes/arrange-financing/stock-exchange/). Μια μικρότερη επιλογή είναι η NPEX, για μικρομεσαίες επιχειρήσεις: τουλάχιστον τρία χρόνια ύπαρξης, τουλάχιστον ένα κερδοφόρο έτος και χρηματοδότηση τουλάχιστον €500.000 [Business.gov.nl](https://business.gov.nl/finance-and-taxes/arrange-financing/stock-exchange/). Σε εισηγμένη NV με εποπτικό συμβούλιο, τουλάχιστον το ένα τρίτο των μελών του πρέπει να είναι γυναίκες [Business.gov.nl](https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/).\n\nΑν μια υπάρχουσα NV δεν χρειάζεται πλέον αυτή τη μορφή, μπορεί να μετατραπεί σε BV μέσω συμβολαιογράφου. Το KVK επιβεβαιώνει ότι η μετατροπή NV σε BV δεν αλλάζει τον αριθμό KVK [KVK](https://www.kvk.nl/en/about-the-business-register/new-owner-new-kvk-number/).\n\nΓια να κλείσει μια NV, η γενική συνέλευση των μετόχων πρέπει να αποφασίσει τη λύση της. Η λύση είναι αμετάκλητη. Η εταιρεία συνεχίζει για κάποιο διάστημα ώστε να πληρώσει χρέη και να πουλήσει περιουσιακά στοιχεία, και η λύση πρέπει να δηλωθεί στο KVK [Business.gov.nl](https://business.gov.nl/ending-or-transferring-your-business/ending-your-business/dissolution-of-a-legal-entity/). Μην πουλήσετε απλώς την εταιρεία και μην τη διαγράψετε από το μητρώο για να αποφύγετε τον διακανονισμό με τη φορολογική διοίκηση.\n\n## Ποια διαδρομή να επιλέξετε\n\n- **Ξεκινάτε μεγάλο έργο με πολλούς επενδυτές:** ιδρύστε νέα NV και αφιερώστε χρόνο στο καταστατικό πριν από την πρώτη επένδυση.\n- **Χρειάζεστε λειτουργούσα επιχείρηση με πελάτες, προσωπικό ή άδειες:** εξετάστε την αγορά υπάρχουσας NV και καθορίστε την τελική τιμή μόνο μετά τη δέουσα επιμέλεια.\n- **Έχετε μικρή ομάδα και θέλετε κυρίως περιορισμένη ευθύνη:** ξεκινήστε με [BV](/el/guides/for-foreigners/open-bv-netherlands-non-resident/).\n- **Επιλέγετε ακόμη χώρα:** συγκρίνετε [Κύπρο, Ολλανδία και Εσθονία για την ίδρυση εταιρείας](/el/guides/for-foreigners/company-cyprus-netherlands-estonia/).\n",
+    "faq": [
+      {
+        "q": "Πόσο κεφάλαιο χρειάζεται μια ολλανδική NV;",
+        "a": "Τουλάχιστον €45.000. Αυτό είναι κεφάλαιο που επενδύουν οι μέτοχοι, ξεχωριστά από την αμοιβή του συμβολαιογράφου και το τέλος εγγραφής στο KVK, που είναι €87,55 το 2027."
+      },
+      {
+        "q": "Μπορεί ένα μόνο άτομο να ιδρύσει NV στην Ολλανδία;",
+        "a": "Ναι. Ένας μόνος ιδρυτής μπορεί να δημιουργήσει NV και γίνεται ο μοναδικός μέτοχος και ο πραγματικός δικαιούχος της."
+      },
+      {
+        "q": "Πρέπει μια ολλανδική NV να εισαχθεί στο χρηματιστήριο;",
+        "a": "Όχι. Μια NV μπορεί να υπάρχει χωρίς να είναι εισηγμένη. Η εισαγωγή είναι ξεχωριστή διαδικασία με δικούς της όρους, όπως απαιτήσεις για τη διάρκεια λειτουργίας, τα ίδια κεφάλαια και τα κέρδη για αρχική δημόσια προσφορά στο Euronext Amsterdam."
+      },
+      {
+        "q": "Διατηρεί η NV τον αριθμό KVK όταν πωλείται;",
+        "a": "Ναι, αν οι μετοχές μεταβιβαστούν σε νέο ιδιοκτήτη. Αν αντίθετα μεταβιβαστεί ολόκληρη η επιχείρηση σε άλλον ιδιοκτήτη, η επιχείρηση συνήθως λαμβάνει νέο αριθμό KVK."
+      },
+      {
+        "q": "Πληρώνει μια NV λιγότερους φόρους από μια BV;",
+        "a": "Όχι. Και οι δύο πληρώνουν ολλανδικό εταιρικό φόρο 19% στα φορολογητέα κέρδη έως €200.000 και 25,8% στο επιπλέον ποσό, σύμφωνα με τους συντελεστές του 2026 που δημοσιεύει η Belastingdienst."
+      }
+    ],
+    "howto": [
+      {
+        "name": "Ορίστε ιδιοκτήτες και κεφάλαιο",
+        "text": "Συμφωνήστε για τους μετόχους, τις εισφορές συνολικά τουλάχιστον €45.000, την κατανομή των μετοχών και τους διευθυντές."
+      },
+      {
+        "name": "Εξασφαλίστε ολλανδική επαγγελματική διεύθυνση",
+        "text": "Χρειάζεστε πραγματική επαγγελματική διεύθυνση στην Ολλανδία· ταχυδρομική θυρίδα δεν γίνεται δεκτή."
+      },
+      {
+        "name": "Υπογράψτε την πράξη σε συμβολαιογράφο",
+        "text": "Ο συμβολαιογράφος συντάσσει την ιδρυτική πράξη με το καταστατικό, με φυσική παρουσία ή ψηφιακά."
+      },
+      {
+        "name": "Εγγραφή στο KVK και στο μητρώο πραγματικών δικαιούχων",
+        "text": "Ο συμβολαιογράφος εγγράφει συνήθως την NV, τους διευθυντές και τους πραγματικούς δικαιούχους. Το τέλος εγγραφής στο KVK είναι €87,55 το 2027."
+      },
+      {
+        "name": "Οργανώστε τις φορολογικές δηλώσεις και τον τραπεζικό λογαριασμό",
+        "text": "Παραλάβετε τις επιστολές του KVK και της φορολογικής διοίκησης, εξασφαλίστε eHerkenning και ανοίξτε επαγγελματικό τραπεζικό λογαριασμό."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Public limited company (NV), Business.gov.nl",
+        "url": "https://business.gov.nl/running-your-business/legal-forms-and-governance/public-limited-company/"
+      },
+      {
+        "name": "Public limited company (NV), KVK",
+        "url": "https://www.kvk.nl/en/starting/public-limited-company-nv/"
+      },
+      {
+        "name": "De naamloze vennootschap, KVK",
+        "url": "https://www.kvk.nl/starten/de-naamloze-vennootschap-nv/"
+      },
+      {
+        "name": "Inschrijven naamloze vennootschap, KVK",
+        "url": "https://www.kvk.nl/inschrijven/inschrijven-naamloze-vennootschap/"
+      },
+      {
+        "name": "BV or NV in the process of incorporation, KVK",
+        "url": "https://www.kvk.nl/inschrijven/inschrijven-besloten-vennootschap-of-naamloze-vennootschap-in-oprichting/"
+      },
+      {
+        "name": "Private limited company (BV), Business.gov.nl",
+        "url": "https://business.gov.nl/running-your-business/legal-forms-and-governance/private-limited-company-in-the-netherlands/"
+      },
+      {
+        "name": "KVK tariffs 2027",
+        "url": "https://www.kvk.nl/producten-bestellen/tarievenoverzicht/"
+      },
+      {
+        "name": "KVK registration fee",
+        "url": "https://www.kvk.nl/inschrijven/inschrijfvergoeding/"
+      },
+      {
+        "name": "Articles of association, Business.gov.nl",
+        "url": "https://business.gov.nl/running-your-business/legal-forms-and-governance/articles-of-association/"
+      },
+      {
+        "name": "Starting a business in the Netherlands from abroad, Business.gov.nl",
+        "url": "https://business.gov.nl/starting-your-business/starting-situations/starting-a-business-in-the-netherlands-from-abroad/"
+      },
+      {
+        "name": "Buying a business, KVK",
+        "url": "https://www.kvk.nl/verkopen-en-overnemen/stappenplan-bedrijf-overnemen/"
+      },
+      {
+        "name": "New owner and the KVK number, KVK",
+        "url": "https://www.kvk.nl/en/about-the-business-register/new-owner-new-kvk-number/"
+      },
+      {
+        "name": "UBO register, KVK",
+        "url": "https://www.kvk.nl/en/help-and-contact/ubo-register/"
+      },
+      {
+        "name": "Corporate income tax rates, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/tarieven_vennootschapsbelasting"
+      },
+      {
+        "name": "Corporate tax liability, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/belastingplicht_en_aangifte/belastingplicht_en_aangifte"
+      },
+      {
+        "name": "Filing a corporate tax return, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/aangifte-vennootschapsbelasting-doen/aangifte-vennootschapsbelasting-doen"
+      },
+      {
+        "name": "Dividend tax when paying dividends, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/dividendbelasting/als_u_dividend_uitkeert/als_u_dividend_uitkeert"
+      },
+      {
+        "name": "Dividend tax, Business.gov.nl",
+        "url": "https://business.gov.nl/regulations/dividend-tax/"
+      },
+      {
+        "name": "Substantial interest, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/vermogen_en_aanmerkelijk_belang/aanmerkelijk_belang/wanneer_hebt_u_een_aanmerkelijk_belang/wanneer_hebt_u_een_aanmerkelijk_belang"
+      },
+      {
+        "name": "Customary salary, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/vermogen_en_aanmerkelijk_belang/aanmerkelijk_belang/loon_en_aanmerkelijk_belang/"
+      },
+      {
+        "name": "VAT rates and exemptions, Belastingdienst",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/tarieven_en_vrijstellingen/"
+      },
+      {
+        "name": "Offsetting losses, Business.gov.nl",
+        "url": "https://business.gov.nl/regulations/corporate-income-tax/"
+      },
+      {
+        "name": "Filing financial statements, KVK",
+        "url": "https://www.kvk.nl/en/filing/filing-financial-statements/"
+      },
+      {
+        "name": "Stock exchange financing, Business.gov.nl",
+        "url": "https://business.gov.nl/finance-and-taxes/arrange-financing/stock-exchange/"
+      },
+      {
+        "name": "Changing the details of a legal entity, KVK",
+        "url": "https://www.kvk.nl/en/report-a-change/changing-the-details-of-a-partnership-or-legal-entity/"
+      },
+      {
+        "name": "Dissolution of a legal entity, Business.gov.nl",
+        "url": "https://business.gov.nl/ending-or-transferring-your-business/ending-your-business/dissolution-of-a-legal-entity/"
+      }
+    ]
+  }
+}
