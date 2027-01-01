@@ -345,6 +345,18 @@
       },
       "slot": "2027-01-01T10",
       "slug": "inheritance-tax"
+    },
+    {
+      "at": "2027-01-01T12:02:10Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2027-01-01T12:02:10Z",
+        "status": "sending"
+      },
+      "slot": "2027-01-01T14",
+      "slug": "for-foreigners/companies"
     }
   ]
 }
