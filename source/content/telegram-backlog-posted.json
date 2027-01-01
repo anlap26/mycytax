@@ -360,6 +360,18 @@
       },
       "slot": "2027-01-01T14",
       "slug": "for-foreigners/companies"
+    },
+    {
+      "at": "2027-01-01T16:42:49Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2027-01-01T16:42:49Z",
+        "status": "sending"
+      },
+      "slot": "2027-01-01T18",
+      "slug": "ip-box"
     }
   ]
 }
