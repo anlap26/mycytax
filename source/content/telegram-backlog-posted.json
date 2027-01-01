@@ -330,6 +330,18 @@
       },
       "slot": "2026-12-31T18",
       "slug": "immovable-property-tax"
+    },
+    {
+      "at": "2027-01-01T08:17:49Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2027-01-01T08:17:49Z",
+        "status": "sending"
+      },
+      "slot": "2027-01-01T10",
+      "slug": "inheritance-tax"
     }
   ]
 }
