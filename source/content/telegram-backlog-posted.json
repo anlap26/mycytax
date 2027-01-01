@@ -353,7 +353,8 @@
       },
       "ru": {
         "at": "2027-01-01T12:02:10Z",
-        "status": "sending"
+        "message_id": "80",
+        "status": "sent"
       },
       "slot": "2027-01-01T14",
       "slug": "for-foreigners/companies"
