@@ -368,7 +368,8 @@
       },
       "ru": {
         "at": "2027-01-01T16:42:49Z",
-        "status": "sending"
+        "message_id": "81",
+        "status": "sent"
       },
       "slot": "2027-01-01T18",
       "slug": "ip-box"
