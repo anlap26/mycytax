@@ -375,6 +375,18 @@
       },
       "slot": "2027-01-01T18",
       "slug": "ip-box"
+    },
+    {
+      "at": "2027-01-02T08:37:08Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2027-01-02T08:37:08Z",
+        "status": "sending"
+      },
+      "slot": "2027-01-02T10",
+      "slug": "for-foreigners/crypto"
     }
   ]
 }
